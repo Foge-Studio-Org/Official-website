@@ -1,0 +1,18 @@
+/* Duotone only. --ink / --ground are contextual: the Labs band swaps them, so components never branch on theme. */
+:root {
+  --void: #050406;
+  --volt: #c1ff72;
+  --surface: #0c0a0f; /* form inputs and hover plates only */
+
+  --ground: var(--void);
+  --ink: var(--volt);
+  --ink-soft: rgb(193 255 114 / 0.6);
+  --ink-faint: rgb(193 255 114 / 0.22);
+}
+
+[data-theme="lime"] {
+  --ground: var(--volt);
+  --ink: var(--void);
+  --ink-soft: rgb(5 4 6 / 0.62);
+  --ink-faint: rgb(5 4 6 / 0.22);
+}
