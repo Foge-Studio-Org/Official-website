@@ -36,7 +36,7 @@ export function Contact() {
 
   const box = "block border-ink px-2 pt-1.5 text-small uppercase";
   const input = "mt-1 block w-full bg-transparent pb-2 text-nav normal-case text-ink focus:outline-none";
-  const cols = [CHANNELS.slice(0, 2), CHANNELS.slice(2, 4), CHANNELS.slice(4)];
+  const cols = [CHANNELS.slice(0, 1), CHANNELS.slice(1, 3), CHANNELS.slice(3)];
 
   return (
     <footer id="contact" className="overflow-hidden">

@@ -78,14 +78,12 @@ export const CREW: { division: Division; role: string; name: string | null }[] =
   { division: "RESEARCH", role: "Member 1", name: "Bala Murugan" },
 ];
 
-export const EMAIL = "fogestudio@gmail.com";
+export const EMAIL = "fogestudio.in@gmail.com";
 export const PHONE = "+91 9597206620";
-// Placeholders: the brief names the channels but not the profile URLs. Replace before launch.
 export const CHANNELS = [
-  { label: "INSTAGRAM", href: "https://www.instagram.com/" },
-  { label: "LINKEDIN", href: "https://www.linkedin.com/" },
+  { label: "INSTAGRAM", href: "https://www.instagram.com/foge_studio" },
   { label: "FOGESTUDIO.IN", href: "https://fogestudio.in" },
-  { label: "FOGESTUDIO@GMAIL.COM", href: `mailto:${EMAIL}` },
+  { label: EMAIL.toUpperCase(), href: `mailto:${EMAIL}` },
   { label: PHONE, href: "tel:+919597206620" },
 ];
 
