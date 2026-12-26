@@ -24,3 +24,42 @@ body {
 
 section[id] { scroll-margin-top: 0; }
 
+/* Research slabs (slide 9). --rest / --open are the settled slab widths, from the row's own width (cqw), so the
+   text inside can be laid out once at its final size and only crossfade while the box resizes around it. */
+.slabs {
+  container-type: inline-size;
+  --gap: 12px;
+  --grow: 1.7;
+  --unit: calc((100cqw - 4 * var(--gap)) / (4 + var(--grow)));
+  --rest: var(--unit);
+  --open: calc(var(--unit) * var(--grow));
+  --rest-h: calc(var(--rest) * 1.356);
+  --open-h: calc(var(--open) * 1.356);
+  --slab: 850ms cubic-bezier(0.4, 0, 0.1, 1);
+}
+/* Room for the open slab, its label and actions, so the page below stays put as the selection moves. */
+.slab-row { display: flex; align-items: flex-start; gap: var(--gap); min-height: calc(var(--open-h) + 96px); }
+.slab { flex: 1 1 0; min-width: 0; transition: flex-grow var(--slab); }
+.slab[data-on] { flex-grow: var(--grow); }
+.slab-box { position: relative; display: block; overflow: hidden; height: var(--rest-h); transition: height var(--slab); }
+.slab[data-on] .slab-box { height: var(--open-h); }
+.slab-title-rest, .slab-title-open { position: absolute; left: 12px; bottom: 12px; transition: opacity 400ms ease; }
+.slab-title-rest { width: calc(var(--rest) - 24px); }
+.slab-title-open { width: calc(var(--open) - 24px); opacity: 0; }
+.slab[data-on] .slab-title-rest { opacity: 0; }
+.slab[data-on] .slab-title-open { opacity: 1; transition-delay: 200ms; }
+.slab-label { display: block; width: max-content; margin: 8px auto 0; /* text-wide, so scaling it up cannot overflow the page */ white-space: nowrap; transform-origin: 50% 0; transition: transform var(--slab), margin-bottom var(--slab); }
+.slab[data-on] .slab-label { transform: scale(1.8); margin-bottom: 22px; }
+.slab-fold { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows var(--slab), opacity 400ms ease; }
+.slab-fold[data-open] { grid-template-rows: 1fr; opacity: 1; }
+.slab-fold > * { min-height: 0; overflow: hidden; }
+.slab-actions { width: var(--open); padding-top: 4px; }
+
+@media (max-width: 767px) {
+  .slabs { --rest: 100cqw; --open: 100cqw; --rest-h: 104px; --open-h: 176px; }
+  .slab-row { flex-direction: column; min-height: 0; }
+  .slab, .slab[data-on] { flex: none; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .slabs, .slabs * { transition: none !important; }
+}

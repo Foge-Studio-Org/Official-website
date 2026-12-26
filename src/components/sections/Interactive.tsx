@@ -99,51 +99,48 @@ export function Work() {
   );
 }
 
-// Slide 9: four void panels; like Our Work, the hovered (or focused) panel grows and shows its question and actions.
+// Slide 9: five void slabs; the hovered (or focused) one grows and shows its question and actions.
+// Sizes and motion live in globals.css (.slabs). Text is laid out at fixed widths so it never re-wraps mid-resize.
 export function WorkingOn() {
   const [sel, setSel] = useState(1);
   const [more, setMore] = useState(false);
+  const pick = (i: number) => { if (sel !== i) { setSel(i); setMore(false); } };
   return (
     <section id="research" className={slide}>
       <h2 className={`${h2} mb-[4vw]`}>What we are working on</h2>
-      <div className="mx-auto flex max-w-[900px] items-start gap-[0.85vw] max-md:flex-col">
-        {TRACKS.map((t, i) => {
-          const on = sel === i;
-          return (
-            <div key={t.title} className="transition-[flex-grow] duration-700 ease-[cubic-bezier(.2,.8,.2,1)] max-md:w-full" style={{ flexGrow: on ? 1.6 : 1, flexBasis: 0 }}>
-              <button
-                type="button"
-                aria-pressed={on}
-                onMouseEnter={() => { if (sel !== i) { setSel(i); setMore(false); } }}
-                onFocus={() => { if (sel !== i) { setSel(i); setMore(false); } }}
-                onClick={() => { setSel(i); setMore(false); }}
-                className="block w-full text-left"
-              >
-                <span
-                  className="flex flex-col justify-between bg-void p-[1vw] text-volt transition-[aspect-ratio] duration-700 ease-[cubic-bezier(.2,.8,.2,1)] max-md:aspect-auto! max-md:min-h-28 max-md:p-4"
-                  style={{ aspectRatio: on ? "232 / 315" : "135 / 183" }}
-                >
-                  <span className="text-small uppercase text-volt/60">Open inquiry</span>
-                  <span className={`font-display leading-tight ${on ? "text-[clamp(20px,1.9vw,30px)]" : "text-small"}`}>{t.title}</span>
-                </span>
-                <span className={`mt-2 block text-center uppercase ${on ? "text-statement" : "text-small"}`}>Research {i + 1}</span>
-              </button>
-              {on && (
-                <div className="mt-3">
-                  <div className={`grid transition-[grid-template-rows] duration-500 ${more ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
-                    <p id={`track-${i}`} className="overflow-hidden text-small"><span className="block pb-3">{t.body}</span></p>
-                  </div>
-                  <div className="flex flex-wrap gap-2 text-small uppercase">
-                    <button type="button" aria-expanded={more} aria-controls={`track-${i}`} onClick={() => setMore(!more)} className="border-2 border-ink px-1.5 hover:bg-ink hover:text-ground">
-                      {more ? "Read less" : "Read more"}
-                    </button>
-                    <a href="#contact" data-track="labs" className="border-2 border-ink px-1.5 hover:bg-ink hover:text-ground">Work with us</a>
+      <div className="slabs mx-auto max-w-[1080px]">
+        <div className="slab-row">
+          {TRACKS.map((t, i) => {
+            const on = sel === i;
+            return (
+              <div key={t.title} className="slab" data-on={on || undefined}>
+                <button type="button" aria-pressed={on} onMouseEnter={() => pick(i)} onFocus={() => pick(i)} onClick={() => pick(i)} className="block w-full text-left">
+                  <span className="slab-box bg-void text-volt">
+                    <span className="absolute left-3 top-3 whitespace-nowrap text-small uppercase text-volt/60">Open inquiry</span>
+                    <span className="slab-title-rest font-display text-small leading-tight">{t.title}</span>
+                    <span aria-hidden className="slab-title-open font-display text-[clamp(20px,1.9vw,30px)] leading-tight">{t.title}</span>
+                  </span>
+                  <span className="slab-label text-small uppercase">Research {i + 1}</span>
+                </button>
+                <div className="slab-fold" data-open={on || undefined} inert={!on}>
+                  <div>
+                    <div className="slab-actions">
+                      <div className="slab-fold" data-open={(on && more) || undefined}>
+                        <p id={`track-${i}`} className="text-small"><span className="block pb-3">{t.body}</span></p>
+                      </div>
+                      <div className="flex flex-wrap gap-2 text-small uppercase">
+                        <button type="button" aria-expanded={on && more} aria-controls={`track-${i}`} onClick={() => setMore(!more)} className="border-2 border-ink px-1.5 uppercase hover:bg-ink hover:text-ground">
+                          {on && more ? "Read less" : "Read more"}
+                        </button>
+                        <a href="#contact" data-track="labs" className="border-2 border-ink px-1.5 hover:bg-ink hover:text-ground">Work with us</a>
+                      </div>
+                    </div>
                   </div>
                 </div>
-              )}
-            </div>
-          );
-        })}
+              </div>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

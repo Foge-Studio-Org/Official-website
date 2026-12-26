@@ -50,6 +50,7 @@ export const TRACKS = [
   { title: "Offline-First Edge & Embedded Hardware", body: "Low-power microcontroller and local-inference architectures for resilient field deployment." },
   { title: "Multilingual Civic & Legal Triage Systems", body: "Evaluating accessible NLP interfaces for regional-language citizen guidance." },
   { title: "Urban Micro-Environment & Ecological Sensing", body: "Lightweight data collection and routing models for local civic sustainability." },
+  { title: "Quantitative Models & Reproducible Prototypes", body: "Testing quantitative models from first principles and turning them into prototypes others can reproduce." },
 ];
 
 export const FOUNDERS = {
