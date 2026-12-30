@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Sample website for Trichy Loans</title>
+<meta name="description" content="Sample design by Foge Studio. Not the official website. Trichy, know your EMI before you borrow.">
+<meta property="og:title" content="Sample website for Trichy Loans">
+<meta property="og:description" content="Sample design by Foge Studio. Not the official website. Trichy, know your EMI before you borrow.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1565373679107-344d38dbf734?w=1200&amp;h=630&amp;fit=crop&amp;q=70">
+<meta name="theme-color" content="#121214">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@500&family=Outfit:wght@300..600&display=swap">
+<style>
+:root{--blue:#5b91ff;--sky:#a9c5ff;--navy:#2450ab;--ink:#121214;--grey:#5b5d64;--mist:#eceef2;--line:#d8dbe1;--pad:20px;--r:20px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+body{font:400 1.0625rem/1.5 Outfit,"Anek Tamil",system-ui,sans-serif;color:var(--ink);background:#fff;padding-bottom:calc(76px + env(safe-area-inset-bottom));overflow-x:clip}
+body:has(dialog[open]){overflow:hidden}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:left}
+ul{list-style:none;padding:0}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+h1,h2{font-weight:500;line-height:1.04;letter-spacing:-.028em;text-wrap:balance}
+h1{font-size:clamp(2.05rem,10.6vw,5rem)}
+h2{font-size:clamp(2rem,8.6vw,3.9rem)}
+h3{font-size:1.3rem;font-weight:500;letter-spacing:-.015em;line-height:1.25}
+.num{font-weight:400;letter-spacing:-.045em;line-height:.95;font-variant-numeric:tabular-nums;display:block;white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+.soft{color:var(--grey);max-width:36em}
+.dark{color:#fff}.dark .soft{color:#c3c5cc}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 24px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none;text-align:center;line-height:1.2;touch-action:manipulation}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}
+.dark .btn:not(.line){background:#fff;color:var(--ink)}
+
+/* stays on screen: nobody may mistake this for the real company site */
+.strip{position:sticky;top:0;z-index:9;background:#ffd84d;color:var(--ink);padding:8px 14px;font-size:.92rem;font-weight:500;line-height:1.3;text-align:center;text-wrap:balance}
+
+/* controls */
+.c{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;align-items:center;gap:0 14px}
+.c label{line-height:1.25;font-weight:500}
+.box{display:flex;align-items:center;gap:3px;border-radius:12px;background:var(--mist);padding:0 13px;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.box:focus-within{outline:3px solid var(--navy);outline-offset:1px}
+.box input{width:var(--w,4ch);min-height:46px;border:0;background:none;outline:0;padding:0;text-align:right}
+.c small{grid-column:1/-1;color:var(--grey);font-size:.95rem;line-height:1.35}
+input[type=range]{--p:50%;grid-column:1/-1;appearance:none;-webkit-appearance:none;width:100%;height:44px;background:none;cursor:pointer;touch-action:pan-y;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--fill,var(--blue)) var(--p),var(--rail,#cfd3db) var(--p))}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--fill,var(--blue)) var(--p),var(--rail,#cfd3db) var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:var(--knob,var(--ink));border:4px solid var(--ring,#fff);box-shadow:0 1px 5px #0005}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--knob,var(--ink));border:4px solid var(--ring,#fff);box-shadow:0 1px 5px #0005}
+.dark{--rail:#4a4c54;--knob:#fff;--ring:var(--blue)}
+.dark .box{background:#2a2b30}.dark .box:focus-within{outline-color:#fff}.dark .c small{color:#c3c5cc}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills label{position:relative;display:grid;place-items:center;min-height:44px;padding:6px 16px;border-radius:99px;background:var(--mist);cursor:pointer;line-height:1.2}
+.pills input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.pills label:has(:checked){background:var(--ink);color:#fff}
+.pills label:has(:focus-visible){outline:3px solid var(--navy);outline-offset:2px}
+
+/* opening */
+.full{grid-column:1/-1;max-width:none}
+h1 span{display:block}
+.hero{position:relative;overflow:clip}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
+.brand{font-size:1.2rem;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.brand small{display:block;font-size:1rem;font-weight:400;letter-spacing:0}
+.top nav{display:none}
+.say{padding-block:14px 22px}
+.say p{margin-top:14px;font-size:1.12rem;line-height:1.42;max-width:31em}
+.out .num{font-size:clamp(3.3rem,17.5vw,6.6rem);margin:6px 0 10px -.03em}
+.ctl{display:grid;gap:14px}
+.split{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.view svg{display:block;width:100%;height:var(--h,230px);touch-action:pan-y;cursor:ew-resize}
+.view text{font:400 14px Outfit,sans-serif}
+.scrub{display:block}
+.scrub span{display:block;min-height:3em}
+
+.tablet .hero{background:radial-gradient(120% 70% at 70% 0,#77787c,#4b4c50 70%);color:#fff}
+.tablet .dash{color:var(--ink);background:#fff;border:9px solid var(--ink);border-bottom:0;border-radius:32px 32px 0 0;padding:22px 16px 26px;margin-inline:-10px;display:grid;gap:20px;box-shadow:0 0 0 1.5px #a5a6aa}
+.tablet .dash .view,.fort .dash .view{background:var(--ink);color:#fff;border-radius:var(--r);padding:16px 16px 8px}
+
+.river .hero{background:var(--ink);color:#fff}
+.river .dash{display:grid;gap:6px}
+.river .hero .view{margin-inline:calc(50% - 50vw);--h:270px}
+.river .hero .view .scrub{padding:16px var(--pad) 0}
+.river .ctl{padding-block:22px 40px}
+
+.steps .hero{background:var(--blue)}
+.steps .say p{max-width:26em}
+.steps .dash{display:grid}
+.steps .hero .view{margin-inline:calc(50% - 50vw);--h:260px}
+.steps .hero .view .scrub{background:var(--ink);color:#fff;padding:14px var(--pad) 8px;--rail:#4a4c54;--knob:#fff;--ring:var(--blue)}
+.steps .ctl{background:#fff;margin-inline:calc(var(--pad)*-1);padding:28px var(--pad) 34px}
+
+.fort .hero{background:linear-gradient(#dfe6f5,#f6f8fc 700px)}
+.rock{display:block;width:100vw;margin-left:calc(50% - 50vw);height:auto;min-height:190px;overflow:visible}
+.fort .dash{display:grid;gap:20px;background:#fff;padding-block:26px 40px;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax)}
+
+.chit .hero{background:#fff}
+.chit .hero .dash{display:grid;gap:22px;padding-bottom:20px}
+.months{display:grid;grid-template-columns:repeat(var(--cols,5),1fr);gap:6px}
+.months button{aspect-ratio:1;min-height:44px;border-radius:22%;background:#c9cdd5;font-size:1.1rem;text-align:center;font-variant-numeric:tabular-nums;transition:background .2s}
+.months .take{background:var(--blue);font-weight:600}
+.months .after{background:var(--ink);color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:1rem}
+.key li{display:flex;align-items:center;gap:8px}
+.key i,.rows i{flex:none;width:15px;height:15px;border-radius:5px;background:var(--k)}
+.get{display:grid;gap:16px}
+.get .num{font-size:clamp(3rem,15vw,5.6rem);margin:4px 0 8px -.03em}
+
+/* sections */
+section{padding-block:76px}
+section .lead{margin-top:16px;font-size:1.125rem}
+.seg{display:flex;gap:4px;height:58px;margin:30px 0 18px}
+.seg i{background:var(--k);border-radius:10px;min-width:4px;flex:var(--v) 1 0;transition:flex-grow .3s}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:1.125rem}
+.rows i{align-self:center}
+.rows b{margin-left:auto;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows em{font-style:normal;color:var(--grey)}
+.rows .all{border:0;font-weight:500}
+.dark .rows li{border-color:#3a3c43}.dark .rows em{color:#c3c5cc}
+.night{background:var(--ink)}
+.sky{background:var(--blue)}.sky .soft{color:var(--ink)}
+.mist{background:var(--mist)}.mist .box,.mist .pills label:not(:has(:checked)){background:#fff}
+
+.cells{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:2px;margin:30px 0 8px;max-width:calc(var(--n)*var(--cell,34px));cursor:pointer;touch-action:pan-y}
+.cells.tall{grid-auto-flow:column;grid-template-rows:repeat(12,auto)}
+.cells i{aspect-ratio:1;border-radius:24%;background:linear-gradient(var(--own,var(--ink)) calc(100% - var(--s)),var(--blue) 0)}
+.emis.night{--own:#fff}.river .cells i{border-radius:50%}.steps .cells i{border-radius:0}
+.cells .at{outline:3px solid #ff5a3c;outline-offset:1px;z-index:1;position:relative}
+.pickm{min-height:3.2em;font-size:1.125rem}
+.big2{display:grid;gap:26px;margin:32px 0 10px}
+.big2 .num{white-space:nowrap;font-size:clamp(3rem,14.5vw,5.4rem);margin-bottom:8px}
+.offers{display:grid;gap:30px;margin-top:30px}
+.offers>div{display:grid;gap:10px;align-content:start}
+.offers .num{font-size:clamp(2.4rem,11vw,3.6rem);margin-top:8px}
+.verdict{margin-top:30px;font-size:clamp(1.35rem,5.6vw,2rem);line-height:1.25;letter-spacing:-.02em;font-weight:500;max-width:24em}
+.shot{display:block;width:calc(100% + 2*var(--pad));margin:-76px calc(var(--pad)*-1) 36px;aspect-ratio:4/3;object-fit:cover;background:var(--mist);max-width:none}
+.docs{margin:20px 0 22px}
+.docs label{display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 0;border-bottom:1px solid var(--line);font-size:1.125rem;line-height:1.3;cursor:pointer}
+.docs input{appearance:none;-webkit-appearance:none;flex:none;width:28px;height:28px;border-radius:8px;background:#fff;border:1.5px solid #6b6e77;display:grid;place-items:center;margin:0;cursor:pointer}
+.docs input:checked{background:var(--ink);border-color:var(--ink)}
+.docs input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-2px) rotate(45deg)}
+.mist .docs label,.mist .asks a,.mist .rows li{border-color:#c6cad3}
+.sky .box{background:#fff}
+.count{font-size:1.125rem;font-weight:500;margin-bottom:14px}
+.asks{margin-top:22px}
+.asks a{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:64px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:1.16rem;line-height:1.28}
+.asks em{font-style:normal;flex:none;color:var(--navy);font-weight:500;font-size:1rem}
+.safe{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px 22px;margin-top:34px;display:grid;gap:12px;align-content:start}
+.safe p{font-size:1.35rem;line-height:1.3;letter-spacing:-.015em}
+.safe small{font-size:1rem;color:#c3c5cc}
+.versus{margin-top:28px;display:grid;gap:26px}
+.versus h3{margin-bottom:8px}
+.versus dl{display:grid;gap:12px;margin:0}
+.versus dt{font-weight:500;color:var(--navy)}
+.versus dd{margin:0}
+.sky .versus dt{color:var(--ink)}
+.find address{font-style:normal;font-size:1.25rem;line-height:1.4;margin:18px 0 26px;max-width:26em;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:22px var(--pad) 28px;color:var(--grey);text-align:center;font-size:.98rem}
+
+.bar{position:fixed;inset:auto 0 0;z-index:8;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.bar .btn:first-child{flex:1}
+/* Netlify adds a 64px badge at the bottom on its free plan: keep our buttons above it */
+:root:has(#nl-badge-frame) .bar{padding-bottom:68px}
+:root:has(#nl-badge-frame) body{padding-bottom:144px}
+
+dialog{border:0;padding:0;width:100%;max-width:560px;max-height:calc(100dvh - 64px);margin:auto auto 0;border-radius:24px 24px 0 0;color:var(--ink);background:#fff;overscroll-behavior:contain}
+dialog::backdrop{background:#000a}
+dialog[open]{animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(50px)}}
+.lid{position:sticky;top:0;z-index:2}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;padding:16px var(--pad) 8px}
+.head h2{font-size:1.65rem}
+.x{width:44px;height:44px;flex:none;font-size:1.7rem;line-height:1;text-align:center}
+form{padding:6px var(--pad) calc(22px + env(safe-area-inset-bottom))}
+form .soft{margin-bottom:20px}
+fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+legend,.lab{display:block;font-weight:500;padding:0;margin-bottom:8px}
+.field{width:100%;min-height:52px;padding:12px 15px;border:1.5px solid #83868f;border-radius:14px;background:#fff;margin-bottom:20px}
+.note{background:var(--mist);border-radius:14px;padding:14px 16px;margin-bottom:14px;overflow-wrap:anywhere;white-space:pre-line}
+form .btn{width:100%}
+.done{margin-top:12px;min-height:1.5em}
+
+@media(max-width:899px){.wide-only{display:none!important}}
+@media(min-width:900px){
+ :root{--pad:48px;--r:24px}
+ body,:root:has(#nl-badge-frame) body{padding-bottom:0}
+ .bar{display:none}
+ .top nav{display:flex;gap:4px;align-items:center}
+ .top nav a{padding:12px 14px;text-decoration:none}
+ .top nav .btn{min-height:46px;margin-left:10px}
+ .view{--h:300px}
+ section{padding-block:120px}
+ .split{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:80px;align-items:start}
+ .scrub span{min-height:1.5em}
+
+ .tablet .say{display:grid;grid-template-columns:2.1fr 1fr;gap:50px;align-items:end;padding-block:20px 34px}
+ .tablet h1{font-size:4.5rem}
+ .tablet .dash{margin:0;border-width:14px;border-bottom:0;border-radius:44px 44px 0 0;padding:32px;grid-template-columns:340px 1fr;grid-template-areas:"o v" "c v";grid-template-rows:auto 1fr;gap:26px 34px}
+ .tablet .out{grid-area:o}.tablet .ctl{grid-area:c}.tablet .dash .view{grid-area:v;--h:400px;padding:24px}
+ .tablet .out .num{font-size:4.4rem}
+
+ .river .say{padding-block:44px 10px}
+ .river .say h1{max-width:9em;font-size:4.9rem}
+ .river .out{position:absolute;right:max(var(--pad),calc(50vw - 572px));top:150px;text-align:right}
+ .river .hero .view{--h:330px;margin-top:-10px}
+ .river .hero .view .scrub{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+ .river .ctl{grid-template-columns:repeat(3,1fr);gap:14px 48px;padding-block:20px 60px}
+
+ .steps .top nav .btn{background:var(--ink)}
+ .steps .in{display:grid;grid-template-columns:1fr 410px;column-gap:80px}
+ .steps .top{grid-column:1/-1}
+ .steps .say{padding-block:40px 20px}
+ .steps .dash{display:contents}
+ .steps .out{grid-column:1;padding-bottom:30px}
+ .steps .ctl{grid-column:2;grid-row:2/4;margin:24px 0 40px;padding:30px;border-radius:var(--r);align-self:start;position:relative;z-index:2}
+ .steps .hero .view{grid-column:1/-1;margin-top:-70px;--h:300px}
+ .steps .hero .view .scrub{padding:18px max(var(--pad),calc(50vw - 572px)) 14px}
+
+ .fort .say{padding-block:44px 0}
+ .fort h1{max-width:11em;font-size:5rem}
+ .rock{margin-top:-190px;transform:translateX(28%)}
+ .fort .say p{max-width:22em}
+ .fort .dash{grid-template-columns:1fr 1.25fr;grid-template-areas:"c o" "c v";gap:20px 60px;padding-block:50px 90px}
+ .fort .ctl{grid-area:c}.fort .out{grid-area:o}.fort .dash .view{grid-area:v;padding:22px}
+
+ .chit .hero .in{display:grid;grid-template-columns:1fr 1.05fr;column-gap:80px}
+ .chit .top{grid-column:1/-1}
+ .chit .say{padding-top:30px}
+ .chit h1{font-size:3.85rem}
+ .chit .hero .dash{display:contents}
+ .chit .grid{grid-column:2;grid-row:2/5;padding-top:36px}
+ .chit .get{grid-column:1}.chit .hero .ctl{grid-column:1/-1;grid-template-columns:repeat(4,1fr);gap:14px 40px;padding-block:44px 80px}
+ .extra .view{--h:380px}
+ .offers{grid-template-columns:1fr 1fr;gap:80px}
+ .versus{grid-template-columns:1fr 1fr;gap:80px}
+ .seg{height:84px;margin-top:0}
+ .cells{--cell:58px}
+ .safe{position:sticky;top:70px}
+ .shot{width:100%;margin:0 0 34px;border-radius:var(--r);aspect-ratio:16/10}
+ .safe{padding:44px;margin-top:0;gap:22px}.safe p{font-size:2.1rem;line-height:1.18}
+ dialog{margin:auto;border-radius:24px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="fort loan">
+<p class="strip">Sample design by Foge Studio. Not the official website.</p>
+
+<header class="hero"><div class="wrap in">
+  <div class="top">
+    <p class="brand">Trichy Loans<small>Loan agent in Trichy</small></p>
+    <nav aria-label="Sections"><a href="#docs">Papers</a><a href="#ask">Questions</a><a href="#find">Contact</a><button class="btn" data-open>Ask about this loan</button></nav>
+  </div>
+  <div class="say"><h1><span>Trichy, know your EMI before you borrow.</span> </h1><p>Pick a loan and move the sliders. Then ask Trichy Loans if they can help with it.</p></div>
+  <svg class="rock" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="rk" x2="0" y2="1"><stop stop-color="#55575f"/><stop offset="1" stop-color="#121214"/></linearGradient></defs>
+<path fill="#5b91ff" d="M-900 372V330C-500 300-300 322 60 312S560 250 900 296s500-10 900 20V372Z"/>
+<path fill="url(#rk)" d="M288 372C300 318 330 300 352 262 366 236 392 226 404 196 418 160 452 150 478 132 506 112 540 108 578 100L578 82H594V68L603 58 612 68V82H652V66H664V46H674V30H681V12L685 4 689 12V30H696V46H706V66H718V82H764V98C808 102 832 124 858 142 886 160 892 192 916 210 944 232 952 262 984 282 1010 300 1020 330 1040 372Z"/>
+<path fill="none" stroke="#121214" stroke-opacity=".5" stroke-width="3" stroke-linecap="round" d="M452 176C500 196 520 240 508 300M560 134C600 170 604 214 590 250M840 170C820 210 826 262 850 300M770 130C786 160 784 190 772 214"/>
+<path fill="none" stroke="#fff" stroke-width="3.5" stroke-dasharray="1 9" stroke-linecap="round" d="M648 350 724 312 620 274 738 236 636 200 722 166 664 132 685 100"/>
+<path fill="#121214" transform="translate(-830 121) scale(.65)" d="M-900 372V346H1080V318H1090V282H1099V248H1107V216H1114V196L1120 186 1126 196V216H1133V248H1141V282H1150V318H1160V346H1800V372Z"/>
+<path fill="#121214" d="M-900 372V346H1800V372ZM-900 348V330H-700V318H-560V334H-300V316H-180V332H40V320H140V334H230V324H300V348ZM1210 348V326H1300V336H1390V320H1500V348Z"/></svg>
+
+  <div class="dash">
+    <div class="out" aria-live="polite"><p>Estimated EMI, each month</p><output class="num" id="emi"></output><p id="emis"></p></div>
+    <div class="view"><svg id="fall" role="img"></svg>
+      <label class="scrub"><span id="yrt"></span><input type="range" id="yr" min="0" step="1"></label></div>
+    <div class="ctl">
+      <fieldset style="margin:0"><legend>What is the loan for?</legend><div class="pills" id="type"></div></fieldset>
+      <div class="c"><label for="amt">Loan amount</label><span class="box" style="--w:7.6em">₹<input id="amt" inputmode="numeric" autocomplete="off"></span><input type="range" id="amtR" aria-label="Loan amount"><small id="amtW"></small></div>
+      <div class="c"><label for="yrs">Years to repay</label><span class="box" style="--w:2.4em"><input id="yrs" inputmode="numeric" autocomplete="off"></span><input type="range" id="yrsR" aria-label="Years to repay"></div>
+      <div class="c"><label for="rate">Interest rate, a year</label><span class="box" style="--w:3em"><input id="rate" inputmode="decimal" autocomplete="off">%</span><input type="range" id="rateR" aria-label="Interest rate a year"><small>Example rate. Ask for today’s rate.</small></div>
+      <small class="soft">Results are estimates. The lender’s own figures will differ.</small>
+    </div>
+  </div>
+
+
+</div></header>
+
+<main>
+
+<section class="offers-s sky"><div class="wrap">
+  <h2>Compare two offers</h2>
+  <p class="lead soft">A low rate can come with a high fee. Type in both offers for the same loan.</p>
+  <div class="offers">
+    <div><h3>First offer</h3>
+      <div class="c"><label for="ra">Interest rate</label><span class="box" style="--w:3em"><input id="ra" inputmode="decimal" autocomplete="off">%</span></div>
+      <div class="c"><label for="fa">All fees</label><span class="box" style="--w:5.4em">₹<input id="fa" inputmode="numeric" autocomplete="off"></span></div>
+      <output class="num" id="ca"></output><p>interest and fees</p></div>
+    <div><h3>Second offer</h3>
+      <div class="c"><label for="rb">Interest rate</label><span class="box" style="--w:3em"><input id="rb" inputmode="decimal" autocomplete="off">%</span></div>
+      <div class="c"><label for="fb">All fees</label><span class="box" style="--w:5.4em">₹<input id="fb" inputmode="numeric" autocomplete="off"></span></div>
+      <output class="num" id="cb"></output><p>interest and fees</p></div>
+  </div>
+  <p class="verdict" id="verdict" aria-live="polite"></p>
+  <p class="soft" style="margin-top:12px">The numbers above are examples until you change them.</p>
+</div></section>
+
+<section class="cost "><div class="wrap split">
+  <div><h2>What you borrow, and what it costs</h2><p class="lead soft" id="costs"></p></div>
+  <div><div class="seg" id="seg" aria-hidden="true"></div><ul class="rows" id="segr"></ul></div>
+</div></section>
+
+<section class="emis "><div class="wrap">
+  <div class="split"><h2>Every square is one EMI</h2><p class="soft" id="cross" style="font-size:1.125rem"></p></div>
+  <div class="cells" id="cells" aria-hidden="true"></div>
+  <ul class="key"><li><i style="--k:var(--blue)"></i>Interest <span lang="ta">வட்டி</span></li><li><i style="--k:var(--own,var(--ink))"></i>Principal <span lang="ta">அசல்</span></li></ul>
+  <input type="range" id="mon" min="1" step="1" aria-label="Choose an EMI">
+  <p class="pickm" id="mont" aria-live="polite"></p>
+</div></section>
+
+<section class="papers mist" id="docs"><div class="wrap split">
+  <div><h2>Get your papers ready</h2><p class="lead soft">Choose your work and tick what you already have. The lender decides the final list.</p></div>
+  <div><div class="pills" id="job" role="radiogroup" aria-label="Your work"></div>
+  <div class="docs" id="list"></div><p class="count" id="count" aria-live="polite"></p>
+  <button class="btn" id="docb">Ask about these papers</button>
+  <p class="soft" style="margin-top:14px">Ask first and take papers in person. Never send ID, bank or income papers in a message.</p></div>
+</div></section>
+
+<section class="extra night dark"><div class="wrap">
+  <h2 style="margin-bottom:40px">Pay a little extra each month</h2>
+  <div class="split"><div><div class="big2" style="margin-top:0" aria-live="polite"><div><output class="num" id="exm"></output><p id="exmt"></p></div><div><output class="num" id="exi"></output><p id="exit"></p></div></div>
+  <label class="c" style="margin:26px 0 6px"><span>Extra each month</span><b id="exv" style="font-weight:500;font-size:1.25rem"></b><input type="range" id="ex" min="0"></label>
+  <p class="soft">Ask if the lender charges for early payments, and whether the extra goes to the principal.</p></div>
+  <div class="view"><svg id="race" role="img" style="cursor:auto"></svg></div></div>
+</div></section>
+
+<section class="ask " id="ask"><div class="wrap split">
+  <div><h2>An agent is not the lender</h2><p class="lead soft">An agent can explain and compare. The bank or finance company decides on the loan, the rate and the fees. Tap a question to text it.</p><ul class="asks" id="qs"></ul></div>
+  <aside class="safe"><h3>Keep your money safe</h3><p>Never share an OTP or password. Never pay a fee to get a loan approved.</p><small>Ask for a receipt for every payment.</small></aside>
+</div></section>
+
+<section class="find mist" id="find"><div class="wrap">
+  <h2>Ask Trichy Loans</h2>
+  <address>Call first and ask where to meet.<br>+91 99522 31753</address>
+  <div class="acts"><button class="btn" data-open>Ask about this loan</button><a class="btn line" href="tel:+919952231753">Call</a><a class="btn line" target="_blank" rel="noopener" href="https://www.facebook.com/p/Trichy-loans-100063983261802/">See their Facebook page</a></div>
+</div></section>
+
+</main>
+<footer>Sample website designed by Foge Studio. Trichy Loans has not approved it.<br>This page stores nothing and gives no financial advice.</footer>
+
+<div class="bar"><button class="btn" data-open>Ask about this loan</button><a class="btn line" href="tel:+919952231753">Call</a></div>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="lid"><p class="strip">Sample design by Foge Studio. Not the official website.</p>
+  <div class="head"><h2 id="dt">Ask about this loan</h2><button class="x" data-close aria-label="Close">×</button></div></div>
+  <form id="form">
+    <p class="soft">Nothing leaves your phone until you press send in your own app.</p>
+    <fieldset id="whyf"><legend>Where are you now?</legend><div class="pills" id="why"></div></fieldset>
+    <label class="lab" for="who">Your first name</label>
+    <input class="field" id="who" autocomplete="given-name" maxlength="30" required>
+    <p class="lab">Your message</p>
+    <p class="note" id="note"></p>
+    <button class="btn" id="send"></button>
+    <p class="done" id="done" role="status"></p>
+  </form>
+</dialog>
+
+<script>
+const G = {"name": "Trichy Loans", "kind": "loan", "look": "fort", "tel": "919952231753", "email": "", "via": "sms", "start": {"amt": 300000, "yrs": 3, "rate": 14, "ra": 14, "rb": 15, "fa": 6000, "fb": 0, "type": "Personal"}, "why": ["Not started yet", "Comparing offers", "Already applied", "Moving an old loan"], "whyl": "Where I am", "docs": {"Salaried": ["Recent salary slips", "Form 16"], "Own business": ["Business registration or licence", "Income tax returns", "Profit and loss statement"], "Professional": ["Degree or practice certificate", "Income tax returns"], "Retired": ["Pension papers", "Income tax returns"], "Working abroad": ["Passport and visa", "Work contract", "Papers for a person who can sign for you in India"]}, "also": ["Photo ID", "Address proof", "Recent bank statements"], "docask": "I want to know which papers I need for a loan.", "asks": ["What do you charge, and when do I pay it?", "Which lenders do you work with?", "Which fees will the lender add?", "Is the rate fixed, or can it change?", "What does it cost to repay early?"], "types": {"Personal": [300000, 3, 14], "Business": [1000000, 5, 15], "Vehicle": [800000, 5, 10], "Home": [2500000, 20, 9]}}, $ = id => document.getElementById(id), loan = G.kind === 'loan';
+const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+const words = n => { const [d, w] = n >= 9999500 ? [1e7, 'crore'] : n >= 99950 ? [1e5, 'lakh'] : [1e3, 'thousand']; return n < 1000 ? '' : +(n / d).toFixed(2) + ' ' + w; };
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+const span = m => [m >= 12 && plural(Math.floor(m / 12), 'year'), m % 12 && plural(m % 12, 'month')].filter(Boolean).join(' ') || '0 months';
+
+/*maths*/
+const emiOf = (P, r, n) => r ? P * r / (1 - (1 + r) ** -n) : P / n;
+// Reducing balance, month by month. bal[m] is what is still owed after m payments.
+function schedule(P, yearly, n, extra = 0) {
+  const r = yearly / 1200, emi = emiOf(P, r, n), bal = [P], int = [0];
+  let left = P, interest = 0;
+  while (left > .005 && bal.length <= n) {
+    const i = left * r;
+    left = Math.max(0, left + i - emi - extra);
+    if (left < .005 || bal.length === n) left = 0; // the last EMI clears what rounding leaves
+    interest += i; bal.push(left); int.push(i);
+  }
+  return {emi, bal, int, interest, months: bal.length - 1};
+}
+// The discount covers the foreman's commission; the rest is shared equally by all members.
+function chit(n, s, disc, com) {
+  const pot = n * s, fee = pot * com / 100;
+  const month = m => { const cut = m === n ? fee : pot * Math.max(disc, com) / 100; return {prize: pot - cut, shared: cut - fee, fee, pay: s - (cut - fee) / n}; };
+  const paid = [0];
+  for (let m = 1; m <= n; m++) paid.push(paid[m - 1] + month(m).pay);
+  return {pot, month, paid};
+}
+/*end maths*/
+
+/* ---------- a typed box and a slider that stay in step ---------- */
+const S = {...G.start}, C = {};
+const fillBar = r => r.style.setProperty('--p', (r.max > r.min ? (r.value - r.min) / (r.max - r.min) * 100 : 0) + '%');
+const num = t => parseFloat(t.replace(/[^\d.]/g, ''));
+function control(id, min, max, step, {list, comma} = {}) {
+  const t = $(id), r = $(id + 'R'), show = v => comma ? v.toLocaleString('en-IN') : String(v);
+  const tidy = v => +Math.min(C[id].max, Math.max(C[id].min, comma || step === 1 ? Math.round(v) : +v.toFixed(2)));
+  const place = () => { r && (r.value = list ? list.reduce((b, v, i) => Math.abs(v - S[id]) < Math.abs(list[b] - S[id]) ? i : b, 0) : S[id], r.setAttribute('aria-valuetext', show(S[id])), fillBar(r)); };
+  C[id] = {min, max, set(v) { S[id] = tidy(v); t.value = show(S[id]); if (r && !list) { r.min = C[id].min; r.max = C[id].max; } place(); }};
+  if (r) { r.min = list ? 0 : min; r.max = list ? list.length - 1 : max; r.step = list ? 1 : step; r.oninput = () => { C[id].set(list ? list[r.value] : +r.value); draw(id); }; }
+  t.oninput = () => { const v = num(t.value); if (v >= C[id].min && v <= C[id].max) { S[id] = tidy(v); place(); draw(id); } };
+  t.onchange = () => { const v = num(t.value); C[id].set(isNaN(v) ? S[id] : v); draw(id); };
+  t.onfocus = () => t.select();
+  C[id].set(S[id]);
+}
+const steps = (...parts) => parts.flatMap(([a, b, s]) => Array.from({length: Math.round((b - a) / s)}, (_, i) => a + i * s)).concat(parts.at(-1)[1]);
+const pills = (id, name, list, on) => { $(id).innerHTML = list.map((v, i) => `<label><input type="radio" name="${name}" value="${v}"${v === on || !on && !i ? ' checked' : ''}>${v}</label>`).join(''); };
+const rows = list => list.map(([k, name, pc, v]) => `<li${k ? '' : ' class="all"'}>${k ? `<i style="--k:${k}"></i>` : ''}<span>${name}</span>${pc ? `<em>${pc}</em>` : ''}<b>${v}</b></li>`).join('');
+const segs = (el, list) => { const kids = el.children; list.forEach(([k, v], i) => { const s = kids[i] || el.appendChild(document.createElement('i')); s.style.cssText = `--k:${k};--v:${v};${v > 0 ? '' : 'display:none'}`; }); };
+
+// Crore-sized answers shrink to fit a small phone.
+const fit = () => document.querySelectorAll('.num').forEach(e => { e.style.fontSize = ''; const k = e.clientWidth / e.scrollWidth; if (k < 1) e.style.fontSize = parseFloat(getComputedStyle(e).fontSize) * k * .98 + 'px'; });
+
+/* ---------- charts ---------- */
+const size = svg => { const b = svg.getBoundingClientRect(), w = Math.round(b.width) || 320, h = Math.round(b.height) || 230; svg.setAttribute('viewBox', `0 0 ${w} ${h}`); return [w, h]; };
+const poly = pts => pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
+function pill(x, y, text, w, fg = '#121214', bg = '#fff') {
+  const tw = text.length * 8.1 + 26, tx = Math.max(4, Math.min(w - tw - 4, x - tw / 2));
+  return `<rect x="${tx}" y="${y - 30}" width="${tw}" height="30" rx="15" fill="${bg}"/><text x="${tx + tw / 2}" y="${y - 10}" text-anchor="middle" fill="${fg}">${text}</text>`;
+}
+const spot = (x, y) => `<circle cx="${x}" cy="${y}" r="11" fill="#fff" fill-opacity=".28"/><circle cx="${x}" cy="${y}" r="5.5" fill="#121214" stroke="#fff" stroke-width="2.5"/>`;
+function ticks(Y, X, h, unit, fill) {
+  const gap = [1, 2, 5, 10].find(g => Y / g <= 6) || 10; let s = '';
+  for (let y = gap; y < Y + .1; y += gap) s += `<text x="${y === Y ? X(y) - 4 : X(y)}" y="${h - 8}" text-anchor="${y === Y ? 'end' : 'middle'}" fill="${fill}">${y === gap ? unit + ' ' : ''}${y}</text>`;
+  return s;
+}
+
+/* ---------- loan pages ---------- */
+let P1, P2, extraShare = .1;
+function drawFall() {
+  const svg = $('fall'), [w, h] = size(svg), Y = S.yrs, at = +$('yr').value, b = P1.bal, look = G.look;
+  const wide = look === 'river' || look === 'steps', side = wide ? 0 : 6, top = 46, base = look === 'steps' ? h : h - 30;
+  const X = y => side + y / Y * (w - 2 * side), V = v => base - v / S.amt * (base - top);
+  let s = '';
+  if (look === 'steps') {
+    const cw = w / Y;
+    for (let y = 0; y < Y; y++) { const yy = V(b[y * 12]); s += `<rect x="${y * cw}" y="${yy}" width="${cw + .6}" height="${h - yy}" fill="${y === at ? '#2450ab' : '#121214'}"/><rect x="${y * cw}" y="${yy}" width="${cw + .6}" height="4" fill="#fff"/>`; }
+    const px = Math.min(at, Y) * cw + (at < Y ? cw / 2 : 0);
+    s += pill(px, V(b[Math.max(0, Math.floor((px - 62) / cw)) * 12]) - 8, inr(b[at * 12]), w, '#fff', '#121214');
+  } else {
+    const pts = b.map((v, m) => [X(m / 12), V(v)]), line = poly(pts);
+    if (look === 'river') {
+      [['#1d3b7d', 1], ['#2450ab', .74], ['#3b6fdc', .5], ['#5b91ff', .27]].forEach(([c, k], j) => {
+        const n = 90, q = Array.from({length: n + 1}, (_, i) => { const m = i / n * (b.length - 1), v = b[Math.floor(m)] * k; return [i / n * w, k === 1 ? V(b[Math.floor(m)]) : V(v) + Math.sin(i / 7 + j * 1.9) * 7 * Math.min(1, v / S.amt * 4)]; });
+        s += `<path d="M0 ${h}L${poly(k === 1 ? pts : q)}L${w} ${h}Z" fill="${c}"/>`;
+      });
+    } else s += `<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient></defs><path d="M${X(0)} ${base}L${line}L${X(Y)} ${base}Z" fill="url(#g)"/>`;
+    s += `<path d="M${line}" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>` + ticks(Y, X, h, 'Year', look === 'river' ? '#121214' : '#fff');
+    const x = X(at), y = V(b[at * 12]);
+    s += `<path d="M${x} ${y}V${base}" stroke="#fff" stroke-opacity=".7"/>` + spot(x, y) + pill(x, Math.min(y - 14, V(b[Math.max(0, Math.round((x - 62 - side) / (w - 2 * side) * (b.length - 1)))]) - 6), inr(b[at * 12]), w);
+  }
+  svg.innerHTML = s;
+  const t = at ? `After year ${at} you still owe ${inr(b[at * 12])}.` : `On day one you owe ${inr(S.amt)}.`;
+  $('yrt').textContent = t + ' Slide to another year.';
+  svg.setAttribute('aria-label', `Loan balance falling from ${inr(S.amt)} to zero over ${plural(Y, 'year')}. ${t}`);
+  fillBar($('yr')); $('yr').setAttribute('aria-valuetext', `Year ${at}`);
+}
+function drawMonth() {
+  const m = +$('mon').value, i = P1.int[m], cells = $('cells').children;
+  $('cells').querySelector('.at')?.classList.remove('at'); cells[m - 1].classList.add('at');
+  $('mont').textContent = `EMI ${m} of ${P1.months}: ${inr(i)} is interest and ${inr(Math.round(P1.emi) - Math.round(i))} pays off the loan.`;
+  $('mon').setAttribute('aria-valuetext', `EMI ${m}`); fillBar($('mon'));
+}
+function drawExtra() {
+  const x = +$('ex').value; P2 = schedule(S.amt, S.rate, S.yrs * 12, x);
+  const months = P1.months - P2.months;
+  $('exv').textContent = inr(x); fillBar($('ex')); $('ex').setAttribute('aria-valuetext', inr(x));
+  $('exm').textContent = months < 12 ? span(months) : span(months).replace(/year/, 'yr').replace(/month/, 'mo');
+  $('exmt').textContent = 'sooner, if every EMI and extra is paid';
+  $('exi').textContent = inr(P1.interest - P2.interest); $('exit').textContent = 'less interest in this estimate';
+  const svg = $('race'), [w, h] = size(svg), base = h - 30, X = y => 4 + y / S.yrs * (w - 8), V = v => base - v / S.amt * (base - 40);
+  const l = b => poly(b.map((v, m) => [X(m / 12), V(v)])), end = X(P2.months / 12);
+  svg.innerHTML = `<path d="M4 ${base}L${l(P2.bal)}Z" fill="#5b91ff"/><path d="M${l(P1.bal)}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>${ticks(S.yrs, X, h, 'Year', '#fff')}`
+    + (x ? pill(end, base - 12, 'Done in ' + span(P2.months), w) : '');
+  fit();
+  svg.setAttribute('aria-label', `With ${inr(x)} extra a month the loan ends after ${span(P2.months)}, not ${span(P1.months)}.`);
+}
+function drawOffers() {
+  const n = S.yrs * 12, a = schedule(S.amt, S.ra, n).interest + S.fa, b = schedule(S.amt, S.rb, n).interest + S.fb, d = Math.round(a) - Math.round(b);
+  $('ca').textContent = inr(a); $('cb').textContent = inr(b);
+  $('verdict').textContent = d ? `For ${inr(S.amt)} over ${plural(S.yrs, 'year')}, the ${d > 0 ? 'second' : 'first'} offer costs ${inr(Math.abs(d))} less in total.` : 'Both offers cost the same in total.';
+  fit();
+}
+function drawLoan(from) {
+  const n = S.yrs * 12;
+  P1 = schedule(S.amt, S.rate, n);
+  const total = S.amt + Math.round(P1.interest), pc = Math.round(S.amt / total * 100);
+  $('emi').textContent = inr(P1.emi);
+  $('emis').textContent = `${plural(n, 'payment')} for a loan of ₹${words(S.amt)}`;
+  $('amtW').textContent = '₹' + words(S.amt);
+  const old = +$('yr').max; $('yr').max = S.yrs; if (from !== 'amt' && from !== 'rate' || old !== S.yrs) $('yr').value = Math.round(S.yrs * .4);
+  drawFall();
+  $('costs').textContent = S.rate ? `You borrow ₹${words(S.amt)} and pay back about ₹${words(total)}. For every ₹100 you borrow, you pay about ₹${Math.round(P1.interest / S.amt * 100)} in interest.` : 'At 0% you pay back only what you borrow. Ask which fees apply, because a 0% offer can still have them.';
+  segs($('seg'), [['#121214', S.amt], ['#5b91ff', P1.interest]]);
+  $('segr').innerHTML = rows([['#121214', 'Principal <span lang="ta">அசல்</span>', pc + '%', inr(S.amt)], ['#5b91ff', 'Interest <span lang="ta">வட்டி</span>', 100 - pc + '%', inr(P1.interest)], ['', 'Total you pay', '', inr(total)]]);
+  const half = P1.int.findIndex((v, m) => m && v < P1.emi / 2);
+  $('cross').textContent = !S.rate ? 'At 0% every EMI pays off the loan and nothing goes to interest.' : half > 1 ? `Your first EMI is mostly interest. From EMI ${half}, more than half of each payment goes to the loan itself.` : 'Even in your first EMI, more than half goes to the loan itself.';
+  const tall = S.yrs > 10, cells = $('cells');
+  cells.className = 'cells' + (tall ? ' tall' : ''); cells.style.setProperty('--n', tall ? S.yrs : 12);
+  cells.innerHTML = P1.int.slice(1).map(i => `<i style="--s:${(i / P1.emi * 100).toFixed(1)}%"></i>`).join('');
+  $('mon').max = n; if (+$('mon').value > n || !from) $('mon').value = 1; drawMonth();
+  const ex = $('ex'); ex.step = 100; ex.max = Math.max(1000, Math.ceil(P1.emi / 200) * 100); ex.value = Math.round(P1.emi * extraShare / 100) * 100; drawExtra();
+  if (from !== 'ra') C.ra.set(S.rate);
+  drawOffers();
+}
+
+/* ---------- chit page ---------- */
+let K;
+function drawFallChit() {
+  const svg = $('fall'), [w, h] = size(svg), n = S.mem, m = +$('yr').value, base = h - 30, prize = K.month(S.take).prize;
+  const hi = Math.max(prize, K.paid[n]), X = v => 4 + v / n * (w - 8), V = v => base - v / hi * (base - 46);
+  let d = `M${X(0)} ${base}`; for (let i = 1; i <= n; i++) d += `V${V(K.paid[i]).toFixed(1)}H${X(i).toFixed(1)}`;
+  svg.innerHTML = `<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient></defs><path d="${d}V${base}Z" fill="url(#g)"/><path d="${d}" fill="none" stroke="#fff" stroke-width="2.5"/>`
+    + `<rect x="${X(S.take - 1)}" y="${V(prize)}" width="${Math.max(8, X(1) - X(0))}" height="${base - V(prize)}" fill="#5b91ff"/>` + ticks(n, X, h, 'Month', '#fff')
+    + spot(X(m), V(K.paid[m])) + pill(X(m), V(K.paid[m]) - 14, 'Paid ' + inr(K.paid[m]), w);
+  $('yrt').textContent = `By month ${m} you have paid ${inr(K.paid[m])}. The blue bar is the ${inr(prize)} you take in month ${S.take}.`;
+  svg.setAttribute('aria-label', $('yrt').textContent); fillBar($('yr')); $('yr').setAttribute('aria-valuetext', `Month ${m}`);
+}
+function drawChit(from) {
+  if (from === 'com' || !from) { C.disc.min = S.com; C.disc.set(S.disc); } // the discount can't be smaller than the commission
+  const n = S.mem; S.take = Math.min(S.take, n);
+  K = chit(n, S.pay, S.disc, S.com);
+  const q = K.month(S.take), total = K.paid[n], box = $('months');
+  if (box.children.length !== n) { box.innerHTML = Array.from({length: n}, (_, i) => `<button type="button" aria-label="Take the money in month ${i + 1}">${i + 1}</button>`).join(''); box.style.setProperty('--cols', n <= 25 ? 5 : n <= 36 ? 6 : 7); }
+  [...box.children].forEach((b, i) => { b.className = i + 1 === S.take ? 'take' : i + 1 > S.take ? 'after' : ''; b.setAttribute('aria-pressed', i + 1 === S.take); });
+  $('gett').textContent = `You take the money in month ${S.take} and get`;
+  $('getn').textContent = inr(q.prize);
+  $('gets').textContent = `You pay ${inr(total)} in total over ${n} months. The chit value is ${inr(K.pot)}.`;
+  $('payW').textContent = `${n} members make a chit of ${words(K.pot) ? '₹' + words(K.pot) : inr(K.pot)}.`;
+  const pc = v => +(v / K.pot * 100).toFixed(1) + '%';
+  $('pots').textContent = q.shared > .5 ? `${n} members bring ${inr(S.pay)} each. The winner gives up ${inr(q.shared + q.fee)}. After the commission, the rest is shared, so each member pays ${inr(q.pay)} in month ${S.take}, not ${inr(S.pay)}.` : `${n} members bring ${inr(S.pay)} each. In month ${S.take} only the commission comes off, so there is nothing to share.`;
+  segs($('seg'), [['#5b91ff', q.prize], ['#fff', q.shared], ['#8f98ab', q.fee]]);
+  $('segr').innerHTML = rows([['#5b91ff', 'To the winner', pc(q.prize), inr(q.prize)], ['#fff', 'Shared by all members', pc(q.shared), inr(q.shared)], ['#8f98ab', 'Foreman’s commission', pc(q.fee), inr(q.fee)], ['', 'One month’s total', '', inr(K.pot)]]);
+  const rest = n - S.take;
+  $('climbs').textContent = `By month ${S.take} you have paid ${inr(K.paid[S.take])} and you receive ${inr(q.prize)}. ` + (rest ? `Then you keep paying for ${plural(rest, 'more month')}: another ${inr(total - K.paid[S.take])}.` : 'That was your last payment, because you waited until the end.');
+  $('yr').max = n; $('yr').value = S.take; drawFallChit(); fit();
+}
+const draw = from => loan ? from && /^(ra|rb|fa|fb)$/.test(from) ? drawOffers() : drawLoan(from) : drawChit(from);
+
+/* ---------- messages: they open in the visitor's own app ---------- */
+const link = text => G.email ? `mailto:${G.email}?subject=${encodeURIComponent(G.subject)}&body=${encodeURIComponent(text.replace(/\n/g, '\r\n'))}`
+  : G.via === 'wa' ? `https://wa.me/${G.tel}?text=${encodeURIComponent(text)}` : `sms:+${G.tel}?body=${encodeURIComponent(text)}`;
+const app = G.email ? 'email' : G.via === 'wa' ? 'WhatsApp' : 'text message';
+const go = text => { G.via === 'wa' && !G.email ? window.open(link(text), '_blank', 'noopener') : location.href = link(text); };
+const hello = `Vanakkam ${G.name}`;
+$('send').textContent = G.email ? 'Open as an email' : G.via === 'wa' ? 'Open in WhatsApp' : 'Open as a text message';
+pills('why', 'why', G.why);
+const why = () => $('form').elements.why.value;
+const text = () => { const me = $('who').value.trim() || '____'; return loan ? `${hello}, I’m ${me}. I want to ask about ${G.types ? 'a ' + S.type.toLowerCase() + ' loan' : 'a home loan'}.
+${G.whyl}: ${why().toLowerCase()}
+Amount: ${inr(S.amt)} (${words(S.amt)})
+Time: ${plural(S.yrs, 'year')}
+My estimate at an example rate of ${S.rate}%: ${inr(P1.emi)} a month
+What are today’s rate and charges, and what do you charge?` : `${hello}, I’m ${me}. I want to ask about a chit.
+${G.whyl}: ${why().toLowerCase()}
+Members: ${S.mem}
+Monthly amount: ${inr(S.pay)}
+I might take the money in month ${S.take}
+Do you have a group like this? What is the commission, and can I see its registration details?`; };
+const refresh = () => { $('note').textContent = text(); $('done').textContent = ''; };
+$('form').oninput = refresh;
+document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { refresh(); $('dlg').showModal(); });
+document.querySelector('[data-close]').onclick = () => $('dlg').close();
+$('dlg').onclick = e => { if (e.target === $('dlg')) $('dlg').close(); };
+$('form').onsubmit = e => { e.preventDefault(); refresh(); go(text()); $('done').textContent = `Your ${app} should open with the message written. Read it, then press send.`; };
+$('qs').innerHTML = G.asks.map(q => `<li><a href="${link(`${hello}. ${q}`).replace(/"/g, '&quot;')}">${q}<em>${G.email ? 'Email' : G.via === 'wa' ? 'WhatsApp' : 'Text'}</em></a></li>`).join('');
+
+/* ---------- papers ---------- */
+const have = new Set();
+pills('job', 'job', Object.keys(G.docs));
+const job = () => document.querySelector('[name=job]:checked').value, items = () => [...G.docs[job()], ...G.also];
+const tick = (list, on) => list.map(v => `<label><input type="checkbox" value="${v}"${on(v) ? ' checked' : ''}>${v}</label>`).join('');
+const tally = () => { const l = items(); $('count').textContent = `${l.filter(v => have.has(v)).length} of ${l.length} ready`; };
+const list = () => { $('list').innerHTML = tick(items(), v => have.has(v)); tally(); };
+$('job').onchange = list; list();
+$('list').onchange = e => { have[e.target.checked ? 'add' : 'delete'](e.target.value); tally(); };
+$('docb').onclick = () => { const l = items(), a = l.filter(v => have.has(v)), b = l.filter(v => !have.has(v)); go(`${hello}. ${G.docask}\nMy work: ${job().toLowerCase()}${a.length ? '\nI have:\n- ' + a.join('\n- ') : ''}${b.length ? '\nI don’t have yet:\n- ' + b.join('\n- ') : ''}\nWhich of these do I need, and is anything missing?`); };
+if ($('regs')) {
+  $('regs').innerHTML = tick(G.regs, () => true);
+  $('regb').onclick = () => { const l = [...$('regs').querySelectorAll(':checked')].map(x => x.value); go(`${hello}. Before I join a chit group, ${l.length ? 'can I see these details?\n- ' + l.join('\n- ') : 'which registration details can you show me?'}`); };
+}
+
+/* ---------- start ---------- */
+const drag = (svg, input, redraw) => {
+  const move = e => { const b = svg.getBoundingClientRect(); input.value = Math.round(+input.min + (e.clientX - b.left) / b.width * (input.max - input.min)); redraw(); };
+  svg.onpointerdown = move; svg.onpointermove = e => { if (e.buttons || e.pointerType === 'mouse') move(e); };
+};
+if (loan) {
+  control('amt', 10000, 100000000, 1, {comma: true, list: G.types ? steps([25000, 1e6, 25000], [1e6, 5e6, 1e5], [5e6, 2e7, 5e5]) : steps([1e5, 5e6, 50000], [5e6, 2e7, 5e5])});
+  control('yrs', 1, 30, 1); control('rate', 0, 36, .05); $('rateR').max = 24; C.rate.set(S.rate);
+  control('ra', 0, 36, .01); control('rb', 0, 36, .01); control('fa', 0, 1e7, 1, {comma: true}); control('fb', 0, 1e7, 1, {comma: true});
+  if (G.types) { pills('type', 'type', Object.keys(G.types), S.type); $('type').onchange = e => { S.type = e.target.value; const [a, y, r] = G.types[S.type]; C.amt.set(a); C.yrs.set(y); C.rate.set(r); C.rb.set(r + 1); draw(); }; }
+  $('yr').oninput = drawFall; $('mon').oninput = drawMonth;
+  $('ex').oninput = () => { extraShare = $('ex').value / P1.emi; drawExtra(); };
+  drag($('fall'), $('yr'), drawFall);
+  $('cells').onclick = e => { const i = [...$('cells').children].indexOf(e.target); if (i >= 0) { $('mon').value = i + 1; drawMonth(); } };
+} else {
+  control('mem', 5, 50, 1); control('pay', 100, 500000, 1, {comma: true, list: steps([500, 10000, 500], [10000, 50000, 2500], [50000, 1e5, 10000])});
+  control('com', 0, 7, .5); control('disc', 0, 40, .5);
+  $('months').onclick = e => { const i = [...$('months').children].indexOf(e.target); if (i >= 0) { S.take = i + 1; draw('take'); } };
+  $('yr').oninput = drawFallChit; drag($('fall'), $('yr'), drawFallChit);
+}
+draw();
+let wide = innerWidth;
+addEventListener('resize', () => { if (innerWidth !== wide) { wide = innerWidth; loan ? (drawFall(), drawExtra(), fit()) : (drawFallChit(), fit()); } });
+</script>
+</body>
+</html>

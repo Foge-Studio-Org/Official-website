@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>V.B.K. Computers, computers in Annamalai Nagar</title>
+<meta name="description" content="On Tajmahal Salai, great things go up piece by piece. Build a PC part by part and ask V.B.K. Computers for the price.">
+<meta property="og:title" content="V.B.K. Computers">
+<meta property="og:description" content="On Tajmahal Salai, great things go up piece by piece.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1699905527162-8b932a8e9206?w=1200&amp;h=630&amp;fit=crop&amp;q=70&amp;auto=format">
+<meta name="theme-color" content="#e9ebee">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@700&family=Figtree:wght@400..800&display=swap">
+<style>
+:root{--pad:20px;--r:14px;
+ --bg:#fff;--fg:#0b0d10;--mut:#565c64;--line:#d5d9de;--card:#eff1f4;--acc:#0a5fe6;--on:#fff;--pick:#d8e7ff;--link:#0a5fe6;
+ --hb:linear-gradient(#e9ebee,#fff 88%);--hs:#eceef1;--hf:#0b0d10;--hm:#4c525a;--tile:#fff;--tl:#c9ced5;
+ --case:#17191c;--case2:#2b2e33;--case3:#050607;--in:#14171b;--in2:#23272d;--lite:#5fb0ff;--sh:.42;
+ --ff:"Figtree";--fw:700;--fs:0em}
+.black{--bg:#0a0a0b;--fg:#f4f4f2;--mut:#a9abaf;--line:#2e3034;--card:#18191c;--acc:#ff6426;--on:#160500;--pick:#3a1c10;--link:#ff8a59;
+ --hb:#0a0a0b;--hs:#0a0a0b;--hf:#fff;--hm:#b4b6ba;--tile:#18191c;--tl:#3b3e44;
+ --case:#24272b;--case2:#474c54;--case3:#101113;--in:#0f1114;--in2:#1d2025;--lite:#ff8347;--sh:.9;--ff:"Saira";--fw:600;--fs:-.01em}
+.cobalt{--acc:#0b3fd9;--on:#fff;--link:#0b3fd9;--pick:#dbe4ff;--hb:#0b3fd9;--hs:#0b3fd9;--hf:#fff;--hm:#dce5ff;--tile:#0934b6;--tl:#5a80f0;
+ --case:#eceff3;--case2:#fff;--case3:#b9c0ca;--in:#c3cad4;--in2:#e2e6ec;--lite:#bfe0ff;--ff:"Bricolage Grotesque";--fw:800;--fs:-.02em}
+.yellow{--bg:#fff;--acc:#111;--on:#ffc61a;--link:#111;--pick:#ffe48f;--card:#f3f2ee;--hb:#ffc61a;--hs:#ffc61a;--hf:#111;--hm:#3d3000;--tile:#ffd85c;--tl:#a87f00;
+ --lite:#ffd447;--ff:"Archivo";--fw:900;--fs:-.02em}
+/* white cases need a softer top vent */
+.cobalt .ct,.pcb .ct{background:radial-gradient(circle,#59626c55 1.6px,#0000 2.2px) 0 0/9px 9px,linear-gradient(95deg,var(--case),var(--case2))}
+.pcb{--bg:#f3f6f3;--fg:#0c1c15;--mut:#4b5d54;--line:#cbd6ce;--card:#e2eae4;--acc:#0c5a3b;--on:#fff;--link:#0c5a3b;--pick:#c6e6d2;--hb:#0c4a32;--hs:#0c4a32;--hf:#fff;--hm:#cfe6d9;--tile:#0a3d29;--tl:#4b8d70;
+ --case:#eef1ee;--case2:#fff;--case3:#b6c0ba;--in:#bfcac4;--in2:#dfe7e2;--lite:#ffd9a0;--ff:"Sora";--fw:700;--fs:-.03em}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:16px;background:var(--bg)}
+body{font:400 1.0625rem/1.5 var(--ff),"Anek Tamil",system-ui,sans-serif;color:var(--fg);background:var(--bg);padding-bottom:calc(74px + env(safe-area-inset-bottom));overflow-x:clip;overflow-wrap:break-word}
+.yellow{font-stretch:100%}.yellow h1,.yellow h2{font-stretch:112%}
+body:has(dialog[open]){overflow:hidden}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:left;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.top :focus-visible{outline-color:var(--hf)}
+h1,h2,h3{font-weight:var(--fw);letter-spacing:var(--fs);line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(1.95rem,7.6vw,3.7rem)}
+h3{font-size:1.25rem;line-height:1.2}
+.wrap{max-width:1300px;margin:0 auto;padding-inline:var(--pad)}
+.soft{color:var(--mut);max-width:36em}
+h2+.soft,h1+.soft{margin-top:14px;font-size:1.125rem}
+.top #laptop{padding:14px 0 56px}
+.top #laptop .lapart{background:#fff}
+.lower{margin-top:76px;padding-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 22px;border-radius:10px;background:var(--acc);color:var(--on);font-weight:700;text-decoration:none;text-align:center;line-height:1.2}
+.btn:active{transform:translateY(2px)}
+.btn.line{background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}
+.strip{padding:8px 10px;font-size:.8rem;text-align:center;line-height:1.35;background:var(--bg)}
+section{padding-block:76px 0}
+
+/* opening */
+.top{background:var(--hb);color:var(--hf)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;font-weight:700;padding-block:8px}
+.head>p{font-size:1.14rem;line-height:1.15}
+.head small{display:block;font-size:.88rem;font-weight:500;color:var(--hm);margin-top:2px}
+.head nav{display:none}
+.head>.tel{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.say{padding-block:14px 4px}
+h1{font-size:clamp(1.9rem,8.7vw,4.4rem);max-width:13em}
+.say p{color:var(--hm);margin-top:10px;max-width:33em;line-height:1.42}
+h1 span{display:inline-block}
+.pcb .say p{font-size:.95rem;letter-spacing:-.015em}
+.bench{padding-bottom:34px}
+.stage{position:sticky;top:0;z-index:3;height:clamp(262px,43svh,430px);margin-inline:calc(var(--pad)*-1);background:var(--hs);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;overflow:hidden}
+.stage:active{cursor:grabbing}
+.views{position:absolute;inset:0 8px 0 auto;display:flex;flex-direction:column;justify-content:center;gap:6px;z-index:2;pointer-events:none}
+.views button{pointer-events:auto;min-height:44px;width:70px;text-align:center;font-weight:600;font-size:.95rem;color:var(--hf);border-radius:9px}
+.views button[aria-pressed=true]{box-shadow:inset 0 0 0 1.5px currentColor}
+.black .stage::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse 95% 88% at 104% 104%,#0000 0 21px,#ff64262b 23px 24px,#0000 28px 37px,#ffffff17 38px 39px,#ff642617 41px 46px,#0000 50px 66px);-webkit-mask:linear-gradient(115deg,#0000 34%,#000 82%);mask:linear-gradient(115deg,#0000 34%,#000 82%)}
+.pcb .stage::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240' fill='none' stroke='%23237a57' stroke-width='2'%3E%3Cpath d='M0 40h90l40 40h110l40-40h80M0 60h80l44 44h60l44-44h132M0 200h120l36-36h84l36 36h84M60 240v-40M240 60V0M60 0v40M240 240v-76'/%3E%3Cg fill='%230c4a32'%3E%3Ccircle cx='60' cy='40' r='5'/%3E%3Ccircle cx='60' cy='200' r='5'/%3E%3Ccircle cx='240' cy='164' r='5'/%3E%3Ccircle cx='240' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E") 50% 30%;-webkit-mask:radial-gradient(closest-side,#000 40%,#0000);mask:radial-gradient(closest-side,#000 40%,#0000)}
+
+/* builder panel */
+.lab{display:block;font-weight:700;margin:0 0 9px;padding:0}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.uses button,.tiles>button{min-height:52px;padding:8px 13px;border-radius:10px;background:var(--tile);box-shadow:inset 0 0 0 1.5px var(--tl);line-height:1.22}
+.uses button{font-weight:600}
+.uses button[aria-pressed=true]{background:var(--hf);color:var(--hs);box-shadow:none}
+.panel{padding-top:16px}
+.rowhead{display:flex;justify-content:space-between;align-items:center;margin:20px 0 4px}
+.rowhead .lab{margin:0}
+.txt{min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px;padding:0 2px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tiles>button{min-height:66px}
+.tiles>button span{display:block;font-size:.88rem;color:var(--hm)}
+.tiles>button b{display:block;font-weight:700;font-size:1rem}
+.tiles>button.none b{font-weight:500}
+.tiles>button[aria-expanded=true]{box-shadow:inset 0 0 0 2.5px var(--hf)}
+.top .tiles>button:focus-visible,.top .uses button:focus-visible{outline-offset:2px}
+.pick{grid-column:1/-1;background:var(--bg);color:var(--fg);border-radius:var(--r);padding:12px 14px 14px;scroll-margin:46svh 0 90px}
+.pick header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pick .opts{display:grid;gap:8px}
+.pick .opts button{padding:10px 13px;min-height:54px;border-radius:9px;box-shadow:inset 0 0 0 1.5px var(--line);line-height:1.28}
+.pick .opts b{display:block;font-weight:700}
+.pick .opts span{color:var(--mut);font-size:.95rem}
+.pick .opts [aria-pressed=true]{background:var(--pick);box-shadow:inset 0 0 0 2px var(--acc)}
+.pick .opts [aria-pressed=true] span{color:inherit}
+.pick .opts :disabled{cursor:not-allowed;background:var(--card);box-shadow:none}
+.pick .opts :disabled b{color:var(--mut);font-weight:500}
+.fit{margin:16px 0 14px;min-height:3em;line-height:1.42}
+.fit b{display:block}
+.extra{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{position:relative;display:inline-grid;place-items:center;min-height:46px;padding:6px 15px;border-radius:9px;box-shadow:inset 0 0 0 1.5px var(--cl,var(--mut));cursor:pointer;line-height:1.2;font-weight:600}
+.chip input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0}
+.chip:has(:checked){background:var(--fg);color:var(--bg);box-shadow:none}
+.chip:has(:focus-visible){outline:3px solid var(--link);outline-offset:2px}
+.top .chip{--cl:var(--tl);background:var(--tile)}
+.top .chip:has(:checked){background:var(--hf);color:var(--hs)}
+.top .panel>.btn{width:100%}
+.cobalt .top .btn,.pcb .top .btn{background:#fff;color:var(--acc)}
+
+/* the PC: real planes in 3D, so turning it shows real depth */
+.cam{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 34%;pointer-events:none}
+.pc{position:absolute;left:50%;top:47%;width:0;height:0;transform-style:preserve-3d;transform:scale(var(--s,.6)) rotateX(var(--t,-9deg)) rotateY(var(--a,-36deg))}
+.pc .p{position:absolute;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.9,.25,1)}
+.pc .p.off{transform:translate3d(0,-26px,250px);transition:none}
+.f{position:absolute;backface-visibility:hidden;transition:opacity .25s}
+.off .f{opacity:0;transition:none}
+.f svg{display:block;width:100%;height:100%;overflow:visible}
+.two{backface-visibility:visible}
+.c1{background:linear-gradient(100deg,var(--case2),var(--case) 45%)}
+.c2{background:linear-gradient(var(--case),var(--case3))}
+.ct{background:radial-gradient(circle,#0007 1.7px,#0000 2.1px) 0 0/8px 8px,linear-gradient(95deg,var(--case),var(--case2))}
+.wall{background:linear-gradient(90deg,#0005,#0000 30%),linear-gradient(var(--in2),var(--in))}
+.wall::after,.floor::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .8s;background:radial-gradient(ellipse at 88% 36%,var(--lite),#0000 58%)}
+.run .wall::after{opacity:.4}.run .floor::after{opacity:.35}
+.rear{background:linear-gradient(90deg,var(--in),var(--in2))}
+.shr{background:linear-gradient(180deg,var(--case2),var(--case) 22%,var(--case3))}
+.shrt{background:linear-gradient(90deg,var(--in),var(--case2))}
+.glass{border:2px solid #ffffff38;background:linear-gradient(112deg,#fff0 0 24%,#ffffff24 24.4% 37%,#fff0 37.4% 42%,#ffffff14 42.4% 46%,#fff0 46.4%) calc(var(--g,0)*1px) 0/140% 100%}
+.metal{background:linear-gradient(120deg,#d9dde2,#8d949d 55%,#c3c9d0)}
+.dk{background:linear-gradient(#34383e,#1b1d21)}
+.dk2{background:linear-gradient(90deg,#26292e,#0f1012)}
+.fins{background:repeating-linear-gradient(90deg,#c9ced5 0 2px,#5d646d 2px 5px)}
+.finsv{background:repeating-linear-gradient(#c9ced5 0 2px,#4b5159 2px 6px)}
+.rad{background:repeating-linear-gradient(90deg,#33373d 0 3px,#15171a 3px 6px)}
+.bar1{background:#6a7078;transition:background .6s,opacity .25s}
+.run .bar1{background:linear-gradient(#fff,var(--lite) 30% 70%,#fff)}
+.ring{stroke:#5d636b;transition:stroke .6s}
+.run .ring{stroke:var(--lite)}
+.run .ring.w{stroke:#fff}
+.sp{position:absolute;inset:0;animation:spin 1.5s linear infinite;animation-play-state:paused}
+.run .sp{animation-play-state:running}
+.idle .sp{animation-play-state:paused!important}
+.gpu .sp{animation-duration:2.1s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ground{background:radial-gradient(closest-side,rgb(0 0 0/var(--sh)),#0000)}
+.cast{background:radial-gradient(closest-side,#000a,#0000)}
+.find .f{opacity:.8}
+.find .p .f{opacity:.5}
+.find .p.hit .f{opacity:1;box-shadow:0 0 0 2.5px #ffd23f;border-radius:4px}
+.find .p.hit .two{box-shadow:none}
+.find .glass{opacity:.25}
+.find .ring,.find .ring.w{stroke:#5d636b}
+.find .hit .ring{stroke:#ffd23f}
+.find .wall::after,.find .floor::after{display:none}
+
+@media(min-width:900px){.top #laptop{padding:30px 0 90px}.top #laptop h1{max-width:20em}}
+
+/* spend */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.tabs button,.syms button{min-height:46px;padding:6px 15px;border-radius:9px;box-shadow:inset 0 0 0 1.5px var(--mut);font-weight:600;flex:none;line-height:1.25}
+.tabs [aria-pressed=true],.syms [aria-pressed=true]{background:var(--fg);color:var(--bg);box-shadow:none}
+.spend{margin-top:30px;display:grid;gap:24px}
+.spend dt{font-weight:var(--fw);letter-spacing:var(--fs);line-height:1.05}
+.spend dt small{display:block;font-size:1rem;letter-spacing:0;font-weight:600;color:var(--mut);margin-bottom:6px;line-height:1.3}
+.spend dd{margin:8px 0 0;max-width:34em;color:var(--mut)}
+.spend div:nth-child(1) dt{font-size:clamp(2.5rem,12.4vw,6.4rem)}
+.spend div:nth-child(2) dt{font-size:clamp(1.8rem,8vw,3.6rem)}
+.spend div:nth-child(3) dt{font-size:1.5rem}
+
+/* laptop */
+.lapbox{margin-top:26px;display:grid;gap:26px}
+.lapart{background:var(--card);border-radius:var(--r);padding:20px 14px 12px}
+.lapart svg{display:block;width:100%;height:auto}
+.lapart text{font:600 11px var(--ff),sans-serif;fill:var(--fg)}
+.lapart p{font-size:.95rem;color:var(--mut);margin:10px 6px 2px}
+.lapart #lid,.lapart #base{transition:transform .5s cubic-bezier(.2,.9,.25,1)}
+fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.specs{list-style:none;padding:0;margin:0 0 20px}
+.specs li{padding:10px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,6.2em) minmax(0,1fr);gap:10px}
+.specs li b{font-weight:600;color:var(--mut)}
+.checks{padding-left:1.15em;margin:8px 0 22px}
+.checks li{margin-bottom:5px}
+
+/* fault finder */
+.fault{margin-top:76px;background:#101214;color:#fff;padding-block:64px 52px;--mut:#b6bac0;--line:#3a3e44;--fg:#fff;--bg:#101214;--link:#fff;--card:#1c1f23;
+ --case:#2a2d32;--case2:#4c5159;--case3:#15171a;--in:#15181c;--in2:#22262b}
+.black .fault{background:#17181b;--bg:#17181b}
+#stage .cam{right:70px}
+.find-stage{position:relative;height:300px;margin:14px calc(var(--pad)*-1) 0;overflow:hidden}
+.syms{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.find-stage{scroll-margin-bottom:200px}
+.ans{margin-top:14px;min-height:15.5em}
+.ans h3{font-size:1.55rem;margin-bottom:8px}
+.ans p{margin-bottom:12px;max-width:34em}
+.fault .btn{background:#fff;color:#101214}
+
+/* hand over */
+.over .wrap{display:grid;gap:28px}
+.over img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:var(--card)}
+.over figcaption{margin-top:9px;color:var(--mut);font-size:.98rem}
+.over ol{padding:0;list-style:none;margin-top:22px}
+.over li{padding:13px 0;border-top:1px solid var(--line)}
+.over li b{display:block}
+.over li span{color:var(--mut)}
+
+/* many computers */
+.many output{margin-top:22px;font-weight:var(--fw);font-size:clamp(3.6rem,19vw,8rem);line-height:.95;letter-spacing:-.04em;display:block;font-variant-numeric:tabular-nums}
+.many output small{font-size:1.2rem;letter-spacing:0;font-weight:600;margin-left:.4em}
+input[type=range]{width:100%;height:48px;margin:6px 0 0;accent-color:var(--acc);cursor:pointer;display:block}
+.black input[type=range]{accent-color:#ff6426}
+.desks{display:flex;flex-wrap:wrap;gap:8px 7px;min-height:118px;align-content:flex-start;margin:14px 0 20px}
+.desks i{width:34px;height:31px;flex:none;background:linear-gradient(var(--fg) 0 0) 0 0/100% 22px no-repeat,linear-gradient(var(--fg) 0 0) 50% 22px/6px 5px no-repeat,linear-gradient(var(--fg) 0 0) 50% 100%/18px 3px no-repeat;position:relative}
+.desks i::after{content:"";position:absolute;inset:3px 3px 12px;background:var(--pick)}
+.need{margin:4px 0 22px;max-width:34em}
+
+/* power cut */
+.cut{margin-top:76px;background:var(--acc);color:var(--on);padding-block:60px}
+.cobalt .cut{background:#0a1f66}
+.black .cut{background:#ff6426}
+.yellow .cut{background:#ffc61a;color:#111}
+.cut .va{font-weight:var(--fw);font-size:clamp(3.8rem,21vw,10rem);line-height:.9;letter-spacing:-.05em;margin:24px 0 8px;display:block}
+.cut p{max-width:33em}
+.cut p+p{margin-top:12px}
+.cut .grid{display:grid;gap:26px}
+.cut :focus-visible{outline-color:currentColor}
+
+/* ask */
+.ask ul{list-style:none;padding:0;margin-top:24px;border-bottom:1px solid var(--line)}
+.ask li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;font-weight:600;font-size:1.1rem;line-height:1.28}
+.ask em{font-style:normal;flex:none;color:var(--link);font-size:.98rem;text-decoration:underline;text-underline-offset:4px}
+[lang=ta]{font-family:"Anek Tamil",sans-serif;font-weight:700;line-height:1.25}
+.ask [lang=ta]{font-size:1.5rem;margin-top:10px}
+
+/* visit */
+.visit{padding-block:76px 60px}
+.visit address{font-style:normal;font-size:1.2rem;margin:18px 0 24px;max-width:26em}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:18px var(--pad) 24px;font-size:.9rem;text-align:center;color:var(--mut);border-top:1px solid var(--line)}
+
+.dock{position:fixed;inset:auto 0 0;z-index:5;display:flex;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+.dock .btn:first-child{flex:1}
+/* Netlify adds a 64px badge at the bottom on its free plan: keep our buttons above it */
+:root:has(#nl-badge-frame) .dock{padding-bottom:68px}
+:root:has(#nl-badge-frame) body{padding-bottom:142px}
+
+dialog{border:0;padding:0;width:100%;max-width:540px;max-height:92dvh;margin:auto auto 0;border-radius:18px 18px 0 0;color:var(--fg);background:var(--bg);overscroll-behavior:contain}
+dialog::backdrop{background:#000b}
+dialog[open]{animation:up .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(60px)}}
+.dh{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg);padding:16px var(--pad) 8px}
+.dh h2{font-size:1.5rem}
+.x{width:44px;height:44px;flex:none;font-size:1.7rem;line-height:1;text-align:center}
+form{padding:10px var(--pad) calc(20px + env(safe-area-inset-bottom))}
+.field{width:100%;min-height:52px;padding:12px 14px;border:1.5px solid var(--mut);border-radius:9px;background:var(--bg);margin-bottom:18px}
+.note{background:var(--card);border-radius:12px;padding:14px 16px;margin-bottom:14px;overflow-wrap:anywhere;white-space:pre-line}
+form .btn{width:100%}
+.done{margin-top:12px;min-height:1.5em}
+
+@media(max-width:899px){.wide{display:none}}
+@media(min-width:900px){
+ :root{--pad:40px}
+ body,:root:has(#nl-badge-frame) body{padding-bottom:0}
+ .dock{display:none}
+ section{padding-top:130px}
+ .head{padding-block:14px}
+ .head>.tel{display:none}
+ .head nav{display:flex;gap:4px;align-items:center;font-weight:600}
+ .head nav a:not(.btn){padding:12px 14px;text-decoration:none}
+ .head nav .btn{min-height:46px;margin-left:10px}
+ .bench{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(400px,1fr);grid-template-rows:auto 1fr;column-gap:44px;padding-bottom:70px}
+ .stage{grid-area:1/1/3/2;height:min(calc(100svh - 24px),760px);top:12px;margin:0;background:none}
+ .views{inset:auto 0 14px;flex-direction:row;gap:8px}
+ .views button{width:96px}
+ .say{grid-area:1/2;padding-block:34px 6px}
+ .panel{grid-area:2/2}
+ h1{font-size:clamp(2.5rem,3.7vw,3.5rem)}
+ .pick{scroll-margin:40px}
+ .pick .opts{grid-template-columns:1fr 1fr}
+ .tiles{grid-template-columns:repeat(3,1fr)}
+ .black .bench{grid-template-columns:minmax(400px,1fr) minmax(0,1.32fr)}
+ .black .stage{grid-column:2;margin-right:-40px}
+ .black .stage::before{-webkit-mask:radial-gradient(closest-side,#000 45%,#0000);mask:radial-gradient(closest-side,#000 45%,#0000)}
+ .ans{margin-top:26px}
+ .black .say,.black .panel{grid-column:1}
+ .cobalt .bench{grid-template-columns:minmax(250px,.8fr) minmax(0,1.45fr) minmax(330px,1fr);column-gap:26px}
+ .cobalt .stage{grid-area:1/2/3/3}
+ .cobalt .say{grid-area:1/1}
+ .cobalt .panel{grid-area:1/3/3/4;padding-top:40px}
+ .cobalt .tiles{grid-template-columns:1fr 1fr}
+ .cobalt .pick .opts{grid-template-columns:1fr}
+ .cobalt h1{font-size:clamp(2.4rem,3.8vw,3.7rem)}
+ .yellow .say{grid-area:1/1/2/3;padding:22px 0 14px}
+ .yellow .bench{grid-template-rows:auto auto}
+ .yellow h1{font-size:clamp(3rem,4.9vw,5rem);max-width:17em}
+ .yellow .stage{grid-area:2/1/3/2;height:min(calc(100svh - 110px),700px)}
+ #stage .cam{inset:0 0 62px}
+ .spend{grid-template-columns:1.7fr 1fr;gap:34px 60px;margin-top:44px}
+ .spend div:first-child{grid-row:span 2}
+ .lapbox{grid-template-columns:1.1fr 1fr;gap:60px;margin-top:44px;align-items:start}
+ .lapart{padding:34px;position:sticky;top:20px}
+ .fault,.cut{margin-top:130px;padding-block:110px}
+ .fault .wrap{display:grid;grid-template-columns:1fr 1.15fr;column-gap:50px;align-items:start}
+ .find-stage{grid-column:2;grid-row:1/9;height:600px;margin:0}
+ .fault .wrap>:not(.find-stage){grid-column:1}
+ .over .wrap{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+ .over img{aspect-ratio:1/1.02}
+ .many .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px 64px;align-items:start}
+ .desks{min-height:160px}
+ .desks i{width:42px;height:38px;background-size:100% 28px,7px 6px,22px 4px;background-position:0 0,50% 28px,50% 100%}
+ .desks i::after{inset:3px 3px 13px}
+ .cut .grid{grid-template-columns:1.2fr 1fr;gap:64px;align-items:end}
+ .ask .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+ .ask ul{margin-top:0}
+ .visit{padding-block:130px 110px}
+ .visit h2{font-size:clamp(3rem,6vw,5.6rem)}
+ .visit address{font-size:1.5rem}
+ dialog{margin:auto;border-radius:18px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="white">
+<p class="strip">Sample design by Foge Studio. Not the official website.</p>
+
+<header class="top">
+ <div class="wrap">
+  <div class="head">
+   <p>V.B.K. Computers<small>Computers on Tajmahal Salai</small></p>
+   <nav aria-label="Sections"><a href="#build">Build a PC</a><a href="#laptop">Laptops</a><a href="#fault">Slow or broken</a><a href="#visit">Find the shop</a><a class="btn" href="tel:+919843055820">Call</a></nav>
+   <a class="tel" href="tel:+919843055820">Call</a>
+  </div>
+  <!--build-->
+  <div class="bench" id="build">
+   <div class="say"><h1><span>On Tajmahal Salai, great things go up piece by piece.</span></h1><p>Choose the parts and watch the case fill up. Then send the list to the shop for a price.</p></div>
+   <div class="stage" id="stage"><div class="cam"><div class="pc" id="pc" role="img" aria-label="Drawing of a glass PC case that fills with the parts you choose"></div></div>
+    <div class="views" role="group" aria-label="Turn the PC"><button data-a="0">Side</button><button data-a="-38">Corner</button><button data-a="-84">Front</button></div></div>
+   <div class="panel">
+    <p class="lab" id="ul">What is it for?</p>
+    <div class="uses" id="uses" role="group" aria-labelledby="ul"></div>
+    <div class="rowhead"><p class="lab">Parts. Tap one to change it.</p><button class="txt" id="empty">Empty the case</button></div>
+    <div class="tiles" id="tiles"></div>
+    <p class="fit" id="fit" role="status"></p>
+    <p class="lab">Also ask about</p>
+    <div class="extra" id="extra"></div>
+    <button class="btn" data-msg="build">Ask the price of this PC</button>
+   </div>
+  </div>
+  <!--/build-->
+ </div>
+</header>
+
+<main>
+<section id="spend"><div class="wrap">
+ <h2>Where the money should go first</h2>
+ <div class="tabs" id="stabs" role="group" aria-label="What the computer is for"></div>
+ <dl class="spend" id="splist" aria-live="polite"></dl>
+</div></section>
+
+<!--laptop-->
+<section id="laptop"><div class="wrap">
+ <h2>Buying a laptop instead?</h2>
+ <p class="soft">Answer three things. You get a short list to compare every laptop against, in any shop.</p>
+ <div class="lapbox">
+  <div class="lapart"><svg viewBox="0 0 440 268" role="img" aria-label="Laptop size next to a sheet of A4 paper">
+   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2f73"/><stop offset=".6" stop-color="#4b93e6"/></linearGradient><clipPath id="sc"><rect x="-147" y="-195" width="294" height="183" rx="2"/></clipPath><linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f3f5"/><stop offset="1" stop-color="#9aa1a9"/></linearGradient></defs>
+   <g id="lid"><rect x="-155" y="-203" width="310" height="203" rx="9" fill="#0c0d0f"/><rect x="-155" y="-203" width="310" height="203" rx="9" fill="none" stroke="#8b9199" stroke-width="2"/><rect x="-147" y="-195" width="294" height="183" rx="2" fill="#11306b"/><g clip-path="url(#sc)"><rect x="-147" y="-195" width="294" height="183" fill="url(#sky)"/><path d="M-150 -84C-100 -128 -52 -112 -8 -78S96 -40 150 -104V0H-150Z" fill="#1d5fc4"/><path d="M-150 -52C-88 -86 -30 -66 22 -44S112 -26 150 -62V0H-150Z" fill="#123f8f"/><path d="M-150 -30C-80 -50 0 -20 60 -26S120 -30 150 -40V0H-150Z" fill="#0b2a63"/><path d="M-60 -195L-147 -60V-195Z" fill="#fff" opacity=".08"/></g><circle cx="0" cy="-199" r="1.6" fill="#59606a"/></g>
+   <g id="base"><path d="M-172 0H172L186 11Q186 17 178 17H-178Q-186 17 -186 11Z" fill="url(#alu)"/><path d="M-30 0H30Q28 6 22 6H-22Q-28 6 -30 0Z" fill="#7b828b"/></g>
+   <g transform="translate(330 82)"><path d="M0 0H88L105 17V148H0Z" fill="#fff" stroke="#8b9199" stroke-width="1.5"/><path d="M88 0V17H105Z" fill="#dfe3e7" stroke="#8b9199" stroke-width="1.5"/><text x="62" y="86" style="font-size:19px;fill:#0b0d10">A4</text></g>
+   <text id="inch" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#fff"></text>
+  </svg><p>Drawn to scale beside an A4 sheet. Models differ a little.</p></div>
+  <div>
+   <form id="lapf" style="padding:0">
+   <fieldset><legend class="lab">Mostly for</legend><div class="chips" data-chips="lu"></div></fieldset>
+   <fieldset><legend class="lab">Will you carry it?</legend><div class="chips" data-chips="lc"></div></fieldset>
+   <fieldset><legend class="lab">New or used?</legend><div class="chips" data-chips="ln"></div></fieldset></form>
+   <div aria-live="polite"><ul class="specs" id="lspec"></ul><h3 id="lch"></h3><ul class="checks" id="lcheck"></ul></div>
+   <button class="btn" data-msg="laptop">Ask about this laptop</button>
+  </div>
+ </div>
+</div></section>
+<!--/laptop-->
+
+<section class="fault" id="fault"><div class="wrap">
+ <h2>Slow or broken? Find the likely part.</h2>
+ <div class="syms" id="syms" role="group" aria-label="What is wrong"></div>
+ <div class="find-stage" id="fstage"><div class="cam"><div class="pc" id="pc2" role="img" aria-label="The likely part, lit up inside the PC"></div></div></div>
+ <div class="ans" id="ans" aria-live="polite"></div>
+ <div><button class="btn" data-msg="fault">Ask about this problem</button></div>
+</div></section>
+
+<section class="over"><div class="wrap">
+ <figure><img src="https://images.unsplash.com/photo-1769085795297-b45cc8c92f5b?w=900&amp;q=70&amp;auto=format" alt="Close view of a laptop fan with dust on its blades" loading="lazy" width="900" height="675"><figcaption>Dust on a laptop fan. It is a common reason for heat and noise.</figcaption></figure>
+ <div><h2>Before you leave a computer for repair</h2>
+ <ol><li><b>Copy your files</b><span>Photos, Tally data, school work. If it will not start, say the files matter before anyone resets it.</span></li>
+ <li><b>Sign out of banking and email</b><span>If you can still open it. Share the login PIN only, never your other passwords.</span></li>
+ <li><b>Take a photo of it</b><span>Front, back and the serial number on the sticker.</span></li>
+ <li><b>Ask before they open it</b><span>What will the check cost, and will they call you before changing a part?</span></li></ol></div>
+</div></section>
+
+<section class="many"><div class="wrap">
+ <div><h2>Need more than one?</h2><p class="soft">For an office, a school lab, a coaching centre or a billing counter.</p>
+ <output id="mo" for="mn"></output><label for="mn" class="lab" style="margin:12px 0 0">Slide to the number of computers</label><input type="range" id="mn" min="2" max="40" value="8"></div>
+ <div><div class="desks" id="desks" aria-hidden="true"></div>
+ <fieldset><legend class="lab">They will also need</legend><div class="chips" data-multi="mx"></div></fieldset>
+ <p class="need" id="need" role="status"></p>
+ <button class="btn" data-msg="many">Ask for a quote</button></div>
+</div></section>
+
+<section class="cut"><div class="wrap grid">
+ <div><h2>When the current goes</h2><strong class="va" id="va"></strong><p id="vat"></p></div>
+ <div><p>A UPS gives you a few minutes to save and shut down. It is not for working through a long power cut. A laptop has its own battery, so it does not need one.</p>
+ <p>Keep the PC off the floor and a hand away from the wall. Dust and trapped heat make fans loud and the processor slow.</p></div>
+</div></section>
+
+<section class="ask"><div class="wrap">
+ <div><h2>Ask before you pay</h2><p lang="ta">கேட்டுட்டு வாங்குங்க.</p></div>
+ <ul id="qs"></ul>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <h2>No. 3, Tajmahal Salai</h2>
+ <address>No. 3, Tajmahal Salai, Annamalai Nagar, Thillai Nagar, Trichy 620018</address>
+ <div class="acts"><a class="btn" href="tel:+919843055820">Call V.B.K. Computers</a></div>
+</div></section>
+</main>
+<footer>Sample website for V.B.K. Computers, designed by Foge Studio. The PC, laptop and photo here are examples, not the shop’s stock.</footer>
+
+<div class="dock"><button class="btn" data-msg="build">Ask the price of this PC</button><a class="btn line" href="tel:+919843055820">Call</a></div>
+
+<dialog id="dlg" aria-labelledby="dt">
+ <div class="dh"><h2 id="dt"></h2><button class="x" id="dx" aria-label="Close">×</button></div>
+ <form id="form">
+  <label class="lab" for="who">Your name</label><input class="field" id="who" autocomplete="given-name" maxlength="40" required>
+  <div id="budrow"><label class="lab" for="bud">Your budget in rupees, if you have one</label><input class="field" id="bud" inputmode="numeric" maxlength="12" autocomplete="off"></div>
+  <p class="lab">Your message</p><p class="note" id="note"></p>
+  <button class="btn" id="send"></button><p class="done" id="done" role="status"></p>
+ </form>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="bl" viewBox="0 0 120 120"><g id="b1"><path d="M55 47C44 34 48 15 68 10C79 11 86 15 90 20C74 22 66 32 67 47Z" fill="#4a5058"/><path d="M55 47C44 34 48 15 68 10C58 20 57 34 61 46Z" fill="#6d747d"/></g><use href="#b1" transform="rotate(51.4 60 60)"/><use href="#b1" transform="rotate(102.8 60 60)"/><use href="#b1" transform="rotate(154.3 60 60)"/><use href="#b1" transform="rotate(205.7 60 60)"/><use href="#b1" transform="rotate(257.1 60 60)"/><use href="#b1" transform="rotate(308.6 60 60)"/><circle cx="60" cy="60" r="18" fill="#23262b"/><circle cx="60" cy="60" r="18" fill="none" stroke="#5b616a" stroke-width="1.5"/><path d="M50 55A11 11 0 0 1 64 50" stroke="#8b929b" stroke-width="2" fill="none"/></symbol>
+</defs></svg>
+
+<script>
+const D = {"name": "V.B.K. Computers", "tel": "919843055820", "via": "sms", "use": 3, "open": ""}, $ = id => document.getElementById(id), wa = D.via === 'wa';
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const link = t => wa ? `https://wa.me/${D.tel}?text=${encodeURIComponent(t)}` : `sms:+${D.tel}?body=${encodeURIComponent(t)}`;
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+
+/* ---------- the parts, and what fits with what ---------- */
+const USES = ['Home and study', 'Office and billing', 'Design and video', 'Gaming'];
+const PARTS = {
+  cpu: ['Processor', [['Core i3 or Ryzen 3', 'Browsing, study, billing'], ['Core i5 or Ryzen 5', 'Busy office work and most games'], ['Core i7 or Ryzen 7', 'Video editing, heavy design'], ['Core i9 or Ryzen 9', 'Long 3D renders, big video projects']]],
+  cool: ['Cooler', [['Basic cooler', 'The small fan that comes with many processors'], ['Tower air cooler', 'Quieter, and handles more heat'], ['Liquid cooler', 'For the hottest processors']]],
+  ram: ['Memory', [['8 GB', 'Enough for study and billing'], ['16 GB', 'Many tabs, most games'], ['32 GB', 'Editing and design'], ['64 GB', 'Large video and 3D projects']]],
+  gpu: ['Graphics', [['Built-in graphics', 'No card. Fine for study and office'], ['Small card', 'Gaming at 1080p, light editing'], ['Medium card', 'Gaming at 1440p, video and design'], ['Large card', 'Gaming at 4K, heavy 3D']]],
+  ssd: ['Storage', [['500 GB SSD', 'Windows, documents, photos'], ['1 TB SSD', 'Room for games and projects'], ['1 TB SSD + 2 TB hard disk', 'Fast work, with space for backup'], ['2 TB SSD + 4 TB hard disk', 'For large video files']]],
+  psu: ['Power supply', [[450], [550], [650], [750], [850], [1000]].map(([w]) => [w + ' W', '', w])]
+};
+const KEYS = Object.keys(PARTS), PSU = PARTS.psu[1].map(p => p[2]);
+const CPUW = [90, 150, 200, 280], GPUW = [0, 130, 220, 330], COOLMIN = [0, 0, 1, 2];
+const PRESET = [[0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 2, 0], [2, 1, 2, 2, 2, 3], [1, 1, 1, 2, 1, 2]];
+// Rough full-load watts of the chosen parts; the supply should have about 40% spare
+const load = b => (b.cpu == null ? 0 : CPUW[b.cpu]) + GPUW[b.gpu || 0] + 60;
+const psuMin = b => PSU.findIndex(w => w >= load(b) * 1.4);
+const coolMin = b => COOLMIN[b.cpu || 0];
+/* shortcut: this checks heat and power only, not socket, case length or BIOS. The shop confirms those; add models when a shop gives a real parts list. */
+function settle(b) {
+  const said = [];
+  if (b.cool != null && b.cool < coolMin(b)) { b.cool = coolMin(b); said.push(`This processor runs hot, so the cooler is now a ${PARTS.cool[1][b.cool][0].toLowerCase()}.`); }
+  if (b.psu != null && b.psu < psuMin(b)) { b.psu = psuMin(b); said.push(`These parts need more power, so the supply is now ${PSU[b.psu]} W.`); }
+  return said;
+}
+const preset = u => Object.fromEntries(KEYS.map((k, i) => [k, PRESET[u][i]]));
+
+/* ---------- drawing the PC. Units are px in a 430 x 450 x 220 case, centre = 0 ---------- */
+const f = (w, h, x, y, z, r, c, inner = '') => `<div class="f ${c}" style="width:${w}px;height:${h}px;margin:${-h / 2}px 0 0 ${-w / 2}px;transform:translate3d(${x}px,${y}px,${z}px) ${r}">${inner}</div>`;
+const RX = 'rotateY(90deg)', TOP = 'rotateX(90deg)';
+const box = (w, h, d, x, y, z, front, side, top, fi = '', si = '', ti = '') =>
+  f(w, h, x, y, z + d / 2, '', front, fi) + f(d, h, x + w / 2, y, z, RX, side, si) + f(w, d, x, y - h / 2, z, TOP, top, ti);
+const svg = (w, h, s) => `<svg viewBox="0 0 ${w} ${h}">${s}</svg>`;
+const blades = '<div class="sp"><svg viewBox="0 0 120 120"><use href="#bl"/></svg></div>';
+const fan = `<svg viewBox="0 0 120 120" style="position:absolute"><rect width="120" height="120" rx="9" fill="#1d2024"/><rect x="1" y="1" width="118" height="118" rx="8" fill="none" stroke="#474c53"/><circle cx="60" cy="60" r="56" fill="#0a0b0d"/><g fill="#6c727a"><circle cx="9" cy="9" r="3"/><circle cx="111" cy="9" r="3"/><circle cx="9" cy="111" r="3"/><circle cx="111" cy="111" r="3"/></g></svg>${blades}<svg viewBox="0 0 120 120" style="position:absolute;inset:0"><circle class="ring" cx="60" cy="60" r="54" fill="none" stroke-width="5"/><circle class="ring w" cx="60" cy="60" r="54" fill="none" stroke-width="1.4"/></svg>`;
+const many = (n, g) => Array.from({length: n}, (_, i) => g(i)).join('');
+
+const BOARD = svg(270, 300, `<rect width="270" height="300" rx="5" fill="#1a1d21"/><rect x=".7" y=".7" width="268.6" height="298.6" rx="5" fill="none" stroke="#4a5058"/>
+<g stroke="#30363d" fill="none">${many(9, i => `<path d="M${150 + i * 4} 128V${168 + i * 3}L${120 + i * 9} ${196 + i * 3}V290"/>`)}${many(7, i => `<path d="M20 ${150 + i * 5}H${70 + i * 5}L${88 + i * 5} ${132 + i * 3}"/>`)}</g>
+<path d="M8 6H58V118L48 128H8Z" fill="#5b626b"/><path d="M8 6H58V118L48 128H8Z" fill="none" stroke="#89919b"/><g stroke="#3a4047" stroke-width="3">${many(9, i => `<path d="M14 ${20 + i * 11}H50"/>`)}</g>
+<path d="M66 8H168V38H78L66 28Z" fill="#565d66" stroke="#858d97"/><g stroke="#363c43" stroke-width="3">${many(11, i => `<path d="M${84 + i * 7.6} 13V33"/>`)}</g>
+<rect x="86" y="58" width="72" height="72" rx="4" fill="#2c3137" stroke="#6f7781"/><rect x="95" y="67" width="54" height="54" fill="#101215"/><g fill="#a88a45">${many(36, i => `<circle cx="${100 + i % 6 * 8.8}" cy="${72 + (i / 6 | 0) * 8.8}" r="1.1"/>`)}</g>
+<g>${many(4, i => `<rect x="${180 + i * 15}" y="22" width="8" height="136" rx="2" fill="${i % 2 ? '#4b525a' : '#2b3036'}" stroke="#6b727b" stroke-width=".7"/>`)}</g>
+<g fill="#8f969e">${many(8, i => `<circle cx="${72 + (i % 2) * 9}" cy="${52 + (i >> 1) * 15}" r="3.4"/>`)}</g>
+<rect x="246" y="58" width="16" height="66" rx="2" fill="#d6dade"/><g fill="#33383e">${many(24, i => `<rect x="${249 + i % 2 * 6}" y="${61 + (i >> 1) * 5.1}" width="4" height="3.6"/>`)}</g>
+<rect x="24" y="180" width="180" height="11" rx="2" fill="#aeb5bd"/><rect x="29" y="184" width="170" height="3" fill="#1a1d21"/><rect x="24" y="254" width="180" height="11" rx="2" fill="#363c43"/>
+<path d="M196 206H254V262L242 274H196Z" fill="#59606a" stroke="#858d97"/><path d="M206 262L246 214M218 266L250 228" stroke="#383e45" stroke-width="4"/><circle cx="40" cy="222" r="11" fill="#c5cad0" stroke="#7f868e"/>
+<g fill="#d6dade">${many(6, i => `<rect x="${30 + i * 26}" y="285" width="18" height="8" rx="1"/>`)}</g>`);
+
+const SSD = svg(110, 26, `<rect width="110" height="26" rx="3" fill="#7e8690"/><rect x=".6" y=".6" width="108.8" height="24.8" rx="3" fill="none" stroke="#c9ced4"/><g stroke="#555c65" stroke-width="2">${many(12, i => `<path d="M${40 + i * 5.4} 4V22"/>`)}</g><text x="8" y="17" font-size="10" font-weight="700" fill="#14161a">SSD</text>`);
+
+const cable = (n, d, w) => many(n, i => `<path d="${d(i)}" stroke="#0d0e10" stroke-width="${w + 1.4}"/><path d="${d(i)}" stroke="${i % 2 ? '#4a5058' : '#6a717a'}" stroke-width="${w}"/>`);
+
+const draw = {
+  board: () => f(270, 300, -66, -62, -97, '', '', BOARD),
+  cpu: () => f(50, 50, -79, -118, -93, '', 'metal', svg(50, 50, '<rect x="5" y="5" width="40" height="40" rx="4" fill="#b9c0c8" stroke="#7e858e"/><path d="M12 32H38M12 37H30" stroke="#7e858e" stroke-width="2"/><path d="M4 46L10 46L4 40Z" fill="#c9a24a"/>')),
+  cool: v => v === 0
+    ? f(92, 92, -79, -118, -82, '', 'two', svg(92, 92, `<g stroke="#a9b0b8" stroke-width="2.4">${many(30, i => `<path d="M46 10V26" transform="rotate(${i * 12} 46 46)"/>`)}</g>`)) + f(92, 92, -79, -118, -70, '', 'two', svg(92, 92, `<g stroke="#747b84" stroke-width="2.4">${many(30, i => `<path d="M46 5V26" transform="rotate(${i * 12 + 5} 46 46)"/>`)}</g>`)) + f(88, 88, -79, -118, -54, '', '', fan)
+    : v === 1
+    ? box(48, 124, 128, -92, -118, -28, '', 'finsv', 'fins', svg(48, 124, `<rect width="48" height="124" rx="2" fill="#30343a"/><rect x="1" y="1" width="46" height="122" rx="2" fill="none" stroke="#767d86"/>${many(8, i => `<circle cx="${14 + i % 2 * 20}" cy="${18 + (i >> 1) * 29}" r="5" fill="#c98f5f" stroke="#7a4e2c"/>`)}`)) + box(25, 124, 124, -54, -118, -28, 'dk', '', 'dk', svg(25, 124, '<rect class="ring" x="11" y="8" width="3" height="108" rx="1.5" fill="none" stroke-width="3"/>'), fan)
+    : box(268, 26, 128, -50, -207, -20, 'rad', 'dk2', 'dk') + box(262, 22, 124, -50, -182, -20, 'dk', 'dk2', 'dk', svg(262, 22, '<rect class="ring" x="8" y="10" width="116" height="2.4" fill="none" stroke-width="2.4"/><rect class="ring" x="138" y="10" width="116" height="2.4" fill="none" stroke-width="2.4"/>'))
+      + f(260, 150, 0, -135, -48, '', 'two', svg(260, 150, ['M64 74C120 92 172 74 176 34V26', 'M64 56C104 66 150 60 152 34V26'].map(d => `<g fill="none" stroke-linecap="round"><path d="${d}" stroke="#08090a" stroke-width="13"/><path d="${d}" stroke="#3b4047" stroke-width="8"/><path d="${d}" stroke="#6b727b" stroke-width="2"/></g>`).join('')))
+      + box(74, 74, 30, -79, -118, -72, '', 'dk2', 'dk') + f(74, 74, -79, -118, -56, '', '', svg(74, 74, '<rect width="74" height="74" rx="14" fill="#1b1e22" stroke="#59606a"/><circle cx="37" cy="37" r="29" fill="#060708"/><circle class="ring" cx="37" cy="37" r="29" fill="none" stroke-width="4"/><circle class="ring" cx="37" cy="37" r="18" fill="none" stroke-width="1.6"/><circle class="ring w" cx="37" cy="37" r="7" fill="none" stroke-width="2"/>')),
+  ram: v => [[1], [1, 3], [1, 3], [0, 1, 2, 3]][v].map(i => box(9, 136, v > 1 ? 46 : 36, -17 + i * 15, -122, v > 1 ? -73 : -78, 'bar1', 'dk2', 'dk', '', svg(46, 136, '<rect x="3" y="4" width="40" height="128" rx="3" fill="#3a3f46" stroke="#5f666f"/><path d="M12 40L34 58V104L12 86Z" fill="#23272c"/>'))).join(''),
+  gpu: v => {
+    if (!v) return '';
+    const n = [0, 1, 2, 3][v], L = [0, 176, 242, 312][v], t = [0, 36, 48, 64][v], H = 120, x = -204 + L / 2, d = 94, gap = L / n;
+    const face = svg(L, H, `<path d="M8 0H${L - 22}L${L} 20V${H - 8}Q${L} ${H} ${L - 8} ${H}H24L0 ${H - 22}V8Q0 0 8 0Z" fill="#30343a"/><path d="M8 1H${L - 22}L${L - 1} 20V${H - 8}Q${L - 1} ${H - 1} ${L - 8} ${H - 1}H24L1 ${H - 22}V8Q1 1 8 1Z" fill="none" stroke="#8a919a" stroke-width="1.6"/>${many(n - 1, i => { const c = gap * (i + 1); return `<path d="M${c - 15} 3H${c + 15}L${c + 3} ${H / 2}L${c + 15} ${H - 3}H${c - 15}L${c - 3} ${H / 2}Z" fill="#b8bfc7"/><path d="M${c - 6} 3L${c + 2} ${H / 2}L${c - 6} ${H - 3}" fill="none" class="ring" stroke-width="2"/>`; })}${many(n, i => `<circle cx="${gap * (i + .5)}" cy="60" r="${d / 2 + 2}" fill="#08090a" stroke="#5a616a" stroke-width="1.6"/>`)}`);
+    const fans = many(n, i => `<div style="position:absolute;width:${d}px;height:${d}px;left:${gap * (i + .5) - d / 2}px;top:${60 - d / 2}px">${blades}</div>`);
+    return f(L + 20, t + 40, x + 8, 129, 40 - t / 2, TOP, 'cast') + box(8, 30, 90, x + L * .3, 116, -52, 'dk', 'dk2', 'dk') + box(L, H, t, x, 66, 54 - t / 2, '', 'dk2', '', face + fans, '', svg(L, t, `<rect width="${L}" height="${t}" fill="#4a5058"/><path d="M10 ${t * .3}H${L - 60}L${L - 46} ${t * .7}H${L - 10}" stroke="#8d949d" stroke-width="2" fill="none"/><rect class="ring" x="16" y="${t * .72}" width="${L * .4}" height="2" fill="none" stroke-width="2.6"/>`));
+  },
+  ssd: v => f(110, 26, -86, -18, -92, '', '', SSD) + (v > 1 ? f(132, 58, 78, 182, 106, '', '', svg(132, 58, `<rect width="132" height="58" rx="3" fill="#cfd4da"/><rect x="5" y="5" width="122" height="48" rx="2" fill="#f7f8f9"/><rect x="5" y="5" width="122" height="13" fill="#59606a"/><text x="11" y="42" font-size="21" font-weight="700" fill="#14161a">${v > 2 ? 4 : 2} TB</text><g fill="#b7bdc4"><rect x="84" y="25" width="36" height="4"/><rect x="84" y="33" width="28" height="4"/><rect x="84" y="41" width="33" height="4"/></g>`)) : ''),
+  psu: v => f(150, 62, -112, 182, 106, '', '', svg(150, 62, `<rect width="150" height="62" rx="3" fill="#24272c"/><rect x=".8" y=".8" width="148.4" height="60.4" rx="3" fill="none" stroke="#737a83"/><g fill="#0b0c0e">${many(24, i => `<rect x="${96 + i % 6 * 8}" y="${10 + (i / 6 | 0) * 11}" width="5" height="7" rx="1"/>`)}</g><text x="12" y="39" font-size="${v > 4 ? 19 : 24}" font-weight="700" fill="#fff">${PSU[v]} W</text>`))
+    + f(150, 190, 100, -60, -60, '', 'two', svg(150, 190, `<g fill="none">${cable(6, i => `M20 ${36 + i * 8}C70 ${36 + i * 8} ${72 + i * 5} ${50 + i * 5} ${70 + i * 5} 190`, 5)}</g>`))
+};
+
+const shell = () => {
+  const post = (x, z) => box(12, 450, 12, x, 0, z, 'c1', 'c2', 'c1');
+  return f(620, 420, 10, 258, 10, TOP, 'ground')
+    + f(430, 450, 0, 0, -110, '', 'wall', svg(430, 450, `<g fill="#0008" stroke="#0004">${[60, 160, 260].map(y => `<rect x="296" y="${y}" width="16" height="62" rx="8"/>`).join('')}</g><g fill="#0004">${many(18, i => `<circle cx="${330 + i % 3 * 14}" cy="${50 + (i / 3 | 0) * 14}" r="3"/>`)}</g>`))
+    + f(220, 450, -214, 0, 0, RX, 'rear', svg(220, 450, `<g fill="#0009">${many(5, i => `<rect x="30" y="${232 + i * 16}" width="120" height="9" rx="2"/>`)}</g>`))
+    + f(118, 118, -208, -140, -28, RX, '', fan)
+    + f(430, 220, 0, -224, 0, 'rotateX(-90deg)', 'rear')
+    + box(386, 94, 206, -21, 178, 0, 'shr', 'c2', 'shrt', svg(386, 94, '<g fill="#050607" stroke="#0008"><rect x="16" y="14" width="172" height="74" rx="5"/><rect x="214" y="14" width="156" height="74" rx="5"/></g><g stroke="#3b4047" stroke-width="2"><path d="M222 32H362M222 51H362M222 70H362"/></g><g fill="#3b4047"><rect x="222" y="22" width="5" height="58"/><rect x="357" y="22" width="5" height="58"/></g>'))
+    + [-138, 0, 138].map(y => box(24, 130, 130, 188, y, 0, 'dk', '', 'dk', svg(24, 130, '<rect class="ring" x="10.5" y="9" width="3" height="112" rx="1.5" fill="none" stroke-width="3.4"/>'), fan) + f(130, 130, 175, y, 0, 'rotateY(-90deg)', '', fan)).join('')
+    + box(430, 14, 220, 0, 232, 0, 'c1', 'c2', 'c1') + box(430, 14, 220, 0, -232, 0, 'c1', 'c2', 'ct', '', '', svg(430, 220, '<circle cx="404" cy="190" r="8" fill="#0006" stroke="#8a919a"/><rect x="396" y="146" width="16" height="7" rx="2" fill="#000a"/><rect x="396" y="128" width="16" height="7" rx="2" fill="#000a"/>'))
+    + post(-209, 104) + post(209, -104)
+    + box(54, 12, 34, -176, 245, 88, 'c2', 'c2', 'c2') + box(54, 12, 34, 176, 245, 88, 'c2', 'c2', 'c2') + box(54, 12, 34, 176, 245, -88, 'c2', 'c2', 'c2');
+};
+const GLASS = f(424, 450, 3, 0, 110, '', 'glass') + f(220, 450, 215, 0, 0, RX, 'glass');
+
+class PC {
+  constructor(el, angle) {
+    this.el = el; this.was = {}; this.timers = [];
+    el.innerHTML = shell() + ['board', ...KEYS].map(k => `<div class="p off ${k}" data-k="${k}"></div>`).join('') + GLASS;
+    this.g = Object.fromEntries([...el.querySelectorAll('.p')].map(p => [p.dataset.k, p]));
+    new ResizeObserver(() => { const b = el.parentNode; el.style.setProperty('--s', Math.min(b.clientWidth / 580, b.clientHeight / 625, 1.18)); }).observe(el.parentNode);
+    new IntersectionObserver(([e]) => el.classList.toggle('idle', !e.isIntersecting)).observe(el.parentNode);
+    this.turn(angle);
+  }
+  turn(a) { this.a = a; this.el.style.setProperty('--a', a + 'deg'); this.el.style.setProperty('--g', a * 2.4); }
+  glide(to) {
+    cancelAnimationFrame(this.raf);
+    if (calm) return this.turn(to);
+    const go = () => { const d = to - this.a; this.turn(Math.abs(d) < .3 ? to : this.a + d * .14); if (this.a !== to) this.raf = requestAnimationFrame(go); };
+    go();
+  }
+  show(b) {
+    this.timers.forEach(clearTimeout); this.timers = [];
+    const want = {...b, board: KEYS.slice(0, 5).some(k => b[k] != null && !(k === 'gpu' && !b.gpu)) ? 0 : null};
+    let wait = 0;
+    for (const k of ['board', ...KEYS]) {
+      const p = this.g[k], v = want[k] ?? null;
+      const show = () => { this.timers.push(setTimeout(() => { p.getBoundingClientRect(); p.classList.remove('off'); }, calm ? 0 : wait)); wait += 150; };
+      if (v === this.was[k]) { if (v !== null && p.classList.contains('off')) show(); continue; } // a quick second tap cancelled its timer
+      this.was[k] = v; p.classList.add('off');
+      if (v === null) { p.innerHTML = ''; continue; }
+      p.innerHTML = draw[k](v);
+      show();
+    }
+    // a computer only starts with a processor, memory and power
+    const on = b.cpu != null && b.ram != null && b.psu != null && b.cool != null;
+    if (on) this.timers.push(setTimeout(() => this.el.classList.add('run'), calm ? 0 : wait + 250)); else this.el.classList.remove('run');
+  }
+}
+
+/* ---------- builder ---------- */
+let use = D.use, B = preset(use), said = [], open = D.open || null;
+const pc = new PC($('pc'), calm ? -38 : -8);
+pc.glide(-38);
+const views = [...document.querySelectorAll('.views button')];
+const mark = () => views.forEach(b => b.setAttribute('aria-pressed', Math.abs(b.dataset.a - pc.a) < 12));
+views.forEach(b => b.onclick = () => { pc.glide(+b.dataset.a); views.forEach(x => x.setAttribute('aria-pressed', x === b)); });
+views.forEach(b => b.setAttribute('aria-pressed', b.dataset.a === '-38'));
+let hold = null;
+$('stage').onpointerdown = e => { if (e.target.closest('button')) return; cancelAnimationFrame(pc.raf); hold = [e.clientX, pc.a]; $('stage').setPointerCapture(e.pointerId); };
+$('stage').onpointermove = e => { if (hold) { pc.turn(Math.max(-90, Math.min(16, hold[1] + (e.clientX - hold[0]) * .34))); mark(); } };
+$('stage').onpointerup = $('stage').onpointercancel = () => { hold = null; };
+
+$('uses').innerHTML = USES.map((u, i) => `<button data-u="${i}">${u}</button>`).join('');
+$('uses').onclick = e => { const b = e.target.closest('button'); if (!b) return; use = +b.dataset.u; B = preset(use); said = []; open = null; paint(); spend(use); };
+$('tiles').innerHTML = KEYS.map(k => `<button data-k="${k}"><span>${PARTS[k][0]}</span><b></b></button>`).join('');
+const pick = document.createElement('div'); pick.className = 'pick'; pick.id = 'pick';
+const tiles = [...$('tiles').children];
+$('tiles').onclick = e => {
+  const t = e.target.closest('[data-k]'), o = e.target.closest('[data-o]');
+  if (t) { open = open === t.dataset.k ? null : t.dataset.k; paint(); if (open) pick.scrollIntoView({block: 'nearest', behavior: calm ? 'auto' : 'smooth'}); }
+  else if (o) { B[open] = +o.dataset.o; said = settle(B); paint(); pick.querySelector(`[data-o="${B[open]}"]`).focus({preventScroll: true}); }
+  else if (e.target.closest('[data-out]')) { B[open] = null; said = []; paint(); pick.querySelector('button').focus({preventScroll: true}); }
+};
+$('empty').onclick = () => { KEYS.forEach(k => B[k] = null); said = []; open = 'cpu'; pc.glide(-24); paint(); };
+const EXTRA = ['Monitor', 'Keyboard and mouse', 'UPS', 'Printer', 'Windows set up', 'Moving my old files'];
+$('extra').innerHTML = EXTRA.map(x => `<label class="chip"><input type="checkbox" value="${x}">${x}</label>`).join('');
+
+const psuNote = i => i === psuMin(B) ? 'Right size for these parts' : i < psuMin(B) ? 'Too small for these parts' : 'Room for a bigger card later';
+function paint() {
+  [...$('uses').children].forEach((b, i) => b.setAttribute('aria-pressed', i === use));
+  tiles.forEach(t => { const k = t.dataset.k, v = B[k]; t.classList.toggle('none', v == null); t.lastChild.textContent = v == null ? 'Not chosen yet' : PARTS[k][1][v][0].replace(/ (\d)$/, '\u00a0$1'); t.setAttribute('aria-expanded', open === k); });
+  if (open) {
+    const cols = getComputedStyle($('tiles')).gridTemplateColumns.split(' ').length, i = KEYS.indexOf(open);
+    const after = tiles[Math.min(tiles.length - 1, (Math.floor(i / cols) + 1) * cols - 1)];
+    if (after.nextSibling !== pick) after.after(pick);
+    pick.innerHTML = `<header><h3>${open === 'gpu' ? 'Choose the graphics' : open === 'ssd' || open === 'ram' ? 'Choose the ' + PARTS[open][0].toLowerCase() : 'Choose a ' + PARTS[open][0].toLowerCase()}</h3>${B[open] == null ? '<span style="min-height:44px"></span>' : '<button class="txt" data-out>Take it out</button>'}</header><div class="opts">`
+      + PARTS[open][1].map(([n, s], j) => {
+        const bad = open === 'cool' && j < coolMin(B) ? 'Too weak for this processor' : open === 'psu' && j < psuMin(B) ? psuNote(j) : '';
+        return `<button data-o="${j}" aria-pressed="${B[open] === j}"${bad ? ' disabled' : ''}><b>${n}</b><span>${bad || (open === 'psu' ? psuNote(j) : s)}</span></button>`;
+      }).join('') + '</div>';
+  } else pick.remove();
+  const miss = KEYS.filter(k => B[k] == null).map(k => PARTS[k][0].toLowerCase());
+  const tips = [...said];
+  if (B.gpu > 1 && B.cpu === 0) tips.push('This processor will hold the card back. Core i5 or Ryzen 5 suits it better.');
+  if (B.gpu === 0 && B.cpu != null) tips.push('Ask for a processor with built-in graphics. Not every model has them.');
+  if (B.gpu > 1 && B.ram === 0) tips.push('8 GB is low for this card. Go for 16 GB.');
+  $('fit').innerHTML = miss.length === 6 ? '<b>The case is empty.</b>Start with the processor.'
+    : `<b>${miss.length ? `Still to choose: ${miss.join(', ')}.` : 'Power and cooling match these parts.'}</b>${tips.join(' ') || (miss.length ? '' : 'The shop will confirm the exact models fit together.')}`;
+  pc.show(B); ups();
+}
+addEventListener('resize', () => open && paint());
+
+/* ---------- where to spend ---------- */
+const SPEND = [
+  [['An SSD', 'An old hard disk is the usual reason a computer takes minutes to start. An SSD has no spinning disk to wait for.'], ['Then 16 GB memory', 'Helps when many browser tabs and an online class are open together.'], ['A graphics card', 'Skip it. Built-in graphics play video and run school software.']],
+  [['A backup disk', 'Bills, stock and customer lists are worth more than the computer. Keep a second copy.'], ['Then a good screen', 'Someone will look at it all day. Size and height matter more than processor speed.'], ['A faster processor', 'It can wait. Billing software does not need one.']],
+  [['Memory', 'Start at 32 GB. When it runs out, every edit starts to stutter.'], ['Then the processor', 'More cores mean shorter exports.'], ['Coloured lights', 'They look good. They do not finish a render.']],
+  [['The graphics card', 'It decides how your games look and run. Match it to your monitor: 1080p, 1440p or 4K.'], ['Then the power supply', 'Buy a good one. A poor one can damage the parts connected to it.'], ['64 GB memory', 'Leave it for later. 16 to 32 GB is plenty for games.']]
+];
+$('stabs').innerHTML = USES.map((u, i) => `<button data-u="${i}">${u}</button>`).join('');
+$('stabs').onclick = e => { const b = e.target.closest('button'); if (b) spend(+b.dataset.u); };
+function spend(u) {
+  [...$('stabs').children].forEach((b, i) => b.setAttribute('aria-pressed', i === u));
+  $('splist').innerHTML = SPEND[u].map(([t, d], i) => `<div><dt><small>${['Spend here first', 'Next', 'Last'][i]}</small>${t}</dt><dd>${d}</dd></div>`).join('');
+}
+
+/* ---------- chips ---------- */
+const radios = {lu: USES, lc: ['Every day', 'Sometimes', 'It stays at home'], ln: ['New', 'Used']};
+document.querySelectorAll('[data-chips]').forEach(d => { const n = d.dataset.chips; d.innerHTML = radios[n].map((t, i) => `<label class="chip"><input type="radio" name="${n}" value="${i}"${i ? '' : ' checked'}>${t}</label>`).join(''); });
+const rad = n => +document.querySelector(`[name=${n}]:checked`).value;
+
+/* ---------- laptop ---------- */
+const LAP = [['Core i3 or Ryzen 3, or better', '8 GB, 16 GB if you can', '512 GB SSD', 'Built-in is fine'], ['Core i5 or Ryzen 5', '16 GB', '512 GB SSD', 'Built-in is fine'], ['Core i7 or Ryzen 7', '32 GB, or 16 GB with a free slot', '1 TB SSD', 'Separate graphics card'], ['Core i5 or Ryzen 5, or better', '16 GB', '1 TB SSD', 'Separate graphics card']];
+let L = {};
+function laptop() {
+  const u = rad('lu'), c = rad('lc'), used = rad('ln');
+  const inch = c === 0 ? 14 : u > 1 && c === 2 ? 16 : 15.6;
+  const kg = c === 0 ? (u > 1 ? 'Under 2 kg. Lighter ones cost more' : 'Around 1.5 kg or less') : c === 1 ? 'Under 2 kg' : 'Does not matter much';
+  const [cpu, ram, ssd, gpu] = LAP[u];
+  L = {u, c, used, rows: [['Screen', inch + ' inch'], ['Weight', kg], ['Processor', cpu], ['Memory', ram], ['Storage', ssd], ['Graphics', gpu]]};
+  $('lspec').innerHTML = L.rows.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('');
+  $('lch').textContent = used ? 'Check these on a used laptop' : 'Ask these about a new laptop';
+  $('lcheck').innerHTML = (used ? ['How long does the battery last with the charger out?', 'Type on every key and open the hinge a few times.', 'Show a full white screen and look for spots or lines.', 'Is the charger the right one for it, and is there a bill?'] : ['Can memory be added later, or is it fixed?', 'Is Windows included and activated?', 'Who handles the warranty, the shop or the brand’s service centre?', 'Does it come with a bill in your name?']).map(x => `<li>${x}</li>`).join('');
+  // lid is 310 x 203 at 14 inch (31.0 x 20.3 cm), so 10 units = 1 cm, same as the A4 sheet
+  const k = inch / 14;
+  $('lid').setAttribute('style', `transform:translate(176px,244px) scale(${k})`);
+  $('base').setAttribute('style', `transform:translate(176px,244px) scale(${k * .9},1)`);
+  $('inch').textContent = inch + ' inch'; $('inch').setAttribute('x', 176); $('inch').setAttribute('y', 244 - 118 * k);
+}
+$('lapf').oninput = laptop;
+
+/* ---------- fault finder ---------- */
+const FAULT = [
+  ['Slow to start and open', 'ssd', 'Often the storage', 'An old hard disk, or a disk that is nearly full, slows everything down.', 'Restart it, delete what you do not need, and turn off programs that open at startup.', 'Can the hard disk be changed to an SSD, with my files moved?'],
+  ['Switches off by itself', 'cool', 'Often heat', 'Dust blocks the cooler and the computer shuts down to protect itself.', 'Feel for hot air at the vents. If it is very hot, leave it off until it is cleaned.', 'Can you clean the cooler and check the temperature?'],
+  ['Nothing when I press power', 'psu', 'Often the power supply', 'It could also be the cable or the wall socket.', 'Try another socket and check the switch at the back. If you smell burning, unplug it and stop.', 'Can you test the power supply first?'],
+  ['Fans turn, no picture', 'ram', 'Often the memory', 'A loose memory stick stops the picture. So does a loose monitor cable.', 'Check the cable at both ends and the input chosen on the monitor.', 'Can you check the memory and the screen connection?'],
+  ['Blue screen or it hangs', 'ram', 'Memory, or a bad driver', 'This one needs testing, because several faults look the same.', 'Take a photo of the code on the blue screen. Note what you had just installed.', 'Can you test the memory and the disk?'],
+  ['Clicking noise inside', 'ssd', 'Often a failing hard disk', 'Your files are at risk. Every extra start can make it worse.', 'Shut it down now and leave it off. Say which files matter most.', 'Can you save my files before anything else?'],
+  ['Games stutter', 'gpu', 'Often the graphics card', 'Heat, an old driver, or a card too small for the game.', 'Lower the game’s resolution. If it becomes smooth, the card is the limit.', 'Would a bigger card fit my PC and its power supply?']
+];
+let F = 0, pc2;
+$('syms').innerHTML = FAULT.map((x, i) => `<button data-i="${i}">${x[0]}</button>`).join('');
+function fault(i) {
+  F = i; const [, k, t, why, tryit] = FAULT[i];
+  [...$('syms').children].forEach((b, j) => b.setAttribute('aria-pressed', i === j));
+  $('ans').innerHTML = `<h3>${t}</h3><p>${why}</p><p><b>Try first.</b> ${tryit}</p><p class="soft">This is a guess from the signs. The shop has to test it to be sure.</p>`;
+  if (pc2) { for (const p in pc2.g) pc2.g[p].classList.toggle('hit', p === k); pc2.glide(k === 'cool' ? -34 : -14); }
+}
+$('syms').onclick = e => { const b = e.target.closest('button'); if (b) { fault(+b.dataset.i); $('fstage').scrollIntoView({block: 'nearest', behavior: calm ? 'auto' : 'smooth'}); } };
+// the second PC is drawn only when someone scrolls near it
+new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); pc2 = new PC($('pc2'), -14); $('pc2').classList.add('find'); pc2.show(preset(2)); fault(F); }, {rootMargin: '500px'}).observe($('fstage'));
+
+/* ---------- several computers ---------- */
+const MX = ['Billing software', 'One shared printer', 'Network cables', 'UPS for each'];
+document.querySelector('[data-multi]').innerHTML = MX.map((x, i) => `<label class="chip"><input type="checkbox" value="${x}"${i === 1 ? ' checked' : ''}>${x}</label>`).join('');
+const mxs = () => [...document.querySelectorAll('[data-multi] :checked')].map(x => x.value);
+function seats() {
+  const n = +$('mn').value, x = mxs(), pr = x.includes(MX[1]) ? 1 : 0, ports = n + pr + 1;
+  $('mo').innerHTML = `${n}<small>computers</small>`;
+  $('desks').innerHTML = '<i></i>'.repeat(n);
+  const sw = [5, 8, 16, 24, 48].find(s => s >= ports);
+  $('need').textContent = `With cables, that is ${ports} network ports: ${n} computers, ${pr ? 'the printer, ' : ''}and the internet router. Ask for a ${sw}-port switch.`;
+}
+$('mn').oninput = seats; document.querySelector('[data-multi]').onchange = seats;
+
+/* ---------- UPS, from the PC above ---------- */
+function ups() {
+  // UPS makers rate about 0.6 W for each VA; 30 W for the monitor and a quarter spare
+  const w = load(B) + 30, va = [600, 1000, 1500, 2000].find(v => v >= w / .6 * 1.25) || 2000;
+  $('va').textContent = va + ' VA';
+  $('vat').textContent = B.cpu == null ? 'A common starting size. Choose a processor in the PC above to get a closer number.' : `A fair UPS size for the PC you built above. With a monitor it can pull about ${w} W when working hard. Check the watts on the UPS as well as the VA.`;
+}
+
+/* ---------- questions ---------- */
+$('qs').innerHTML = [
+  ['Do you take old computers in exchange?', 'Do you take an old computer in exchange?'],
+  ['Which parts have a warranty, and for how long?', 'Which parts have a warranty, and for how long?'],
+  ['Is Windows genuine and activated?', 'Is the Windows you install genuine and activated?'],
+  ['Will you set it up at my home or office?', 'Can you set up a computer at my home or office? What does it cost?'],
+  ['Can I pay in instalments?', 'Can I pay for a computer in instalments?'],
+  ['What time are you open?', 'What time are you open today?']
+].map(([q, m]) => `<li><a ${wa ? 'target="_blank" rel="noopener" ' : ''}href="${esc(link(`Vanakkam ${D.name}. ${m}`))}">${q}<em>${wa ? 'WhatsApp' : 'Text'}</em></a></li>`).join('');
+
+/* ---------- one sheet writes every message ---------- */
+const MSG = {
+  build: ['Ask the price of this PC', () => ['Please tell me the price for this PC.', 'For: ' + USES[use].toLowerCase(), ...KEYS.map(k => PARTS[k][0] + ': ' + (B[k] == null ? 'please suggest one' : PARTS[k][1][B[k]][0])), ...(x => x.length ? ['Also: ' + x.join(', ')] : [])([...document.querySelectorAll('#extra :checked')].map(x => x.value))], 1],
+  laptop: ['Ask about a laptop', () => [`I am looking for a ${radios.ln[L.used].toLowerCase()} laptop. What do you have, and at what price?`, 'For: ' + USES[L.u].toLowerCase(), ['I will carry it every day', 'I will carry it sometimes', 'It will stay at home'][L.c], ...L.rows.filter(r => r[0] !== 'Weight').map(r => r.join(': '))], 1],
+  fault: ['Ask about this problem', () => ['My computer has a problem: ' + FAULT[F][0].toLowerCase() + '.', FAULT[F][5], 'When can I bring it, and what does the check cost?'], 0],
+  many: ['Ask for a quote', () => [`I need ${$('mn').value} computers. Can you give me a quote?`, ...(mxs().length ? ['Also needed: ' + mxs().map((x, i) => i ? x.toLowerCase() : x).join(', ')] : [])], 1]
+};
+let kind = 'build';
+const text = () => { const b = $('bud').value.trim(); return [`Vanakkam ${D.name}, I’m ${$('who').value.trim() || '…'}.`, ...MSG[kind][1](), ...(MSG[kind][2] && b ? ['Budget: about ₹' + b] : [])].join('\n'); };
+const fresh = () => { $('note').textContent = text(); $('done').textContent = ''; };
+document.querySelectorAll('[data-msg]').forEach(b => b.onclick = () => { kind = b.dataset.msg; $('dt').textContent = MSG[kind][0]; $('budrow').hidden = !MSG[kind][2]; fresh(); $('dlg').showModal(); });
+$('dx').onclick = () => $('dlg').close();
+$('dlg').onclick = e => { if (e.target === $('dlg')) $('dlg').close(); };
+$('send').textContent = wa ? 'Open in WhatsApp' : 'Open as a text message';
+$('form').oninput = fresh;
+$('form').onsubmit = e => {
+  e.preventDefault(); fresh();
+  wa ? window.open(link(text()), '_blank', 'noopener') : location.href = link(text());
+  $('done').textContent = `Now press send in ${wa ? 'WhatsApp' : 'your messages app'}. The shop will reply to you there.`;
+};
+
+paint(); spend(use); laptop(); fault(0); seats();
+</script>
+</body>
+</html>
