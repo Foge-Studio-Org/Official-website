@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Power Fitness Studio, gym on Thanjavur Road</title>
+<meta name="description" content="Power is built, never given. Plan your first session at Power Fitness Studio, Thanjavur Road.">
+<meta property="og:title" content="Power Fitness Studio">
+<meta property="og:description" content="Power is built, never given.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1782849206337-f826f32f91ce?w=1200&amp;h=630&amp;fit=crop&amp;q=70&amp;sat=-100">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@800&family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<style>
+:root{--red:#d9121f;--grey:#5c5c5c;--line:#d9d9d9;--r:16px;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{font:400 1.0625rem/1.5 Archivo,"Anek Tamil",system-ui,sans-serif;color:#000;background:#fff;padding-bottom:calc(78px + env(safe-area-inset-bottom));overflow-x:clip}
+body:has(dialog[open]){overflow:hidden}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:left}
+img,canvas{display:block;width:100%;height:100%;object-fit:cover}
+img{filter:grayscale(1) contrast(1.15)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,.big{font-stretch:125%;font-weight:800;line-height:1;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,9.4vw,5.2rem)}
+[lang=ta]{font-family:"Anek Tamil",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:8px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;text-align:center;touch-action:manipulation}
+.btn:active{transform:translateY(2px)}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.preview{padding:8px var(--pad);font-size:.84rem;text-align:center}
+
+/* hero */
+.stage{padding:0 8px}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r);background:#000;color:#fff;height:calc(100svh - 128px);min-height:560px;max-height:960px;display:flex;flex-direction:column;padding:18px}
+.hero>.pic{position:absolute;inset:0;z-index:-1}
+.pic canvas,.pic img{position:absolute;inset:0}
+.pic.on img{visibility:hidden}
+.hero>.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#000d,#0000 26%,#0000 42%,#000c 82%,#000e)}
+.top>p{font-size:1.25rem;line-height:1.2}
+.top small{display:block;font-size:1rem;font-weight:500}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;font-weight:700}
+.top nav{display:none}
+.kg{align-self:end;font-stretch:125%;font-weight:900;font-size:min(27vw,15rem);line-height:.8;padding-bottom:.08em;letter-spacing:-.07em;font-variant-numeric:tabular-nums;opacity:0;white-space:nowrap}
+.kg small{font-size:.24em;letter-spacing:-.02em;margin-left:.2em}
+.lifting .kg,.dropped .kg{opacity:1}
+.lifting h1,.dropped h1{opacity:0}
+.words{display:grid;margin:0 0 18px}
+.words>*{grid-area:1/1}
+.foot{margin-top:auto}
+h1 span{display:block}
+h1{font-size:clamp(2.5rem,12vw,7.4rem);margin:0;max-width:10.5em;transition:opacity .2s}
+.do{display:flex;gap:10px;align-items:center}
+.do .btn{flex:1 1 auto;padding-inline:16px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#lift{touch-action:none;position:relative;overflow:hidden;background:#fff;color:#000}
+#lift i{position:absolute;inset:0;background:var(--red);transform:scaleX(var(--p,0));transform-origin:left}
+#lift span{position:relative}
+.lifting #lift{color:#fff;background:#5c070d}
+.say{min-height:1.5em;margin-top:12px;font-size:.98rem}
+.dropped .stage .hero{animation:slam .42s cubic-bezier(.2,.8,.3,1)}
+@keyframes slam{0%{transform:translateY(0)}14%{transform:translateY(16px)}32%{transform:translateY(-8px)}54%{transform:translateY(5px)}76%{transform:translateY(-2px)}}
+
+/* statement */
+.state{padding-block:92px 72px}
+.state p.lead{font-size:clamp(1.4rem,5.4vw,2.4rem);line-height:1.25;letter-spacing:-.03em;font-weight:500;max-width:22em}
+.score{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;margin-top:44px}
+.score b{font-stretch:125%;font-weight:900;font-size:min(27vw,11rem);line-height:.74;letter-spacing:-.07em;color:var(--red)}
+.score span{max-width:9em;line-height:1.25;font-weight:600}
+/* goals */
+.goals{padding-block:104px 0}
+.goalbox{margin:28px 8px 0;border-radius:var(--r);overflow:hidden;background:#000;color:#fff}
+.goalbox .pic{position:relative;aspect-ratio:1/1}
+.plan{padding:22px 18px 26px}
+.pick button{display:block;width:100%;font-stretch:125%;font-weight:800;letter-spacing:-.03em;font-size:clamp(1.85rem,8.4vw,4.1rem);line-height:1;padding:9px 0;color:#8a8a8a}
+.pick button[aria-pressed=true]{color:#fff}
+.pick button[aria-pressed=true]::before{content:"";display:inline-block;width:.34em;height:.62em;margin-right:.26em;background:var(--red);transform:skewX(-14deg)}
+.sample{margin-top:22px}
+.week{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:14px}
+.week b{display:block}
+.week span{color:#c9c9c9}
+
+/* plate loader */
+.load{padding-top:104px;overflow:hidden}
+.soft{color:var(--grey);max-width:34em}
+.load h2+.soft{margin-top:14px;font-size:1.125rem}
+.rack{display:flex;align-items:center;gap:3px;height:clamp(230px,62vw,470px);margin:30px 0 26px}
+.rack::before{content:"";flex:0 0 20%;height:7.5%;background:linear-gradient(#777,#e4e4e4 35%,#8a8a8a)}
+.rack::after{content:"";flex:1;max-width:46%;height:12%;margin-left:-3px;border-radius:0 6px 6px 0;background:linear-gradient(#6d6d6d,#dadada 35%,#7d7d7d)}
+.rack u{flex:none;width:3%;height:22%;background:#444;border-radius:3px}
+.rack i{flex:none;width:clamp(38px,8.6%,104px);border-radius:7px;background:#000;color:#fff;display:grid;place-items:center;font:900 clamp(1rem,2.6vw,2rem)/1 Archivo,sans-serif;font-stretch:100%}
+.rack i[data-k="25"]{background:var(--red)}
+.rack .in{animation:slide .34s cubic-bezier(.15,.9,.3,1) backwards}
+@keyframes slide{from{transform:translateX(70vw);filter:blur(9px)}}
+.set{display:grid;gap:40px}
+.total{display:block;font-weight:600;font-size:1.125rem}
+.total b{display:block;margin-bottom:10px;font-stretch:125%;font-weight:900;font-size:clamp(3.4rem,17vw,7rem);line-height:.9;letter-spacing:-.05em;margin-right:.08em}
+input[type=range]{width:100%;height:48px;margin:10px 0 4px;accent-color:var(--red);cursor:pointer}
+h3{font-size:1.3rem;letter-spacing:-.02em}
+#warm{list-style:none;padding:0;margin:12px 0 16px}
+#warm li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;font-size:1.125rem}
+#warm b{font-variant-numeric:tabular-nums}
+
+/* first day */
+.first{padding-top:104px}
+.first figure{border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;margin-bottom:32px}
+.first img{height:116%}
+.first dl{margin-top:24px;font-size:1.16rem}
+.first dt{font-weight:800}
+.first dd{margin:0 0 18px;color:var(--grey)}
+
+/* people */
+.with{padding-block:104px 0}
+.with .soft{color:var(--grey);max-width:32em;margin-top:18px;font-size:1.125rem}
+.rail{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:30px 8px 0;scroll-padding:8px}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{position:relative;flex:0 0 82%;height:clamp(380px,60vh,580px);border-radius:var(--r);overflow:hidden;scroll-snap-align:start;background:#000}
+.rail figcaption{position:absolute;inset:auto 0 0;padding:70px 18px 18px;color:#fff;font-weight:700;font-size:1.3rem;line-height:1.15;letter-spacing:-.02em;background:linear-gradient(#0000,#000d)}
+
+/* ask */
+.ask{padding-block:104px}
+.ask ul{list-style:none;padding:0;margin-top:26px;border-bottom:1px solid var(--line)}
+.ask li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:66px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;font-weight:600;font-size:1.16rem;line-height:1.25}
+.ask li em{font-style:normal;flex:none;color:var(--red);font-weight:700;font-size:1rem}
+
+/* visit */
+.visit{background:var(--red);color:#fff;border-radius:var(--r);margin:0 8px 8px;padding:34px 18px 22px;overflow:hidden}
+.visit address{font-style:normal;font-size:1.16rem;margin:20px 0 24px;max-width:28em}
+.visit .acts{display:flex;flex-wrap:wrap;gap:10px}
+.visit .btn:not(.line){background:#fff;color:#000}
+.visit :focus-visible{outline-color:#fff}
+.more{font-size:15vw;margin-top:64px}
+footer{padding:18px var(--pad) 26px;font-size:.9rem;text-align:center;color:var(--grey)}
+
+.bar{position:fixed;inset:auto 0 0;z-index:5;display:flex;gap:8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));background:#fff}
+.bar .btn{padding-inline:14px}
+.bar .btn:first-child{flex:1}
+/* Netlify adds a 64px badge at the bottom on its free plan: keep our buttons above it */
+:root:has(#nl-badge-frame) .bar{padding-bottom:68px}
+:root:has(#nl-badge-frame) body{padding-bottom:144px}
+
+/* booking sheet */
+dialog{border:0;padding:0;width:100%;max-width:560px;max-height:92dvh;margin:auto auto 0;border-radius:20px 20px 0 0;color:#000;background:#fff;overscroll-behavior:contain}
+dialog::backdrop{background:#000b}
+dialog[open]{animation:up .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(60px)}}
+.head{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;padding:18px var(--pad) 10px}
+.head h2{font-size:1.6rem}
+.x{width:44px;height:44px;flex:none;font-size:1.7rem;line-height:1;text-align:center}
+form{padding:10px var(--pad) calc(22px + env(safe-area-inset-bottom))}
+fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}
+legend,.lab{display:block;font-weight:700;padding:0;margin-bottom:9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips.days{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:3px var(--pad)}
+.chips label{position:relative;flex:none;display:grid;place-items:center;min-height:46px;padding:6px 15px;border-radius:8px;box-shadow:inset 0 0 0 1.5px #8c8c8c;cursor:pointer;line-height:1.2}
+.chips input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.chips label:has(:checked){background:#000;color:#fff;box-shadow:none}
+.chips label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.field{width:100%;min-height:52px;padding:13px 15px;border:1.5px solid #8c8c8c;border-radius:8px;background:#fff}
+.note{background:#efefef;border-radius:12px;padding:14px 16px;margin-bottom:14px;overflow-wrap:anywhere;white-space:pre-line}
+form .btn{width:100%}
+.done{margin-top:12px;min-height:1.5em}
+
+@media(max-width:859px){.wide-only{display:none}}
+@media(min-width:860px){
+ :root{--pad:44px;--r:20px}
+ body,:root:has(#nl-badge-frame) body{padding-bottom:0}
+ .bar{display:none}
+ .stage,.rail{padding-inline:16px}
+ .hero{height:calc(100svh - 56px);padding:26px 30px 30px}
+ .top nav{display:flex;gap:8px;align-items:center}
+ .top nav a:not(.btn){padding:12px 16px;text-decoration:none;font-weight:600}
+ .top .btn{min-height:46px}
+ .foot{display:grid;grid-template-columns:1fr 340px;gap:40px;align-items:end}
+ .words{margin:0}
+ h1{font-size:clamp(3rem,6vw,6.6rem);max-width:12.4em}
+ .state{padding-block:170px 130px}
+ .state .wrap{display:grid;grid-template-columns:1fr auto;gap:60px;align-items:end}
+ .score{flex-direction:column;align-items:flex-start;margin:0;gap:26px}
+ .goalbox,.visit,.load{margin-inline:16px}
+ .goals,.with,.load,.first{padding-top:170px}
+ .set{grid-template-columns:1.1fr 1fr;gap:80px;align-items:end}
+ .rack{margin:44px 0 40px}
+ .first .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+ .first figure{margin:0;aspect-ratio:5/4}
+ .goalbox{display:grid;grid-template-columns:1.1fr 1fr;margin-top:44px}
+ .goalbox .pic{aspect-ratio:auto;min-height:680px}
+ .plan{padding:44px;display:flex;flex-direction:column}
+ .sample{margin-top:auto;padding-top:40px}
+ .rail{padding-top:48px;scroll-padding:16px;gap:12px}
+ .rail figure{flex-basis:30%}
+ .rail figure:nth-child(1){flex-basis:46%}
+ .ask{padding-block:170px}
+ .ask .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:start}
+ .ask ul{margin-top:0}
+ .visit{padding:60px 44px 30px;margin-bottom:16px}
+ .visit address{font-size:1.4rem}
+ .more{font-size:min(8.4vw,8.2rem);white-space:nowrap}
+ dialog{margin:auto;border-radius:20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<p class="preview">Design preview with sample photos</p>
+
+<div class="stage"><header class="hero" id="hero">
+  <div class="pic" id="heropic"><img src="https://images.unsplash.com/photo-1782849206337-f826f32f91ce?w=1000&amp;q=70&amp;auto=format" alt="" crossorigin="anonymous"></div>
+  <div class="top">
+    <p>Power Fitness Studio<small>Gym on Thanjavur Road</small></p>
+    <nav aria-label="Sections"><a href="#goals">Training</a><a href="#ask">Questions</a><a href="#visit">Find us</a><button class="btn" data-book>Plan my first session</button></nav>
+  </div>
+  <div class="foot">
+    <div class="words"><h1><span>Power is built, never given.</span> </h1><p class="kg" aria-hidden="true"><span id="kg">20</span><small>kg</small></p></div>
+    <div>
+      <div class="do"><button class="btn wide-only" data-book>Plan my first session</button><button class="btn" id="lift"><i></i><span>Hold to lift</span></button></div>
+      <p class="say" id="say" aria-live="polite">Hold the button and watch the weight climb.</p>
+    </div>
+  </div>
+</header></div>
+
+<main>
+<section class="state"><div class="wrap">
+  <p class="lead">Power Fitness Studio is on Thanjavur Road, in Viswas Nagar. Come and see the gym, tell them what you want to build, and start with a weight you can control.</p>
+  <p class="score"><b>4.9</b><span>out of 5 on Google, from 124 reviews</span></p>
+</div></section>
+
+<section class="goals" id="goals">
+  <div class="wrap"><h2>What are you here to build?</h2></div>
+  <div class="goalbox">
+    <div class="pic" id="goalpic"><img alt="" crossorigin="anonymous"></div>
+    <div class="plan">
+      <div class="pick" id="pick" role="group" aria-label="Choose a goal"></div>
+      <div class="sample"><p>Sample week. The gym will set yours with you.</p><ul class="week" id="week" aria-live="polite"></ul>
+      <button class="btn" id="goalbook"></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="load" id="bar">
+  <div class="wrap">
+    <h2>Load your bar</h2>
+    <p class="soft">Slide to a weight. See which plates go on each side.</p>
+  </div>
+  <div class="rack" id="rack" aria-hidden="true"></div>
+  <div class="wrap set">
+    <div><label class="total" for="total"><b id="tkg"></b> on the bar</label>
+    <input type="range" id="total" min="20" max="250" step="5" value="100">
+    <p id="side" aria-live="polite"></p></div>
+    <div><h3>Warm up to it</h3><ol id="warm"></ol>
+    <p class="soft">A common way to warm up. New to lifting? Ask a trainer to check your form first.</p></div>
+  </div>
+</section>
+
+<section class="with">
+  <div class="wrap"><h2>You walk in alone. You don’t train alone.</h2>
+  <p class="soft">Bring a friend, or ask someone there to spot you. With a man behind the bar, you can go for one more rep.</p></div>
+  <div class="rail" tabindex="0" role="group" aria-label="Life in the gym">
+    <figure><img src="https://images.unsplash.com/photo-1780398522435-1383c1a173b1?w=1000&amp;q=70&amp;auto=format" alt="Two men grip hands after a hard set" loading="lazy"><figcaption>The hand after the last set</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1734668490111-c7a9f6d134ef?w=900&amp;q=70&amp;auto=format" alt="Friends resting between sets near the dumbbells" loading="lazy" style="object-position:62% 50%"><figcaption>The friend who won’t let you quit</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1598575435247-2572be03bf6d?w=900&amp;q=70&amp;auto=format" alt="A man rowing a loaded bar" loading="lazy"><figcaption>The weight you couldn’t move last month</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1639653818751-5bf4ea5f886d?w=900&amp;q=70&amp;auto=format" alt="A man pushing hard on an exercise bike" loading="lazy"><figcaption>The minute you wanted to stop, and didn’t</figcaption></figure>
+  </div>
+</section>
+
+<section class="first"><div class="wrap">
+  <figure><img data-drift src="https://images.unsplash.com/photo-1590487988256-9ed24133863e?w=1100&amp;q=70&amp;auto=format" alt="" loading="lazy"></figure>
+  <div><h2>Before your first day</h2>
+  <dl><dt>Eat</dt><dd>Something light, an hour or two before.</dd><dt>Bring</dt><dd>Flat shoes, a towel and water.</dd><dt>Tell them</dt><dd>Any injury or health problem, before you lift.</dd></dl></div>
+</div></section>
+
+<section class="ask" id="ask"><div class="wrap">
+  <h2>Ask before you come</h2>
+  <ul id="qs"></ul>
+</div></section>
+
+<section class="visit" id="visit">
+  <h2>Come to Thanjavur Road</h2>
+  <address>RP75+C46, 30, Thanjavur Rd, Viswas Nagar, Tiruchirappalli, Tamil Nadu 620008</address>
+  <div class="acts"><a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=14020687484142627130">Get directions</a><a class="btn line" href="tel:+919363071423">Call the gym</a></div>
+  <p class="more" lang="ta" title="One more!">இன்னும் ஒன்னு!</p>
+</section>
+</main>
+<footer>Sample website for Power Fitness Studio, designed by Foge Studio</footer>
+
+<div class="bar"><button class="btn" data-book>Plan my first session</button><a class="btn line" href="tel:+919363071423">Call</a></div>
+
+<dialog id="book" aria-labelledby="bt">
+  <div class="head"><h2 id="bt">Your first session</h2><button class="x" data-close aria-label="Close">×</button></div>
+  <form id="form">
+    <fieldset><legend>Your goal</legend><div class="chips" id="goal"></div></fieldset>
+    <fieldset><legend>Have you trained before?</legend><div class="chips" id="level"></div></fieldset>
+    <fieldset><legend>Which day?</legend><div class="chips days" id="day"></div></fieldset>
+    <fieldset><legend>What time?</legend><div class="chips" id="time"></div></fieldset>
+    <label class="lab" for="who">Your name</label>
+    <input class="field" id="who" autocomplete="given-name" maxlength="40" required style="margin-bottom:22px">
+    <p class="lab">Your message</p>
+    <p class="note" id="note"></p>
+    <button class="btn" id="send"></button>
+    <p class="done" id="done" role="status"></p>
+  </form>
+</dialog>
+
+<script>
+const G = {"name": "Power Fitness Studio", "tel": "919363071423", "via": "sms", "focus": [0.5, 0.4, 1.15]}, $ = id => document.getElementById(id), root = document.documentElement;
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const photo = (id, w) => `https://images.unsplash.com/photo-${id}?w=${w}&q=70&auto=format`;
+const wa = G.via === 'wa';
+const link = text => wa ? `https://wa.me/${G.tel}?text=${encodeURIComponent(text)}` : `sms:+${G.tel}?body=${encodeURIComponent(text)}`;
+
+/* ---------- motion blur: smears the photo along its movement, keeps the lifter sharp ---------- */
+const FRAG = `precision mediump float;varying vec2 v;uniform sampler2D t;uniform vec2 fit,at,c;uniform float amt,rest,red,dim;
+float L(vec2 p){vec3 q=texture2D(t,clamp((p-.5)*fit+at,.001,.999)).rgb;return dot(q,vec3(.34,.5,.16));}
+float R(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){
+ vec2 d=(v-c)*vec2(1.,.72);float far=smoothstep(.1,.52,length(d));
+ float a=amt*(.3+far)+rest*far;
+ vec2 turn=vec2(-(v.y-c.y),v.x-c.x);
+ float s=0.,hot=0.,j=R(gl_FragCoord.xy)-.5;
+ for(int i=0;i<34;i++){float k=(float(i)+j)/33.-.5;vec2 o=(vec2(0.,1.)*abs(amt)*1.8+turn*rest*2.7+turn*amt*1.4)*k*(far*.9+.12+abs(amt)*.3);
+  float l=L(v+o);s+=l;hot=max(hot,l*(1.-abs(k)));}
+ s/=34.;float x=L(v);
+ float g=mix(x,mix(s,hot,.34),clamp(far*1.25+abs(amt)*1.3,0.,1.));
+ g=pow(smoothstep(.0,.82,g*1.28*dim),mix(1.7,.86,dim));
+ float glow=smoothstep(.95,.0,distance(v,vec2(.1,.74)))*.34+abs(amt)*.5;
+ vec3 o=vec3(g);
+ o=mix(o,vec3(g*1.25+.05,g*.1,g*.12),clamp(red*(far*.55+glow)*far*1.5,0.,.94));
+ o+=vec3(.42,.02,.03)*glow*far*red*.55;
+ gl_FragColor=vec4(o,1.);}`;
+function smear(box, focus) {
+  const img = box.querySelector('img'), cv = document.createElement('canvas');
+  const gl = cv.getContext('webgl', {antialias: false, preserveDrawingBuffer: true});
+  if (!gl) return null; // the plain photo stays
+  const P = gl.createProgram();
+  for (const [k, s] of [[gl.VERTEX_SHADER, 'attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x,-p.y)*.5+.5;gl_Position=vec4(p,0.,1.);}'], [gl.FRAGMENT_SHADER, FRAG]]) {
+    const h = gl.createShader(k); gl.shaderSource(h, s); gl.compileShader(h); gl.attachShader(P, h);
+  }
+  gl.linkProgram(P);
+  if (!gl.getProgramParameter(P, gl.LINK_STATUS)) return null;
+  gl.useProgram(P);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.bindAttribLocation(P, 0, 'p'); gl.vertexAttribPointer(gl.getAttribLocation(P, 'p'), 2, gl.FLOAT, false, 0, 0);
+  gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+  for (const [k, x] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, x);
+  const U = n => gl.getUniformLocation(P, n), u = {fit: U('fit'), at: U('at'), c: U('c'), amt: U('amt'), rest: U('rest'), red: U('red'), dim: U('dim')};
+  const me = {amt: 0, want: 0, focus, ready: false};
+  let raf = 0, seen = 0, q = 1;
+  const draw = () => {
+    if (!me.ready) return;
+    const r = Math.min(devicePixelRatio || 1, 1.5) * q, w = Math.round(box.clientWidth * r), h = Math.round(box.clientHeight * r);
+    if (!w || !h) return;
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; gl.viewport(0, 0, w, h); }
+    const [fx, fy, zoom = 1, dim = 1] = me.focus, ia = me.w / me.h, ca = w / h;
+    const sx = Math.min(1, ca / ia) / zoom, sy = Math.min(1, ia / ca) / zoom;
+    const ax = Math.max(sx / 2, Math.min(1 - sx / 2, fx)), ay = Math.max(sy / 2, Math.min(1 - sy / 2, fy));
+    gl.uniform2f(u.fit, sx, sy); gl.uniform2f(u.at, ax, ay);
+    gl.uniform2f(u.c, (fx - ax) / sx + .5, (fy - ay) / sy + .5);
+    gl.uniform1f(u.amt, me.amt); gl.uniform1f(u.rest, .085); gl.uniform1f(u.red, 1); gl.uniform1f(u.dim, dim);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+  const tick = now => {
+    // slow phone: fewer pixels keeps the movement smooth
+    if (seen && now - seen > 45 && now - seen < 400) q = Math.max(.4, q * .8);
+    seen = now; raf = 0; me.amt += (me.want - me.amt) * .13;
+    if (Math.abs(me.want - me.amt) < .002) me.amt = me.want;
+    if (me.amt === me.want) q = 1;
+    draw(); if (me.amt !== me.want) go(); else seen = 0;
+  };
+  const go = () => { raf = raf || requestAnimationFrame(tick); };
+  me.push = (to, now) => { if (calm) return; me.want = to; if (now !== undefined) me.amt = now; go(); };
+  me.load = () => {
+    try { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, img); } catch { box.classList.remove('on'); return; }
+    me.w = img.naturalWidth; me.h = img.naturalHeight; me.ready = true;
+    box.classList.add('on'); draw(); me.push(0, .55);
+  };
+  cv.addEventListener('webglcontextlost', () => { me.ready = false; box.classList.remove('on'); cv.remove(); });
+  box.append(cv); img.addEventListener('load', me.load);
+  if (img.complete && img.naturalWidth) me.load();
+  new ResizeObserver(draw).observe(box);
+  return me;
+}
+
+/* ---------- hero: hold to lift ---------- */
+const hero = smear($('heropic'), G.focus);
+let t0 = 0, kg = 20, buzz = 0, rest = 0;
+const pull = now => { const p = 1 - Math.exp(-Math.max(0, now - t0) / 2600); kg = 20 + Math.round(p * 230 / 5) * 5; $('kg').textContent = kg; return p; };
+function rep(now) {
+  if (!t0) return;
+  const p = pull(now);
+  $('lift').style.setProperty('--p', p);
+  if (hero && !calm) hero.push(.1 + p * .42 + Math.sin(now / 38) * p * .05);
+  if (now - buzz > 420 - p * 300) { buzz = now; navigator.vibrate?.(10 + p * 25); }
+  requestAnimationFrame(rep);
+}
+function grab() {
+  if (t0) return;
+  clearTimeout(rest); root.classList.remove('dropped'); root.classList.add('lifting');
+  $('say').textContent = 'Pull. Don’t let go.'; t0 = performance.now(); requestAnimationFrame(rep);
+}
+function drop() {
+  if (!t0) return;
+  pull(performance.now()); t0 = 0; root.classList.remove('lifting'); root.classList.add('dropped');
+  rest = setTimeout(() => root.classList.remove('dropped'), 3200);
+  $('lift').style.setProperty('--p', 0); hero?.push(0, .75); navigator.vibrate?.(90);
+  $('total').value = kg; load();
+  $('say').innerHTML = `You held ${kg} kg. <a href="#bar">See it on the bar</a>`;
+}
+const L = $('lift');
+L.onpointerdown = e => { L.setPointerCapture(e.pointerId); grab(); };
+L.onpointerup = L.onpointercancel = L.onblur = drop;
+L.onkeydown = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); grab(); } };
+L.onkeyup = drop; L.oncontextmenu = e => e.preventDefault();
+
+/* fast scrolling smears the hero too, and drifts the wide photo */
+let last = scrollY;
+const drift = document.querySelector('[data-drift]');
+if (!calm) addEventListener('scroll', () => {
+  const v = Math.min(Math.abs(scrollY - last) / 260, .6); last = scrollY;
+  if (!t0 && hero && scrollY < innerHeight && v > .03) hero.push(0, Math.max(hero.amt, v));
+  const b = drift.parentNode.getBoundingClientRect();
+  if (b.top < innerHeight && b.bottom > 0) drift.style.transform = `translateY(${-13.7 * (1 - b.bottom / (innerHeight + b.height))}%)`;
+}, {passive: true});
+
+/* ---------- goals ---------- */
+const GOALS = [
+  {t: 'Muscle', p: '1744551154623-4b5336e95c28', f: [.5, .47, 1, .82], w: [['Push', 'Chest, shoulders, triceps'], ['Pull', 'Back and biceps'], ['Legs', 'Squats, lunges, calves']]},
+  {t: 'Strength', p: '1734668491122-4fe2dd5b2404', f: [.76, .42, 1.25, .8], w: [['Squat day', 'Heavy sets, long rests'], ['Bench day', 'Heavy press, then rows'], ['Deadlift day', 'Few reps, clean form']]},
+  {t: 'Fat loss', p: '1639653816599-4fdf7ad8816d', f: [.52, .36, 1, .8], w: [['Full body', 'Weights with short rests'], ['Intervals', 'Bike or rower, hard and easy'], ['Full body', 'New lifts, same pace']]},
+  {t: 'Stamina', p: '1785781048917-d8aabe69d069', f: [.66, .45, 1, .5], w: [['Ropes and sled', 'Short, hard rounds'], ['Steady cardio', 'A pace you can talk at'], ['Circuit', 'Five moves, no long breaks']]}
+];
+let goal = GOALS[0];
+const gimg = $('goalpic').querySelector('img');
+const gpic = smear($('goalpic'), goal.f);
+GOALS.forEach(g => {
+  const b = document.createElement('button'); b.textContent = g.t; b.onclick = () => choose(g); g.b = b; $('pick').append(b);
+});
+function choose(g) {
+  goal = g; GOALS.forEach(x => x.b.setAttribute('aria-pressed', x === g));
+  if (gpic) gpic.focus = g.f;
+  gimg.style.objectPosition = `${g.f[0] * 100}% ${g.f[1] * 100}%`; gimg.src = photo(g.p, 1000);
+  $('goalbook').textContent = `Plan a ${g.t.toLowerCase()} session`;
+  $('week').innerHTML = g.w.map(([a, b], i) => `<li><b>Day ${i + 1}: ${a}</b><span>${b}</span></li>`).join('');
+}
+choose(goal);
+$('goalbook').onclick = () => { pickRadio('goal', goal.t); openBook(); };
+
+/* ---------- plate loader ---------- */
+let on = [];
+function load() {
+  const w = +$('total').value, next = [];
+  let left = (w - 20) / 2;
+  for (const k of [25, 20, 15, 10, 5, 2.5]) while (left >= k) { next.push(k); left -= k; }
+  const same = next.findIndex((k, i) => k !== on[i]), from = same < 0 ? next.length : same;
+  const tall = {25: 100, 20: 100, 15: 88, 10: 72, 5: 52, 2.5: 40};
+  $('rack').innerHTML = '<u></u>' + next.map((k, i) => `<i data-k="${k}" class="${i >= from ? 'in' : ''}" style="height:${tall[k]}%;animation-delay:${(i - from) * 50}ms">${k}</i>`).join('');
+  on = next;
+  $('tkg').textContent = w + ' kg';
+  $('side').textContent = next.length ? `Each side: ${next.join(' + ')} kg. The bar itself is 20 kg.` : 'Just the bar. It weighs 20 kg.';
+  const steps = [[20, 10], ...[[.5, 5], [.7, 3], [.9, 1]].map(([p, n]) => [Math.round(w * p / 5) * 5, n])].filter(([k], i, a) => !i || k > a[i - 1][0] && k > 20 && k < w);
+  $('warm').innerHTML = steps.map(([k, n]) => `<li><b>${k} kg</b><span>${n} ${n > 1 ? 'reps' : 'rep'}</span></li>`).join('');
+}
+$('total').oninput = load; load();
+
+/* ---------- questions go straight to the gym ---------- */
+$('qs').innerHTML = [
+  ['What are the monthly fees?', 'What are your monthly fees?'],
+  ['What time do you open and close?', 'What time do you open and close?'],
+  ['I’ve never trained. Can I start?', 'I’ve never trained before. Can I start with you?'],
+  ['Can I get a personal trainer?', 'Do you have personal training, and what does it cost?'],
+  ['Can I see the gym before I join?', 'Can I come and see the gym before I join?']
+].map(([q, m]) => `<li><a ${wa ? 'target="_blank" rel="noopener"' : ''} href="${link(`Vanakkam ${G.name}. ${m}`).replace(/"/g, '&quot;')}">${q}<em>${wa ? 'WhatsApp' : 'Text us'}</em></a></li>`).join('');
+
+/* ---------- booking ---------- */
+const chips = (id, list) => { $(id).innerHTML = list.map((v, i) => `<label><input type="radio" name="${id}" value="${v}"${i ? '' : ' checked'}>${v}</label>`).join(''); };
+const pickRadio = (n, v) => { document.querySelector(`#${n} input[value="${v}"]`).checked = true; };
+chips('goal', GOALS.map(g => g.t));
+chips('level', ['Never', 'On and off', 'Regularly']);
+chips('time', ['Early morning', 'Morning', 'Evening', 'Night']);
+chips('day', Array.from({length: 10}, (_, i) => {
+  const d = new Date(); d.setDate(d.getDate() + i + 1);
+  return i ? d.toLocaleDateString('en-GB', {weekday: 'short', day: 'numeric', month: 'short'}).replace(',', '') : 'Tomorrow';
+}));
+const val = n => $('form').elements[n].value;
+const text = () => `Vanakkam ${G.name}, I’m ${$('who').value.trim() || '…'}. I want to start training.
+Goal: ${val('goal').toLowerCase()}
+Trained before: ${val('level').toLowerCase()}
+First session: ${val('day') === 'Tomorrow' ? 'tomorrow' : val('day')}, ${val('time').toLowerCase()}
+Does that work?`;
+$('send').textContent = wa ? 'Open in WhatsApp' : 'Open as a text message';
+const refresh = () => { $('note').textContent = text(); $('done').textContent = ''; };
+$('form').oninput = refresh;
+function openBook() { refresh(); $('book').showModal(); }
+document.querySelectorAll('[data-book]').forEach(b => b.onclick = openBook);
+document.querySelector('[data-close]').onclick = () => $('book').close();
+$('book').onclick = e => { if (e.target === $('book')) $('book').close(); };
+$('form').onsubmit = e => {
+  e.preventDefault(); refresh();
+  wa ? window.open(link(text()), '_blank', 'noopener') : location.href = link(text());
+  $('done').textContent = `Now press send in ${wa ? 'WhatsApp' : 'your messages app'}. The gym will reply to confirm.`;
+};
+</script>
+</body>
+</html>
