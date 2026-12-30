@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Stepze Trichy, footwear shop in Trichy</title>
+<meta name="description" content="Find your size in one minute, then ask if they have the pair you want.">
+<meta property="og:title" content="Stepze Trichy">
+<meta property="og:description" content="Your next step is Stepze.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=1200&amp;h=630&amp;fit=crop&amp;q=70">
+<meta name="theme-color" content="#f4d7cf">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..800&amp;family=Instrument+Serif:ital@1&family=Anek+Tamil:wght@700&display=swap">
+<style>
+:root{--bg:#fff;--ink:#0d0d0e;--soft:#5b5d62;--card:#f1f2f4;--line:#d5d7db;--key:#0d0d0e;--onkey:#fff;--r:26px;--pad:20px;--disp:"Inter Tight";--text:"Inter Tight";--it:"Instrument Serif";--w:500;--ls:-.05em;--lh:.98;--h1:clamp(3rem,14.4vw,7.6rem);--h2:clamp(2.15rem,9.4vw,4.6rem);--btn:999px;--foot:#a8683f;--foot2:#7d4726;--shoe:#2d2f36}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{font:400 1.0625rem/1.5 var(--text),"Anek Tamil",system-ui,sans-serif;color:var(--ink);background:var(--bg);padding-bottom:calc(76px + env(safe-area-inset-bottom));overflow-x:clip}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:3px solid #1c6bff;outline-offset:3px}
+h1,h2,.big{font-family:var(--disp),serif;font-weight:var(--w);line-height:var(--lh);letter-spacing:var(--ls);text-wrap:balance}
+h1{font-size:var(--h1)}h2{font-size:var(--h2)}
+h1 i,h2 i{font-family:var(--it),serif;font-weight:400;letter-spacing:-.025em}
+h3{font-size:1.2rem;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:var(--pad)}
+section{padding-top:clamp(84px,12vw,150px)}
+.sub{color:var(--soft);max-width:33em;margin-top:14px;font-size:1.1rem}
+.wear,.fit,.care,.kids,.two{grid-template-columns:minmax(0,1fr)}
+.wear>*,.fit>*,.care>*,.kids>*,.grid2>*,.build>*,.bench>*{min-width:0}
+.preview{padding:8px 12px;font-size:.84rem;text-align:center;background:#111;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 24px;border-radius:var(--btn);background:var(--key);color:var(--onkey);font-weight:600;line-height:1.15;text-decoration:none;text-align:center}
+.btn:active{transform:translateY(2px)}
+.btn.line{background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;min-width:0}
+.chips legend{font-weight:600;padding:0;margin-bottom:9px}
+.chips label{position:relative;display:grid;place-items:center;min-height:46px;padding:6px 16px;border-radius:var(--btn);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 48%,transparent);cursor:pointer;line-height:1.2;font-weight:500}
+.chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips label:has(:checked){background:var(--key);color:var(--onkey);box-shadow:none}
+.chips label:has(:focus-visible){outline:3px solid #1c6bff;outline-offset:2px}
+.field{width:100%;min-height:52px;padding:13px 16px;border:1.5px solid #85878c;border-radius:14px;background:#fff;color:#111}
+.lab{display:block;font-weight:600;margin-bottom:8px}
+
+.grid2>*+*{margin-top:24px}
+h1,h2,[lang=ta]{overflow-wrap:break-word}
+
+/* opening, shared parts */
+.hero{position:relative;isolation:isolate}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px var(--pad)}
+.name{font-size:1.16rem;line-height:1.2;font-weight:700}
+.name small{display:block;font-size:.95rem;font-weight:400}
+.top nav{display:none}
+.lead{font-size:1.1rem;line-height:1.45;max-width:27em}
+.pic{position:relative;overflow:hidden;background:#8b8d91}
+.hero .pic{background:none}
+.quick{background:#fff;color:#111;border-radius:18px;padding:12px 12px 12px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 30px #0003}
+.quick p{flex:1;font-size:.92rem;line-height:1.25}
+.quick b{display:block;font-size:1.3rem;line-height:1.2;white-space:nowrap}
+.quick p button{display:block;font-size:1.3rem;font-weight:700;line-height:1.2;min-height:30px;white-space:nowrap;text-align:left}
+.quick p button{position:relative}.quick p button::after{content:"";position:absolute;inset:-20px -8px -6px}
+.quick p button.ask1{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.step{width:46px;height:46px;flex:none;border-radius:50%;background:#ececef;color:#111;font-size:1.5rem;line-height:1}
+.quick .step:last-child{background:#111;color:#fff}
+
+/* the paper */
+.sheet{margin-top:28px;background:var(--card);border-radius:var(--r);padding:18px 14px 22px}
+.paper{display:block;width:100%;height:auto;border-radius:12px;background:#fff;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.paper text{font:600 14px var(--text),sans-serif;fill:#34506b}
+.read{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:20px 4px 6px}
+.uk small,.also small{display:block;font-size:.98rem;letter-spacing:0;font-weight:500;line-height:1.2;font-family:var(--text),sans-serif}
+.uk{font-family:var(--disp),serif;font-weight:var(--w);font-size:clamp(5rem,27vw,9.5rem);line-height:.84;letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.uk small{margin-bottom:10px}
+.also{display:flex;gap:20px;font-size:1.9rem;font-weight:600;line-height:1.05}
+.cm{display:flex;align-items:center;gap:8px;margin:10px 0 0}
+.cm input{flex:1;min-width:0;height:48px;accent-color:var(--key);cursor:pointer}
+.cm .step{background:#fff;box-shadow:inset 0 0 0 1.5px #85878c}
+.near{min-height:3em;margin:4px 4px 18px}
+.sheet .chips+.chips{margin-top:20px}
+.guide{font-size:.95rem;color:var(--soft);margin:18px 4px 0}
+.how{margin:22px 0 0;padding-left:1.25em;display:grid;gap:8px;max-width:34em}
+
+/* where will you wear them */
+.wear{margin-top:28px;display:grid;gap:18px}
+.wear .pic{border-radius:var(--r);aspect-ratio:4/5;background:#999}
+.wear .pic img{position:absolute;inset:0}
+.wear .tag{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;color:#111;border-radius:18px;padding:13px 16px;font-size:.98rem;line-height:1.35}
+.wear .tag b{display:block;font-size:1.16rem}
+.tip{font-size:1.16rem;line-height:1.4;min-height:4.2em;max-width:28em}
+.sw{display:flex;flex-wrap:wrap;gap:6px 4px;border:0;padding:0;min-width:0}
+.sw legend{font-weight:600;margin-bottom:6px;padding:0}
+.sw label{position:relative;width:62px;text-align:center;font-size:.9rem;line-height:1.2;padding:4px 0;cursor:pointer}
+.sw i{display:block;width:44px;height:44px;border-radius:50%;margin:0 auto 5px;box-shadow:inset 0 0 0 1.5px #7779}
+.sw input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.sw label:has(:checked) i{outline:3px solid var(--ink);outline-offset:3px}
+.sw label:has(:focus-visible){outline:3px solid #1c6bff}
+.sw label{padding-top:8px}
+
+/* the message */
+.slip{background:#fff;color:#111;border-radius:var(--r);padding:22px 18px;margin-top:28px;box-shadow:0 0 0 1.5px #0002}
+.pairs{list-style:none;padding:0;margin:0 0 20px;border-top:1px solid #ccc}
+.pairs li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ccc}
+.pairs small{display:block;font-size:.95rem;color:#55575c}
+.pairs button{min-width:44px;min-height:44px;text-decoration:underline;font-size:.95rem}
+.two{display:grid;gap:16px;margin-bottom:18px}
+.note{background:#eef0f2;border-radius:14px;padding:14px 16px;margin-bottom:14px;overflow-wrap:anywhere;white-space:pre-line}
+.slip .btn{width:100%;margin-top:8px;background:#111;color:#fff}
+.slip .btn.line{background:none;color:#111}
+.slip .btn.send{background:#0b6b46}
+.small{font-size:.95rem;color:#55575c;margin-top:12px}
+
+/* fit check */
+.fit{display:grid;gap:22px;margin-top:28px}
+.fit .pic{border-radius:var(--r);aspect-ratio:1/1}
+.pin{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;color:#111;box-shadow:0 0 0 7px #fff5}
+.pin::after{content:"";position:absolute;inset:17px;border-radius:50%;background:#111}
+.pin[aria-pressed=true]{background:#ffd23a;box-shadow:0 0 0 9px #ffd23a66}
+.fit h3{font-size:1.6rem;letter-spacing:-.02em;line-height:1.1;margin-bottom:8px}
+.fit div p{font-size:1.12rem;max-width:26em}
+.said{min-height:9.5em}
+
+/* children, chart, care */
+.kids{display:grid;gap:24px}
+.kids figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.kids .btn{margin-top:22px}
+.scroll{margin-top:24px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);font-size:1.08rem}
+th{font-weight:600;font-size:.98rem}
+tr.me td{background:var(--key);color:var(--onkey);font-weight:700;border:0}
+tr.me td:first-child{border-radius:10px 0 0 10px}tr.me td:last-child{border-radius:0 10px 10px 0}
+.care{display:grid;gap:22px;margin-top:26px}
+.care .pic{border-radius:var(--r);aspect-ratio:16/11}
+.care dl{display:grid;gap:14px;margin-top:20px;min-height:15em;align-content:start}
+.care dt{font-weight:700}.care dd{margin:0;color:var(--soft)}
+
+.rate{padding-top:64px}
+.rate p{display:flex;align-items:flex-end;gap:18px}
+.rate b{font-family:var(--disp),serif;font-weight:var(--w);font-size:clamp(5.4rem,28vw,10rem);line-height:.78;letter-spacing:-.05em;font-variant-numeric:lining-nums}
+.rate span{max-width:10em;line-height:1.3}
+
+.ask ul{list-style:none;padding:0;margin-top:24px;border-bottom:1px solid var(--line)}
+.ask li a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;font-size:1.14rem;line-height:1.3}
+.ask em{font-style:normal;flex:none;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.visit{margin-top:clamp(84px,12vw,150px);padding:44px var(--pad) 36px;background:var(--key);color:var(--onkey);border-radius:var(--r) var(--r) 0 0}
+.visit address{font-style:normal;font-size:1.16rem;margin:18px 0 24px;max-width:26em}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.visit .btn:not(.line){background:var(--onkey);color:var(--key)}
+[lang=ta]{font-family:"Anek Tamil",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.visit [lang=ta]{font-size:clamp(2rem,9.2vw,5.4rem);margin-top:56px}
+footer{padding:18px var(--pad) 24px;font-size:.9rem;text-align:center;background:var(--key);color:var(--onkey)}
+
+.bar{position:fixed;inset:auto 0 0;z-index:5;display:flex;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:var(--bg);box-shadow:0 -1px 0 #0002}
+.bar .btn{padding-inline:16px}.bar .btn:first-child{flex:1}
+/* Netlify adds a 64px badge at the bottom on its free plan: keep our buttons above it */
+:root:has(#nl-badge-frame) .bar{padding-bottom:68px}
+:root:has(#nl-badge-frame) body{padding-bottom:144px}
+
+/* ---- look: car window ---- */
+[data-look=window]{--bg:#c3d6df;--ink:#1f130c;--soft:#48403b;--card:#e4eef2;--line:#8fa6b1;--key:#2b180e;--onkey:#fdf3e6;--disp:Smythe;--text:"Albert Sans";--it:Smythe;--w:400;--ls:-.015em;--lh:.95;--h1:clamp(3.5rem,17.4vw,8.4rem);--h2:clamp(2.9rem,12.6vw,5.8rem);--btn:8px;--r:14px}
+[data-look=window] h1 i{font-style:normal}
+[data-look=window] .hero{color:#fdf3e6;background:linear-gradient(#5a3520,#3a2012 58%,#27140b);padding-bottom:26px}
+[data-look=window] .hero .pic{margin:2px 14px 0;height:clamp(230px,100svh - 480px,470px);border-radius:30% 13% 9% 10%/26% 12% 8% 9%;border:9px solid #140b07;box-shadow:0 0 0 2px #8d6444,0 0 0 9px #44271a,0 12px 0 8px #1a0e08,0 13px 0 9px #a27a57}
+[data-look=window] .hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(118deg,#fff4 0,#fff0 24%,#fff0 62%,#fff2 70%,#fff0 78%);pointer-events:none}
+[data-look=window] .quick{position:absolute;right:34px;left:34px;top:calc(clamp(230px,100svh - 480px,470px) + 40px);border-radius:10px}
+[data-look=window] .say{padding:76px var(--pad) 0}
+[data-look=window] .lead{margin-top:14px}
+
+/* ---- look: white studio ---- */
+[data-look=studio] .hero{display:flex;flex-direction:column}
+[data-look=studio] .say{padding:14px var(--pad) 22px}
+[data-look=studio] .lead{color:var(--soft);margin-top:16px}
+[data-look=studio] .hero .pic{margin:0 10px;border-radius:var(--r);height:clamp(230px,100svh - 480px,520px)}
+[data-look=studio] .quick{position:absolute;left:22px;right:22px;bottom:12px}
+.door{position:absolute;right:16px;top:14px;background:#0a43c4;color:#fff;border-radius:10px;padding:6px 16px 8px;font-size:2.7rem;font-weight:700;line-height:1;letter-spacing:-.04em;box-shadow:inset 0 0 0 2px #fff,0 0 0 2px #0a43c4}
+.door small{display:block;font-size:.8rem;letter-spacing:0;font-weight:500}
+
+/* ---- look: one strong colour ---- */
+[data-look=colour]{--disp:Gabarito;--text:Gabarito;--w:800;--ls:-.045em;--lh:.93;--r:20px;--btn:12px}
+[data-look=colour] .hero{background:var(--c);color:var(--cink);padding-bottom:30px}
+[data-look=colour] .say{padding:8px var(--pad) 22px}
+[data-look=colour] .lead{margin-top:14px;font-weight:500}
+[data-look=colour] .quick{margin:14px var(--pad) 0;box-shadow:none}
+[data-shop=ab]{--c:#ffc815;--cink:#141003;--key:#141003;--onkey:#ffc815;--card:#fff3c9;--line:#d8c98f}
+[data-shop=ab] .hero .pic{height:clamp(170px,100svh - 575px,400px);margin-left:var(--pad);border-radius:20px 0 0 20px}
+.pinab{position:absolute;width:46px;height:46px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc815;color:#141003;display:grid;place-items:center;font-weight:800;font-size:1.4rem}
+.pinab span{transform:rotate(45deg)}
+[data-shop=park]{--c:#0b5c49;--cink:#fff;--key:#0b5c49;--onkey:#fff;--card:#e3f0ea;--line:#b9cfc6}
+[data-shop=park] .hero .pic{height:clamp(190px,100svh - 545px,390px);margin:12px var(--pad) 0;border:solid #fff;border-width:8px 8px 0;overflow:visible}
+[data-shop=park] .hero .pic img{padding:14px 14px 0}
+.psign{position:absolute;right:14px;top:-34px;width:66px;height:66px;border-radius:12px;background:#1557c7;color:#fff;border:4px solid #fff;display:grid;place-items:center;font-size:2.7rem;font-weight:800;line-height:1}
+[data-shop=step]{--c:#f4d7cf;--cink:#5b0f22;--key:#6d1228;--onkey:#fff;--card:#fbece7;--line:#dcbdb4;--ink:#33101a;--soft:#6f444f}
+[data-shop=step] .hero .pic{height:clamp(200px,100svh - 505px,440px);clip-path:polygon(0 0,34% 0,34% 13%,67% 13%,67% 26%,100% 26%,100% 100%,0 100%);margin-top:4px}
+[data-shop=step] .hero{padding-bottom:26px}
+[data-shop=step] .say{padding-bottom:18px}
+
+/* ---- look: the full stop ---- */
+[data-shop=park] .top .btn,[data-look=rack] .top .btn{background:#fff;color:var(--key)}
+[data-look=dot]{--disp:Gabarito;--text:Gabarito;--w:800;--ls:-.05em;--lh:.88;--key:#d62b12;--onkey:#fff;--card:#f4f0ee;--r:30px;--h1:clamp(4.2rem,21.5vw,11rem);--btn:999px}
+[data-look=dot] .hero{overflow:hidden;padding-bottom:26px}
+[data-look=dot] .say{padding:10px var(--pad) 0}
+[data-look=dot] h1 i{display:block;color:#d62b12;font-weight:400;letter-spacing:-.04em;line-height:.95;font-size:1.02em}
+[data-look=dot] .lead{margin-top:14px;max-width:21em;color:var(--soft)}
+[data-look=dot] .hero .pic{width:clamp(230px,100svh - 480px,94vw);aspect-ratio:1;border-radius:50%;margin:18px 8px 0 auto}
+[data-look=dot] .quick{margin:-62px var(--pad) 0;position:relative}
+
+/* ---- look: polished boot ---- */
+[data-look=polish]{--bg:#110d0b;--ink:#f6ede5;--soft:#c3b5aa;--card:#231a15;--line:#4b3c33;--key:#d99a58;--onkey:#1b0f06;--disp:"Bigshot One";--text:"Albert Sans";--it:"Bigshot One";--w:400;--ls:-.03em;--lh:.94;--btn:6px;--r:8px;--h1:clamp(3.3rem,16vw,8rem)}
+[data-look=polish] h1 i{font-style:normal;color:#e6a765}
+[data-look=polish] .hero{min-height:calc(100svh - 112px);display:flex;flex-direction:column;overflow:hidden}
+[data-look=polish] .hero .pic{position:absolute;inset:26% 0 0;z-index:-1}
+[data-look=polish] .hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#110d0b,#110d0b00 26%)}
+[data-look=polish] .say{padding:14px var(--pad)}
+[data-look=polish] .lead{margin-top:16px;color:#e2d6cc}
+[data-look=polish] .quick{margin:auto 14px 18px;border-radius:8px}
+[data-look=polish] .cm .step{background:none;color:inherit}
+
+/* ---- look: painted signboard on the rack ---- */
+[data-look=rack]{--disp:"Baloo Thambi 2";--text:"Baloo Thambi 2";--w:800;--ls:-.035em;--lh:.9;--r:10px;--btn:8px;--h1:clamp(3.1rem,15vw,7.4rem);--h2:clamp(2.4rem,10.4vw,5rem);--card:#eef2fa}
+[data-look=rack]{--sign:#0b3a94;--son:#ffd92e;--key:#0b3a94;--onkey:#fff}
+[data-shop=red]{--sign:#b31217;--son:#fff;--key:#a50f14;--card:#f9eeec}
+[data-look=rack] .hero{min-height:calc(100svh - 112px);padding:20px 14px 16px;display:flex;flex-direction:column}
+[data-look=rack] .hero .pic{position:absolute;inset:0;z-index:-1;background:#333}
+[data-look=rack] .board{position:relative;background:var(--sign);color:var(--son);border-radius:6px;box-shadow:inset 0 0 0 5px var(--sign),inset 0 0 0 8px var(--son),0 12px 26px #0007;padding:20px 24px 24px}
+[data-look=rack] .top{padding:0 0 14px;color:#fff}
+[data-look=rack] .name{font-weight:700;font-size:1.3rem}
+[data-look=rack] .name small{font-weight:500}
+[data-look=rack] .say{padding:0}
+[data-look=rack] .lead{margin-top:12px;color:#fff;line-height:1.35}
+[data-look=rack] .quick{margin-top:auto;border-radius:10px}
+[data-look=rack] h1,[data-look=rack] h2{padding-top:.08em}
+[data-shop=blue]{--h1:clamp(4rem,19.5vw,9.4rem)}
+
+@keyframes sew{to{stroke-dashoffset:1}}
+
+@media(max-width:859px){.wide{display:none!important}}
+@media(min-width:860px){
+ :root{--pad:44px}
+ body,:root:has(#nl-badge-frame) body{padding-bottom:0}
+ .bar{display:none}
+ .top{padding-block:20px}
+ .top nav{display:flex;gap:6px;align-items:center}
+ .top nav a:not(.btn){padding:12px 14px;text-decoration:none;font-weight:500}
+ .top .btn{min-height:46px}
+ .hero .quick{width:330px}
+ .hero .pic img{position:absolute;inset:0}
+ .lead{font-size:1.2rem}
+ .grid2>*+*{margin-top:0}
+ .grid2{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
+ .sheet{margin-top:0;padding:28px}
+ .wear{grid-template-columns:1.25fr 1fr;gap:44px;align-items:end}
+ .wear .pic{aspect-ratio:1/1}
+ .wear .tag{right:auto;min-width:300px}
+ .fit{grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+ .kids{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+ .care{grid-template-columns:1fr 1fr;gap:56px}
+ .care .pic{aspect-ratio:1/1}
+ .slip{margin-top:0;padding:32px}
+ .scroll,.ask ul{margin-top:0}
+ .visit{padding-block:80px 60px}
+ .visit>*{max-width:1192px;margin-inline:auto}
+ .visit address{max-width:1192px;font-size:1.35rem;margin:18px auto 24px}
+ .rate p{gap:28px}.rate span{font-size:1.3rem}
+ [data-look=window] .hero{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:auto 1fr;min-height:calc(100svh - 40px);padding-bottom:44px}
+ [data-look=window] .top{grid-column:1/3}
+ [data-look=window] .hero .pic{height:auto;margin:4px 0 14px 44px;min-height:560px}
+ [data-look=window] .quick{left:78px;right:auto;top:auto;bottom:92px}
+ [data-look=window] .say{align-self:end;padding:0 44px 20px 56px}
+ [data-look=window] h1{font-size:clamp(4rem,7.6vw,8.4rem)}
+ [data-look=studio] .say{display:grid;grid-template-columns:1.7fr 1fr;gap:60px;align-items:end;padding-bottom:34px}
+ [data-look=studio] .hero .pic{margin-inline:44px;height:max(420px,calc(100svh - 430px))}
+ [data-look=studio] .quick{left:62px;right:auto;bottom:18px}
+ [data-look=studio] .btn.wide{margin-top:20px}
+ [data-look=colour] .hero{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;min-height:calc(100svh - 40px);padding-bottom:44px}
+ [data-look=colour] .top{grid-column:1/3}
+ [data-look=colour] .say{align-self:center;padding-right:30px}
+ [data-look=colour] .hero .pic{grid-column:2;grid-row:2/4;height:auto}
+ [data-look=colour] h1{font-size:clamp(4rem,7.4vw,7.8rem)}
+ [data-look=colour] .quick{align-self:end}
+ [data-shop=park] .hero .pic{margin:40px 44px -44px 0}
+ [data-look=dot] .hero{min-height:calc(100svh - 40px)}
+ [data-look=dot] .say{width:62%;padding-top:5vh}
+ [data-look=dot] h1{font-size:clamp(5rem,11.4vw,11.6rem)}
+ [data-look=dot] .hero .pic{position:absolute;z-index:-1;right:30px;bottom:-60px;width:min(52vw,92vh);margin:0}
+ [data-look=dot] .quick{margin:36px 44px 0}
+ [data-look=polish] .hero,[data-look=rack] .hero{min-height:calc(100svh - 40px)}
+ [data-look=polish] .say{width:64%;padding-top:5vh}
+ [data-look=polish] .hero .pic{inset:0 0 0 42%}
+ [data-look=polish] .hero .pic::after{background:linear-gradient(90deg,#110d0b,#110d0b00 48%)}
+ [data-look=polish] .quick{margin:auto 44px 44px}
+ [data-look=rack] .hero{padding:44px;justify-content:space-between}
+ [data-look=rack] .board{max-width:980px;padding:26px 44px 44px}
+ [data-look=rack] .quick{margin:44px 0 0 auto}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body data-look="colour" data-shop="step">
+<p class="preview">Sample design by Foge Studio. Not the official website.</p>
+
+<header class="hero"><div class="top"><p class="name">Stepze Trichy<small>Footwear in Trichy</small></p><nav aria-label="Sections"><a href="#size">Sizes</a><a href="#ask">Questions</a><a href="#visit">Find us</a><a class="btn" href="#size">Find my size</a></nav></div><div class="say"><h1>Your next step is <i>Stepze.</i></h1><p class="lead">Find your size in one minute, then ask if they have the pair you want.</p></div><div class="pic"><img src="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=900&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=900&amp;q=70&amp;auto=format 900w, https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=1700&amp;q=70&amp;auto=format 1700w" sizes="(min-width:860px) 1700px, 900px" alt="Dark red platform sandals on a pink background" style="object-position:60% 76%" fetchpriority="high"></div><div class="quick"><p><span id="qask">Know your size?</span><button id="qsize"></button></p><button class="step" id="qless" aria-label="Smaller size">−</button><button class="step" id="qmore" aria-label="Bigger size">+</button></div></header>
+
+<main>
+
+
+
+<section id="wear"><div class="wrap">
+  <h2>Where will you wear them?</h2>
+  <div class="wear">
+    <div class="pic"><img id="wpic" alt="" loading="lazy"><p class="tag"><b id="wsize"></b><span id="wkind"></span></p></div>
+    <div style="display:grid;gap:22px">
+      <fieldset class="chips" id="use"><legend>Choose the day</legend></fieldset>
+      <p class="tip" id="tip" aria-live="polite"></p>
+      <fieldset class="sw" id="colour"><legend>Colour you’d like</legend></fieldset>
+    </div>
+  </div>
+</div></section>
+
+<section id="size"><div class="wrap grid2">
+  <div>
+    <h2>Put your foot on paper</h2>
+    <ol class="how"><li>Stand on a sheet of paper, heel against a wall.</li><li>Mark the end of your longest toe.</li><li>Measure from the wall to the mark, then drag the line below to match.</li></ol>
+  </div>
+  <div class="sheet">
+    <fieldset class="chips" id="who"><legend>Whose foot is it?</legend></fieldset>
+    <svg class="paper" id="paper" viewBox="0 0 370 190" style="margin-top:14px" role="img" aria-label="A foot drawn to scale on ruled paper"></svg>
+    <div class="cm"><button class="step" id="less" aria-label="1 mm shorter">−</button><input type="range" id="cm" step="0.1" aria-label="Foot length in cm"><button class="step" id="more" aria-label="1 mm longer">+</button></div>
+    <div class="read" aria-live="polite"><p class="uk"><small>UK / India size</small><span id="uk"></span></p><p class="also"><span><small>EU</small><span id="eu"></span></span><span><small>US</small><span id="us"></span></span></p></div>
+    <p class="near" id="near"></p>
+    <fieldset class="chips" id="kind"><legend>Which kind of footwear?</legend></fieldset>
+    <p class="guide">This is a guide. Brands cut their sizes differently, so try the pair on before you buy.</p>
+  </div>
+</div></section>
+
+<section id="send"><div class="wrap grid2">
+  <div><h2>One message for the whole house</h2><p class="sub">Add a pair for each person. Stepze Trichy gets one clear list with every size on it.</p></div>
+  <div class="slip">
+    <ul class="pairs" id="pairs"></ul>
+    <div class="two"><div><label class="lab" for="for">Who is this pair for? (optional)</label><input class="field" id="for" maxlength="30" placeholder="Appa"></div>
+    <div><button class="btn line" id="add" style="margin:0">Add another person</button></div>
+    <div><label class="lab" for="me">Your name (optional)</label><input class="field" id="me" maxlength="40" autocomplete="given-name"></div></div>
+    <p class="lab">Your message</p>
+    <p class="note" id="note"></p>
+    <a class="btn send" data-send target="_blank" rel="noopener">Send as a text</a>
+    <p class="small">Opens your messages app with this text. You press send. Nothing is saved here.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap kids">
+  <figure><img src="https://images.unsplash.com/photo-1552912276-56ef47874741?w=900&amp;q=70&amp;auto=format" alt="A child’s feet in striped socks and laced shoes" loading="lazy"></figure>
+  <div><h2>Small feet change fast</h2><p class="sub">Measure again before school opens and before each festival. Leave about a thumb’s width at the toe, not more. Shoes that are too big make children trip.</p>
+  <button class="btn" id="child">Measure a child’s foot</button></div>
+</div></section>
+
+<section id="fit"><div class="wrap">
+  <h2>Check three places before you pay</h2>
+  <div class="fit">
+    <div class="pic" id="fitpic"><img src="https://images.unsplash.com/photo-1582201912984-364689984f7b?w=900&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.62&amp;fp-y=.72&amp;fp-z=1.45&amp;q=70&amp;auto=format" alt="Side view of a brown leather shoe on a foot, heel lifted mid-step" loading="lazy">
+      <button class="pin" style="left:37%;top:57%" aria-label="Toes"></button><button class="pin" style="left:57%;top:50%" aria-label="Where it bends"></button><button class="pin" style="left:84%;top:43%" aria-label="Heel"></button></div>
+    <div class="said" id="said" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section><div class="wrap grid2">
+  <div><h2>Read any label</h2><p class="sub" id="chartsub"></p></div>
+  <div class="scroll"><table><thead><tr><th>UK / India</th><th>EU</th><th>US</th><th>Foot</th></tr></thead><tbody id="chart"></tbody></table></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Make them last</h2>
+  <div class="care">
+    <div class="pic"><img id="cpic" alt="" loading="lazy"></div>
+    <div><fieldset class="chips" id="stuff"><legend>What are yours made of?</legend></fieldset><dl id="caretext" aria-live="polite"></dl></div>
+  </div>
+</div></section>
+
+
+
+<section class="ask" id="ask"><div class="wrap grid2"><h2>Ask before you come</h2><ul id="qs"></ul></div></section>
+
+<div class="visit" id="visit">
+  <h2>Visit us in Trichy</h2>
+  <address>Trichy. Call the shop for the address.</address>
+  <div class="acts"><a class="btn line" href="tel:+916380989086">Call the shop</a></div>
+  <p lang="ta" title="Come, try them on!">வாங்க, போட்டுப் பாருங்க!</p>
+</div>
+</main>
+<footer>Sample website for Stepze Trichy, designed by Foge Studio. Photos are samples from Unsplash, not the shop.</footer>
+<div class="bar"><a class="btn" id="main" href="#size">Find my size</a><a class="btn line" href="tel:+916380989086">Call</a></div>
+
+<script>
+const G = {"name": "Stepze Trichy", "tel": "916380989086", "via": "sms", "asks": ["Do you have wide fittings?", "Can I exchange the pair if the size is wrong?", "Do you have school shoes in black and in white?", "What time do you close today?", "Can you keep a pair aside for me until evening?"], "use": "Every day", "kind": null}, $ = id => document.getElementById(id), all = (q, r = document) => [...r.querySelectorAll(q)];
+const link = t => G.via === 'wa' ? `https://wa.me/${G.tel}?text=${encodeURIComponent(t)}` : `sms:+${G.tel}?body=${encodeURIComponent(t)}`;
+const photo = (id, w = 900) => `https://images.unsplash.com/photo-${id}${id.includes('?') ? '&' : '?'}w=${w}&q=70&auto=format`;
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+/* a labelled row of choices; `many` allows more than one */
+function choose(box, items, picked, on, many) {
+  all('label', box).forEach(n => n.remove());
+  for (const x of items) {
+    const i = el('input', {type: many ? 'checkbox' : 'radio', name: box.id, value: x, checked: many ? picked.includes(x) : x === picked});
+    i.onchange = () => on(x, i.checked);
+    box.append(el('label', {}, i, x));
+  }
+}
+function swatches(box, map, picked, on) {
+  for (const [name, css] of Object.entries(map)) {
+    const i = el('input', {type: 'radio', name: box.id, value: name, checked: name === picked}); i.onchange = () => on(name);
+    const dot = el('i'); dot.style.background = css; box.append(el('label', {}, i, dot, name));
+  }
+}
+const S = {touched: false, who: 'Men', cm: 26.2};
+
+/* ---------- sizes. UK = 3 x foot length in inches - 23 (children + 13); EU labels are the usual shop chart ---------- */
+const RANGE = {Men: [24, 30.5], Women: [21, 27], Children: [11.5, 22.5]};
+const EU = {Men: {5:39,6:40,7:41,8:42,9:43,10:44,11:45,12:47,13:48}, Women: {2:35,3:36,4:37,5:38,6:39,7:40,8:42,9:43},
+  Children: {4:20,5:21,6:23,7:24,8:25,9:27,10:28,11:29,12:31,13:32,14:33,15:34,16:35,17:37}};
+const kid = n => n > 13 ? n - 13 : n;
+const footOf = (who, n) => Math.round((n + (who === 'Children' ? 10 : 23)) * 254 / 3) / 100;
+function sizeOf(who, cm) {
+  const x = cm / 2.54 * 3 - (who === 'Children' ? 10 : 23), have = Object.keys(EU[who]).map(Number);
+  const n = Math.min(have.at(-1), Math.max(have[0], Math.ceil(x - .5))), d = x - n;
+  const near = Math.abs(d) > .25 && EU[who][n + Math.sign(d)] ? n + Math.sign(d) : null;
+  return {n, near, eu: EU[who][n], us: who === 'Children' ? kid(n + 1) : n + (who === 'Men' ? 1 : 2)};
+}
+const label = (who, n) => who === 'Children' ? `UK ${kid(n)}${n > 13 ? '' : ' child'}` : `UK ${n}`;
+function chart(who, me) {
+  $('chart').replaceChildren(...Object.keys(EU[who]).map(Number).map(n => {
+    const r = el('tr', {className: n === me ? 'me' : ''}), us = who === 'Children' ? kid(n + 1) : n + (who === 'Men' ? 1 : 2);
+    r.append(...[kid(n), EU[who][n], us, footOf(who, n).toFixed(1) + ' cm'].map(t => el('td', {textContent: t}))); return r;
+  }));
+  $('chartsub').textContent = `${who}’s sizes, one row for each. ${me ? 'Your row is marked. ' : ''}Use it when a box shows only EU or US. Brands vary a little.`;
+}
+/* ---------- prewritten questions ---------- */
+function questions(extra) {
+  $('qs').replaceChildren(...G.asks.map(q => el('li', {}, el('a', {href: link(`Hello ${G.name}, ${q[0].toLowerCase()}${q.slice(1)}${extra || ''}`), target: '_blank', rel: 'noopener'}, q, el('em', {textContent: 'Ask'})))));
+}
+const sendTo = t => { $('note').textContent = t; all('[data-send]').forEach(a => a.href = link(t)); };
+const go = id => $(id).scrollIntoView();
+
+
+/* ---------- the drawn foot, 10 units = 1 cm ---------- */
+const KINDS = ['Sandals', 'Chappals', 'School shoes', 'Formal shoes', 'Sports shoes', 'Boots', 'Party wear'];
+const ROUND = 'M-9 0C-9-30 14-43 42-43C90-43 120-39 150-47C190-59 232-62 256-49C281-36 281-6 268 13C250 46 215 64 175 60C130 56 100 45 60 44C20 44-9 34-9 0Z';
+const POINT = 'M-9 0C-9-30 14-42 42-42C90-42 120-38 150-47C190-59 236-58 268-36C296-18 298-2 282 12C250 44 215 62 175 59C130 56 100 44 60 43C20 43-9 34-9 0Z';
+const FOOT = '<path d="M0 0C0-22 14-33 38-33C80-33 108-25 140-34C165-41 180-50 200-48C214-47 222-44 226-36L210 42C200 50 188 52 170 48C140 42 110 36 75 34C50 33 30 34 18 28C6 22 0 12 0 0Z"/>' +
+  [[233,-29,27,16],[233,-7,22,10],[226,11,20,9],[216,27,18,8.5],[203,41,16,8]].map(([x,y,a,b]) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" stroke="var(--foot2)" stroke-width="1.6"/><ellipse cx="${x+a*.55}" cy="${y}" rx="${a*.27}" ry="${b*.55}" fill="#e9c3a4"/>`).join('');
+const strap = d => `<path d="${d}" fill="none" stroke="var(--shoe)" stroke-width="25" stroke-linecap="butt"/><path d="${d}" fill="none" stroke="#fff8" stroke-width="1.6" stroke-dasharray="5 4"/>`;
+const laces = (a, b, n) => Array.from({length: n}, (_, i) => { const x = a + (b - a) * i / (n - 1); return `<path d="M${x}-19L${x + 9} 17M${x} 17L${x + 9}-19" stroke="#fff" stroke-width="3.4"/>`; }).join('');
+const upper = (d, more) => `<path d="${d}" fill="var(--shoe)" opacity=".74"/><ellipse cx="42" cy="0" rx="40" ry="25" fill="var(--foot)" stroke="var(--shoe)" stroke-width="5"/><g fill="none" stroke="#fffa" stroke-width="2" stroke-dasharray="6 4">${more}</g>`;
+const OVER = {
+  Sandals: strap('M150-52C162-20 164 22 152 60') + strap('M196-60C214-22 214 22 196 62') + strap('M44-44C58-16 58 16 44 45'),
+  Chappals: '<path d="M222-18C180-22 146-36 112-42M222-18C180-4 146 24 112 48" fill="none" stroke="var(--shoe)" stroke-width="15" stroke-linecap="round"/><circle cx="224" cy="-18" r="8" fill="var(--shoe)"/>',
+  'School shoes': upper(ROUND, '<path d="M210-59C190-20 190 26 206 58"/>') + laces(104, 168, 4),
+  'Formal shoes': upper(POINT, '<path d="M226-56C206-20 206 24 222 52M226-56C214-20 214 24 230 48"/>') + laces(108, 160, 3),
+  'Sports shoes': upper(ROUND, '<path d="M224-59C204-24 204 24 222 54M120-42L150-16M120 52L150 16M150-46L172-16M150 56L172 16"/>') + laces(96, 176, 5),
+  'Party wear': upper(POINT, '<path d="M96-40C78-18 78 20 96 44M214-52C236-30 236 28 212 54"/><circle cx="196" cy="2" r="13"/><circle cx="196" cy="2" r="5"/>'),
+  Boots: upper(ROUND, '<path d="M206-60C188-20 188 26 200 60M84-43V46"/>') + laces(88, 172, 6)
+};
+const INK = {Black: '#1b1b1f', Brown: '#5a3220', Tan: '#cf9a5c', White: '#c9cdd3', 'Any colour': '#2f4a6b'};
+function paper() {
+  $('paper').style.setProperty('--shoe', INK[S.colour]);
+  const k = S.cm * 10 / 260, toe = 16 + S.cm * 10, x = Math.min(toe, 326);
+  let g = '';
+  for (let c = 0; c <= 35; c++) g += `<path d="M${16 + c * 10} ${c % 5 ? 168 : 160}V176" stroke="#34506b" stroke-width="${c % 5 ? 1 : 1.8}"/>` + (c % 5 || c > 30 ? '' : `<path d="M${16 + c * 10} 0V160" stroke="#c9dcec"/><text x="${16 + c * 10}" y="189" text-anchor="middle">${c}</text>`);
+  for (let y = 10; y < 160; y += 50) g += `<path d="M0 ${y}H370" stroke="#c9dcec"/>`;
+  $('paper').innerHTML = g + `<path d="M16 0V160" stroke="#34506b" stroke-width="3"/><g transform="translate(16 82) scale(${k})"><path d="${S.kind === 'Formal shoes' || S.kind === 'Party wear' ? POINT : ROUND}" fill="${S.kind === 'Sandals' || S.kind === 'Chappals' ? '#caa27c' : 'var(--shoe)'}"/><g fill="var(--foot)">${FOOT}</g>${OVER[S.kind]}</g>
+  <path d="M${toe} 0V160" stroke="#d5270f" stroke-width="2.4"/><rect x="${x - 38}" y="1" width="82" height="25" rx="6" fill="#d5270f"/><text x="${x + 3}" y="18.5" text-anchor="middle" style="fill:#fff;font-size:15px">${S.cm.toFixed(1)} cm</text><circle cx="${toe}" cy="146" r="13" fill="#d5270f"/><path d="M${toe - 3} 141l-5 5 5 5M${toe + 3} 141l5 5-5 5" fill="none" stroke="#fff" stroke-width="2.2"/>`;
+}
+const USES = {
+  'Office or interview': {pic: '1625037676697-295bff156f5a', kind: 'Formal shoes', tip: 'Dark leather goes with most office trousers. Wear the socks you’ll use at work when you try them.'},
+  'School or college': {pic: '1773314860341-e00c3d598ceb', kind: 'School shoes', tip: 'Check the school’s colour rule first. Ask for a pair you can wipe clean every evening.'},
+  'Wedding or festival': {pic: '1724856604257-d420e3556bd8', kind: 'Party wear', tip: 'You’ll take them off and put them on all day. A pair without laces makes that easy.'},
+  'Every day': {pic: '1628375385879-1af64230c2e1', kind: 'Sandals', tip: 'For Trichy heat, open sandals let your feet breathe. Check that no strap rubs when you walk.'},
+  'Rainy days': {pic: '1581310392949-c4190e651b10', kind: 'Formal shoes', tip: 'Ask for a sole with deep grip. Smooth leather soles slip on wet tiles.'}
+};
+const pairs = [];
+S.use = G.use; S.kind = G.kind || USES[S.use].kind; S.own = !!G.kind; S.colour = 'Any colour';
+const size = () => sizeOf(S.who, S.cm);
+const describe = p => p.touched ? `${label(p.who, sizeOf(p.who, p.cm).n)}, foot ${p.cm.toFixed(1)} cm` : 'size not sure, please measure';
+const line = p => `${p.name ? p.name + ': ' : ''}${p.who === 'Men' ? 'Men’s' : p.who === 'Women' ? 'Women’s' : 'Children’s'} ${p.kind.toLowerCase()}, ${describe(p)}, ${p.colour.toLowerCase()}, for ${p.use.toLowerCase()}`;
+function render() {
+  const z = size(), now = {...S, name: ($('for').value || '').trim()};
+  paper();
+  $('uk').textContent = kid(z.n); $('eu').textContent = z.eu; $('us').textContent = z.us;
+  $('cm').value = S.cm; $('cm').setAttribute('aria-valuetext', `${S.cm.toFixed(1)} cm, ${label(S.who, z.n)}`);
+  $('near').textContent = S.touched ? (z.near ? `You’re between two sizes, so try ${label(S.who, z.near)} as well.` : `${S.cm.toFixed(1)} cm is a full ${label(S.who, z.n)}.`) : 'This is an example. Drag the red line to your own length.';
+  $('qsize').textContent = `${S.touched ? '' : 'Use '}${label(S.who, z.n)}`; $('qsize').className = S.touched ? '' : 'ask1'; $('qask').textContent = S.touched ? 'Your size' : 'Know your size?';
+  $('wsize').textContent = `${S.kind}, ${S.touched ? label(S.who, z.n) : 'size not set yet'}`;
+  $('wkind').textContent = `${S.who}, ${S.colour.toLowerCase()}`;
+  $('wpic').src = photo(USES[S.use].pic); $('tip').textContent = USES[S.use].tip;
+  all('#kind input').forEach(i => i.checked = i.value === S.kind);
+  all('#who input').forEach(i => i.checked = i.value === S.who);
+  chart(S.who, S.touched ? z.n : 0);
+  $('main').textContent = S.touched ? `Ask for ${label(S.who, z.n)}` : 'Find my size'; $('main').href = S.touched ? '#send' : '#size';
+  $('pairs').hidden = !pairs.length;
+  $('pairs').replaceChildren(...pairs.map((p, i) => el('li', {}, el('span', {}, p.name || `Pair ${i + 1}`, el('small', {textContent: `${p.kind}, ${describe(p)}`})), el('button', {textContent: 'Remove', ariaLabel: `Remove ${p.name || 'pair ' + (i + 1)}`, onclick: () => { pairs.splice(i, 1); render(); }}))));
+  const list = [...pairs, now], me = $('me').value.trim();
+  sendTo(`Hello ${G.name}, do you have ${list.length > 1 ? 'these pairs' : 'this pair'}?\n\n${list.map((p, i) => (list.length > 1 ? `${i + 1}. ` : '') + line(p)).join('\n')}\n\nPlease tell me what you have and the price.${me ? `\n${me}` : ''}`);
+  questions(S.touched ? ` My size is ${label(S.who, z.n)}.` : '');
+}
+function setCm(v) { const [a, b] = RANGE[S.who]; S.cm = Math.min(b, Math.max(a, Math.round(v * 10) / 10)); S.touched = true; render(); }
+function setWho(w) { S.who = w; const [a, b] = RANGE[w]; $('cm').min = a; $('cm').max = b; S.cm = {Men: 26.2, Women: 23.7, Children: 17}[w]; S.touched = false; render(); }
+choose($('who'), Object.keys(RANGE), S.who, setWho);
+choose($('kind'), KINDS, S.kind, k => { S.kind = k; S.own = true; render(); });
+choose($('use'), Object.keys(USES), S.use, u => { S.use = u; if (!S.own) S.kind = USES[u].kind; render(); });
+swatches($('colour'), {Black: '#17171a', Brown: '#5a3220', Tan: '#c28a55', White: '#fff', 'Any colour': 'conic-gradient(#17171a 25%,#5a3220 0 50%,#c28a55 0 75%,#fff 0)'}, S.colour, c => { S.colour = c; render(); });
+$('cm').oninput = e => setCm(+e.target.value);
+$('less').onclick = () => setCm(S.cm - .1); $('more').onclick = () => setCm(S.cm + .1);
+const hop = d => { const n = size().n + d; if (EU[S.who][n]) setCm(footOf(S.who, n)); else { S.touched = true; render(); } };
+$('qless').onclick = () => hop(-1); $('qmore').onclick = () => hop(1); $('qsize').onclick = () => setCm(S.cm);
+{ // drag the toe line; a vertical scroll cancels and puts the old length back
+  const p = $('paper'); let old = null;
+  const at = e => { const r = p.getBoundingClientRect(); setCm(((e.clientX - r.left) * 370 / r.width - 16) / 10); };
+  p.onpointerdown = e => { old = {cm: S.cm, touched: S.touched}; p.setPointerCapture(e.pointerId); at(e); };
+  p.onpointermove = e => { if (old) at(e); };
+  p.onpointerup = () => { old = null; };
+  p.onpointercancel = () => { if (old) { Object.assign(S, old); old = null; render(); } };
+}
+$('for').oninput = $('me').oninput = render;
+$('add').onclick = () => { pairs.push({...S, name: $('for').value.trim()}); $('for').value = ''; S.own = false; setWho('Women'); go('size'); };
+$('child').onclick = () => { setWho('Children'); go('size'); };
+const FIT = [['Toes', 'Stand up and press in front of your longest toe. You want about a thumb’s width of space, and room to spread your toes.'],
+  ['Where it bends', 'Rise on your toes. The shoe should fold at the ball of your foot. If it folds under the arch, the length is wrong for you.'],
+  ['Heel', 'Walk ten steps. If your heel lifts out or rubs, try the next size down, or a style with laces or a back strap.']];
+const pins = all('.pin'), fit = i => { pins.forEach((p, k) => p.setAttribute('aria-pressed', k === i)); $('said').replaceChildren(el('h3', {textContent: FIT[i][0]}), el('p', {textContent: FIT[i][1]}), el('button', {className: 'btn line', textContent: i < 2 ? `Next: ${FIT[i + 1][0].toLowerCase()}` : 'Start again', style: 'margin-top:18px', onclick: () => fit((i + 1) % 3)})); };
+pins.forEach((p, i) => p.onclick = () => fit(i)); fit(0);
+const CARE = {
+  Leather: {pic: '1512675828443-4f454c42253a', t: [['After rain', 'Wipe dry, fill with newspaper and keep in the shade. Direct sun cracks leather.'], ['Every week', 'Brush off the dust, then rub in a little polish.'], ['Avoid', 'Wearing the same pair every day. Give it a day to dry inside.']]},
+  Canvas: {pic: '1552912276-56ef47874741', t: [['After rain', 'Take out the laces and insoles, and dry everything in moving air.'], ['Every week', 'Scrub with a soft brush, mild soap and cold water.'], ['Avoid', 'Bleach on white canvas. It can turn yellow.']]},
+  Rubber: {pic: '1628375385879-1af64230c2e1', t: [['After rain', 'Rinse off the mud and dry between the straps.'], ['Every week', 'Wash with soap. Check the sole for smooth patches, which slip.'], ['Avoid', 'Leaving them in a hot car. Soft soles can shrink.']]},
+  Suede: {pic: '1556004583-d2aaffbba592', t: [['After rain', 'Let it dry fully before you touch the mark. Then brush.'], ['Every week', 'Brush in one direction with a suede brush.'], ['Avoid', 'Wet cloths and shoe polish.']]}
+};
+const care = m => { $('cpic').src = photo(CARE[m].pic); $('caretext').replaceChildren(...CARE[m].t.map(([a, b]) => el('div', {}, el('dt', {textContent: a}), el('dd', {textContent: b})))); };
+choose($('stuff'), Object.keys(CARE), 'Leather', care); care('Leather');
+$('cm').min = 24; $('cm').max = 30.5; render();
+
+
+</script>
+</body>
+</html>
