@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Zaikhaa, Thillai Nagar</title>
+<meta name="description" content="Say how hungry you are, build one table order and ask Zaikhaa on 7th Cross, Thillai Nagar, what is ready.">
+<meta property="og:title" content="Zaikhaa, Thillai Nagar">
+<meta property="og:description" content="Say how hungry you are, build one table order and ask Zaikhaa on 7th Cross, Thillai Nagar, what is ready.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1728910107534-e04e261768ae?w=1200&amp;h=630&amp;fit=crop&amp;q=70">
+<meta name="theme-color" content="#a82c18">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@75..125,400..800&amp;family=Shrikhand&amp;display=swap">
+<style>
+/* every section carries its own four colours: ground, ink, accent, on-accent */
+:root{--g:#a82c18;--i:#fff3e4;--a:#fff3e4;--o:#7a1c0c;--b:#a82c18;--f:Shrikhand,serif;--h2:10.4vw;--lh:1.06;--r:24px;--r2:18px;}
+main>.plan{--g:#fff3e4;--i:#3b0f06;--a:#a82c18;--o:#fff}main>.names{--g:#ffb24a;--i:#3b0f06;--a:#3b0f06;--o:#fff}main>.sp{--g:#3b0f06;--i:#fff3e4;--a:#ffb24a;--o:#3b0f06}main>.crowd{--g:#f4cdb8;--i:#3b0f06;--a:#a82c18;--o:#fff}main>.heat{--g:#000;--i:#fff3e4;--a:#ffb24a;--o:#3b0f06}main>.home{--g:#fff3e4;--i:#3b0f06;--a:#a82c18;--o:#fff}main>.ask{--g:#a82c18;--i:#fff3e4;--a:#fff3e4;--o:#7a1c0c}main>.find{--g:#3b0f06;--i:#fff3e4;--a:#ffb24a;--o:#3b0f06}
+:root{--pad:20px;--paper:#fffdf7;--focus:#f0b429;
+--mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' preserveAspectRatio='none'%3E%3Cpath d='M0 31C3 20 11 11 24 6 38 1 60 1 78 2l22 1-1 16 1 22-1 17c-16 2-38 2-56 0C22 55 5 46 0 31Z'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{font:400 1.125rem/1.45 "Anek Tamil",system-ui,sans-serif;color:var(--i);background:var(--g);padding-bottom:calc(76px + env(safe-area-inset-bottom));overflow-x:clip}
+a{color:inherit}button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+ul,ol{list-style:none;padding:0}img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2{font-family:var(--f);font-weight:var(--fw,400);line-height:var(--lh,1.02);text-wrap:balance;letter-spacing:var(--ls,0)}
+h2{font-size:min(var(--h2,11vw),14vw,5.2rem)}
+.wrap>h2+div>p:first-child:not(.n){margin-top:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+main>section{background:var(--g);color:var(--i)}
+.strip{position:relative;z-index:5;padding:7px var(--pad);font-size:.88rem;line-height:1.3;text-align:center;background:#000;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:4px 24px 0;border-radius:var(--r,4px);background:var(--a);color:var(--o);font-weight:700;text-decoration:none;text-align:center;line-height:1.15}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn:active{transform:translateY(1px)}
+.brand{text-decoration:none;font-weight:700;font-size:1.12rem;line-height:1.15}
+.brand span{display:block;font-weight:400;font-size:.95rem}
+header nav{display:none}
+
+/* opening: words first, then .shot takes the rest, so type never lands on the food on a phone */
+header{position:relative}
+.top{position:absolute;z-index:4;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px var(--pad) 0}
+.hero{position:relative;display:flex;flex-direction:column;min-height:calc(100svh - 105px);padding-top:72px;overflow:clip}
+h1{position:relative;z-index:3;margin:0 var(--pad)}h1 span{display:block}
+.lead{position:relative;z-index:3;margin:10px var(--pad) 0;max-width:23em}
+.shot{position:relative;flex:1;min-height:var(--shot,390px)}
+.pic{position:absolute;max-width:none}
+.start{position:absolute;z-index:4;left:14px;right:14px;bottom:18px}
+.ask1{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px 10px 18px}
+.ask1 p{line-height:1.2}.ask1 b{display:block;font-size:1.15rem}
+.step{display:flex;align-items:center;gap:8px}
+.step button{width:46px;height:46px;flex:none;border-radius:50%;background:var(--a);color:var(--o);font-size:1.7rem;font-weight:600;line-height:1.7}
+.step output{font:400 2.1rem/1.2 var(--f);min-width:1.45em;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips button{min-height:46px;padding:4px 16px 0;font-weight:700;box-shadow:inset 0 0 0 1.5px currentColor;border-radius:var(--r,4px)}
+.chips [aria-pressed=true]{background:var(--a);color:var(--o);box-shadow:none}
+@media(min-width:900px){
+ .top{padding:22px 40px 0}.hero{min-height:max(600px,calc(100svh - 33px));padding:0}
+ h1{position:absolute;left:40px;top:18vh;margin:0}.lead{position:absolute;left:40px;margin:0;font-size:1.3rem}
+ .shot{position:absolute;inset:0;min-height:0}.start{left:40px;right:auto;bottom:44px}
+}
+h1{font-size:min(10.2vw,3.8rem);line-height:1.04}
+.shot{margin-top:18px;overflow:clip}.pic{width:100%;height:100%;object-fit:cover;object-position:46% 62%}
+.start{background:#fff3e4;color:#3b0f06;padding:13px 14px 13px 16px;border-radius:14px;--a:#b5301a;--o:#fff}.start b{display:block;margin-bottom:8px}.start .chips button{flex:1;padding-inline:8px}.find .num{font-size:min(29vw,14rem)}
+@media(min-width:900px){h1{font-size:5vw;top:20vh}.lead{top:calc(20vh + 13vw);max-width:19em}.shot{left:50%;margin:0}.pic{object-position:50% 50%}.start{left:40px;bottom:6vh;width:460px;box-shadow:0 16px 40px #3b0f0688}.top nav{--a:#a82c18;--o:#fff;color:#3b0f06;background:#fff3e4;border-radius:40px;padding:4px 4px 4px 24px}.top nav a:not(.btn){padding:4px 0}}
+
+/* the plan */
+.plan{padding:64px 0 72px}
+.grid{display:grid;gap:36px;margin-top:30px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:12px}
+.count{padding:14px 10px;border-radius:var(--r2,6px);text-align:center;background:color-mix(in srgb,var(--i) 10%,var(--g))}
+.count label{display:block;font-weight:700;line-height:1.2}
+.count div{display:flex;align-items:center;justify-content:space-between;margin-top:4px}
+.count button{width:46px;height:46px;flex:none;border-radius:50%;background:var(--a);color:var(--o);font-size:1.8rem;font-weight:600;line-height:1.6}
+.count input{width:100%;min-width:0;border:0;background:none;text-align:center;font:var(--fw,400) 2.6rem/1.2 var(--f);appearance:textfield;-moz-appearance:textfield}
+.count input::-webkit-inner-spin-button{display:none;-webkit-appearance:none}
+fieldset{border:0;padding:0;min-width:0;margin-top:22px}
+legend,.lab{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.opts span{display:flex;align-items:center;min-height:46px;padding:4px 17px 0;border-radius:var(--r,4px);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,currentColor 60%,transparent);font-weight:600}
+.opts input:checked+span{background:var(--a);color:var(--o);box-shadow:none}
+.opts input:focus-visible+span{outline:3px solid currentColor;outline-offset:3px}
+.text{width:100%;min-height:50px;padding:5px 14px 0;border:0;border-radius:4px;background:var(--paper);color:#1c0f03;color-scheme:light;box-shadow:inset 0 0 0 1.5px #0006}
+.text::placeholder{color:#6a5c4c}
+.mind{margin-top:18px;padding:12px 14px 9px;background:#f0b429;color:#241500;border-radius:4px;font-weight:600;line-height:1.3}
+.mind button{text-decoration:underline;text-underline-offset:3px;font-weight:700;min-height:44px;padding-right:12px}
+.table{position:relative;padding:34px 18px 26px;margin:0 calc(var(--pad)*-1) -72px;background:linear-gradient(#0005,#0002),url("https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=900&q=68&auto=format") center/cover,#2a1a10}
+.slip{position:relative;background:var(--paper);color:#211407;padding:22px 20px 20px;border-radius:2px;rotate:-1deg;box-shadow:0 20px 34px #000a;max-width:470px;margin:0 auto}
+.slip h3{font:var(--fw,400) 1.6rem/1.05 var(--f);margin-bottom:10px}
+.slip pre{font:inherit;line-height:1.38;white-space:pre-wrap;overflow-wrap:anywhere}
+.slip .btn{width:100%;margin-top:16px;background:#8e1b12;color:#fff}
+.slip small{display:block;margin-top:10px;font-size:.95rem;line-height:1.35;color:#5c4a35}
+
+/* dishes: one list, three layouts */
+.names{position:relative;padding:64px 0}
+.add{font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.names ul{display:flex;gap:14px;overflow-x:auto;margin:26px calc(var(--pad)*-1) 0;padding:0 var(--pad) 14px;scroll-snap-type:x proximity;scroll-padding-left:var(--pad)}
+.names li{flex:none;width:min(74vw,320px);scroll-snap-align:start}
+.names li img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r2,6px)}
+.names li h3{font:var(--fw,400) 1.7rem/1.05 var(--f);margin:16px 0 6px}
+.names li:nth-child(even){padding-top:34px}
+@media(min-width:900px){.names{padding:100px 0}.names li{width:350px}.names li:nth-child(even){padding-top:70px}}
+
+/* the question only this place gets */
+.sp{padding:64px 0;overflow:clip}
+.sp .said{margin-top:16px;min-height:3em;max-width:30em;font-weight:600}
+.sp{padding-top:0}.sp>img{width:100%;height:82vw;max-height:520px;object-fit:cover}.sp .wrap{padding-top:30px}
+.sp .pk{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.sp .pk button{min-height:48px;padding:4px 18px 0;font-weight:700;border-radius:var(--r,4px);box-shadow:inset 0 0 0 1.5px currentColor}.sp .pk [aria-pressed=true]{background:var(--a);color:var(--o);box-shadow:none}
+@media(min-width:900px){.sp{padding:0;display:grid;grid-template-columns:1.1fr 1fr;align-items:center}.sp>img{height:100%;max-height:none;min-height:620px}.sp .wrap{padding:60px;margin:0}}
+
+.heat{position:relative;padding:70px 0;overflow:clip}
+.heat .wrap{position:relative;z-index:2}.heat h2{max-width:5.2em}
+.chil{position:absolute;z-index:1;right:-4vw;top:0;bottom:0;width:46vw;overflow:hidden}
+.chil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:.16;filter:contrast(1.25) brightness(.92);-webkit-mask:linear-gradient(90deg,#0000,#000 25% 75%,#0000);mask:linear-gradient(90deg,#0000,#000 25% 75%,#0000)}
+.chil img+img{opacity:1;filter:contrast(1.2) brightness(1.15);clip-path:inset(0 0 calc(100% - var(--h)*1%) 0);transition:clip-path .5s cubic-bezier(.2,.8,.2,1)}
+.heat input[type=range]{width:58%;max-width:470px;height:48px;margin-top:150px;accent-color:#f0b429;display:block}
+.phrase{color:#ff6d4a;margin-top:14px;font:700 clamp(1.9rem,8.6vw,3.4rem)/1.15 "Anek Tamil"}.phrase+p{margin-top:4px;max-width:min(30em,54vw)}
+@media(min-width:900px){.heat{padding:120px 0}.heat h2{max-width:6em}.heat input[type=range]{margin-top:60px}.chil{width:300px;right:9%}.heat .wrap{padding-right:480px}}
+
+/* parcel */
+.home{padding:0 0 64px}
+.home>img{width:100%;height:74vw;max-height:460px;object-fit:cover}
+.home .in{padding-top:30px}
+.ticks{margin-top:22px}
+.ticks li+li{border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}
+.ticks label{display:flex;gap:14px;align-items:flex-start;padding:15px 0 12px;cursor:pointer;line-height:1.35}
+.ticks input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--a)}
+.ticks b{display:block}
+
+/* crowd */
+.crowd{padding:64px 0}
+.crowd table{width:100%;border-collapse:collapse;margin:14px 0}
+.crowd td{padding:10px 0 7px;border-top:1.5px solid color-mix(in srgb,currentColor 30%,transparent)}
+.crowd td:last-child{text-align:right;font-weight:700}
+.crowd .btn{margin-top:18px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);margin:26px 0 4px;border-bottom:3px solid currentColor}
+.tabs button{font:var(--fw,400) min(10.5vw,5rem)/1 var(--f);padding:12px 0 8px;min-height:60px}
+.tabs [aria-pressed=true]{background:var(--a);color:var(--o)}
+@media(min-width:900px){.crowd{padding:100px 0}.crowd .wrap{display:grid;grid-template-columns:.8fr 1.2fr;column-gap:70px}.crowd h2{grid-row:1/3}.tabs{margin-top:0}.tabs button{padding:26px 0 18px}.crowd .btn{margin-right:auto}}
+
+.ask{padding:68px 0 60px}
+.find{position:relative;padding:64px 0 60px;overflow:clip}
+.num{font:var(--fw,400) clamp(6.4rem,35vw,17rem)/.86 var(--f);color:var(--a);margin-left:-5px;white-space:nowrap}
+.find address{font-style:normal;font-size:1.3rem;line-height:1.35;margin:18px 0 8px;max-width:22em}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 40px}
+.come{font:700 clamp(2.1rem,9.6vw,4.4rem)/1.2 "Anek Tamil"}
+footer{padding:26px var(--pad);font-size:.95rem;text-align:center}
+.bar{position:fixed;z-index:9;inset:auto 0 0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--b,var(--g));color:var(--i);border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.bar .btn:first-child{flex:1}
+:root:has(#nl-badge-frame) .bar{padding-bottom:68px}
+:root:has(#nl-badge-frame) body{padding-bottom:144px}
+@media(max-height:700px) and (max-width:899px){.shot{min-height:340px}}
+@media(max-width:359px){.count button{width:44px;height:44px}.count{padding-inline:6px}.steps button{font-size:1rem}.ask1 .step output{min-width:1.1em}}
+@media(min-width:900px){
+ :root{--pad:40px}
+ body,:root:has(#nl-badge-frame) body{padding-bottom:0}.bar{display:none}
+ header nav{display:flex;align-items:center;gap:30px}header nav a:not(.btn){text-decoration:none;font-weight:600;padding:10px 0}
+ .brand{font-size:1.3rem}
+ h2{font-size:min(var(--h2,11vw),5.6vw,5rem)}
+ .grid{grid-template-columns:1fr 1.05fr;gap:70px;align-items:start}
+ .plan{padding:100px 0}.who{max-width:460px}
+ .table{margin:0;padding:50px 30px;border-radius:6px}
+ .home{padding:0;display:grid;grid-template-columns:1fr 1fr}.home>img{height:100%;max-height:none}.home .in{padding:90px 60px;max-width:640px}
+ .ask{padding:100px 0}.ask .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+ .find{padding:100px 0}.find .wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:end;column-gap:50px}.come{grid-column:1/-1;margin-top:24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01s!important;transition-delay:0s!important;animation:none!important}}
+</style>
+</head>
+<body>
+<p class="strip">Sample design by Foge Studio. Not the official website.</p>
+<header class="open" id="top">
+  <div class="top">
+    <a class="brand" href="#top">Zaikhaa<span>7th Cross East, Thillai Nagar</span></a>
+    <nav aria-label="Page"><a href="#plan">Plan a meal</a><a href="#dishes">Dishes</a><a href="#ask">Questions</a><a href="#find">Find us</a><a class="btn" href="tel:+916382729877">Call</a></nav>
+  </div>
+  <div class="hero">
+    <h1><span>7th Cross.</span> <span>Second helping.</span></h1><p class="lead">Say how hungry you are. Then ask what is ready.</p>
+    <div class="shot"><img class="pic" alt="A steaming bowl of chicken gravy with coriander" src="https://images.unsplash.com/photo-1728910107534-e04e261768ae?w=1500&amp;q=72&amp;auto=format"><div class="start"><b>How hungry are you?</b><div class="chips"><button data-set="naan3,curry,pbutter">A little</button><button data-set="cbiryani,pbiryani,curry,pbutter,tandoori">Very</button><button data-set="cbiryani,pbiryani,naan3,curry,pbutter,tandoori,ptikka,jamun">Too much</button></div></div></div>
+  </div>
+</header>
+
+<main>
+
+<section class="names" id="dishes">
+  <div class="wrap"><h2>Look first. Then fight over it.</h2><ul id="names"></ul></div>
+</section>
+
+<section class="plan" id="plan"><div class="wrap">
+  <h2>Two plates or twelve?</h2>
+  <div class="grid">
+    <div>
+      <div class="who">
+        <div class="count"><label for="veg">Vegetarian</label><div><button data-c="veg" data-s="-1" aria-label="Vegetarian: one less">−</button><input id="veg" type="number" inputmode="numeric" min="0" max="100"><button data-c="veg" data-s="1" aria-label="Vegetarian: one more">+</button></div></div>
+        <div class="count"><label for="non">Non-veg</label><div><button data-c="non" data-s="-1" aria-label="Non-veg: one less">−</button><input id="non" type="number" inputmode="numeric" min="0" max="100"><button data-c="non" data-s="1" aria-label="Non-veg: one more">+</button></div></div>
+      </div>
+      <p class="mind" id="mind" role="status" hidden></p>
+      <fieldset><legend>Where will you eat?</legend><div class="opts" id="mode"></div></fieldset>
+      <fieldset><legend>Which day?</legend><div class="opts" id="day"></div><label class="sr" for="date">Date</label><input class="text" id="date" type="date" hidden style="margin-top:8px"></fieldset>
+      <fieldset><legend>Around when?</legend><div class="opts" id="meal"></div></fieldset>
+      <fieldset><label class="lab" for="name">Your name</label><input class="text" id="name" autocomplete="name" maxlength="60" placeholder="So they know who is asking"></fieldset>
+    </div>
+    <div class="table"><div class="slip">
+      <h3>Your message</h3>
+      <pre id="msg" aria-live="polite"></pre>
+      <a class="btn" id="send" href="#">Open in Messages</a>
+      <small>You press send. Amounts are a rough guide, because portion sizes differ. The restaurant will tell you what is ready.</small>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="sp"><img loading="lazy" alt="Paneer tikka on a hot iron plate" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=1300&amp;q=68&amp;auto=format"><div class="wrap"><h2>One vegetarian in the group?</h2><div class="pk" id="pk" role="group" aria-label="One vegetarian in the group?"></div><p class="said" id="said" aria-live="polite">Tap what matters to them. Ask it now, not at the table.</p></div></section>
+
+<section class="crowd"><div class="wrap">
+  <h2>Hall booked. Food next?</h2>
+  <div><p>Tap the number of guests. The list uses the dishes you picked.</p><div class="tabs" id="tabs" role="group" aria-label="Number of guests"></div></div>
+  <div><table id="ct"></table><p>This is a rough guide for a first talk. For a big order the kitchen will count in kilos.</p><button class="btn" id="usecrowd">Use this number</button></div>
+</div></section>
+
+<section class="heat"><div class="chil" id="chil" aria-hidden="true"><img loading="lazy" alt="" src="https://images.unsplash.com/photo-1709138013417-d2f6118066d3?rect=1615,0,2756,6336&amp;w=700&amp;q=75&amp;auto=format"><img loading="lazy" alt="" src="https://images.unsplash.com/photo-1709138013417-d2f6118066d3?rect=1615,0,2756,6336&amp;w=700&amp;q=75&amp;auto=format"></div><div class="wrap">
+  <h2><label for="spice">Hot, or very hot?</label></h2>
+  <div><input type="range" id="spice" min="0" max="3" step="1"><p class="phrase" lang="ta" id="ta"></p><p id="en"></p></div>
+</div></section>
+
+<section class="ask" id="ask"><div class="wrap"><h2>Ask, then come.</h2><div><p>Tick what you want to know. It all goes into one message.</p><ul class="ticks" id="qs"></ul></div></div></section>
+
+<section class="home">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77?w=1100&amp;q=68&amp;auto=format" alt="Gulab jamuns in a black pan over a fire">
+  <div class="in wrap"><h2>Sofa and a parcel?</h2><p style="margin-top:14px">Tick what you want. It goes into your message.</p><ul class="ticks" id="pack"></ul></div>
+</section>
+
+<section class="find" id="find"><div class="wrap">
+  <p class="num" aria-hidden="true">D-17</p>
+  <div><address>Latha Complex, D-17, 7th Cross Road East, Thillai Nagar, Tennur, Tiruchirappalli 620018</address><p>4.5 out of 5 on Google, from 534 reviews.</p>
+  <div class="acts"><a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=3182350314191096190">Get directions</a><a class="btn line" href="tel:+916382729877">Call</a></div></div>
+  <div class="come"><p lang="ta">இன்னும் கொஞ்சம்?</p></div><p>A little more?</p>
+</div></section>
+
+</main>
+<footer>Sample website for Zaikhaa, designed by Foge Studio. Photos are samples from Unsplash, not this restaurant or its food.</footer>
+<div class="bar"><a class="btn" id="main" href="#plan">Plan this meal</a><a class="btn line" href="tel:+916382729877">Call</a></div>
+
+<script>
+const G={"name": "Zaikhaa", "tel": "916382729877", "via": "sms", "dishes": [{"id": "cbiryani", "n": "Chicken biryani", "veg": 0, "k": "main", "each": 1, "u": ["plate", "plates"], "src": ["1589302168068-964664d93dc0", "403,1371,3548,3548"], "t": "The rice should fall apart and still taste of the meat. Dig to the bottom for the masala."}, {"id": "pbiryani", "n": "Paneer biryani", "veg": 1, "k": "main", "each": 1, "u": ["plate", "plates"], "src": ["1691171047462-66025ecd5efc", "240,1525,1900,1900"], "t": "Fried paneer, browned onions, soft rice. Ask if they make it on a normal day."}, {"id": "curry", "n": "Chicken gravy", "veg": 0, "k": "gravy", "each": 0.75, "u": ["bowl", "bowls"], "src": ["1728910107534-e04e261768ae", "445,481,2474,2474"], "t": "Creamy and orange, with a little smoke. One bowl is enough for two people and some naan."}, {"id": "pbutter", "n": "Paneer butter masala", "veg": 1, "k": "gravy", "each": 0.75, "u": ["bowl", "bowls"], "src": ["1631452180519-c014fe946bc7", "220,2059,3236,3236"], "t": "Sweet, buttery and mild. The one the children finish."}, {"id": "tandoori", "n": "Tandoori chicken", "veg": 0, "k": "side", "each": 0.5, "u": ["plate", "plates"], "src": ["1567529854970-ce2c4207e242", "1093,68,3691,3691"], "t": "Smoky outside, juicy near the bone. It takes time, so ask for it early."}, {"id": "ptikka", "n": "Paneer tikka", "veg": 1, "k": "side", "each": 0.5, "u": ["plate", "plates"], "src": ["1567188040759-fb8a883dc6d8", "834,8,2295,2295"], "t": "Charred edges, soft middle. Squeeze the lemon while it is hot."}, {"id": "naan3", "n": "Tandoori roti", "veg": 1, "k": "main", "each": 2, "u": ["piece", "pieces"], "src": ["1640625314547-aee9a7696589", "183,951,2316,2316"], "t": "Thinner than naan and good for scooping. Ask for it without butter if you want it light."}, {"id": "jamun", "n": "Gulab jamun", "veg": 1, "k": "side", "each": 1, "u": ["piece", "pieces"], "src": ["1593701461250-d7b22dfd3a77", "1162,516,1550,1550"], "t": "Warm, soaked in syrup, one each. People always say they want half."}], "on": ["cbiryani", "pbiryani", "curry", "pbutter", "tandoori"], "start": [1, 2], "meal": "Dinner", "noun": "table", "kids": false, "doors": 0, "set": 1, "show": 0, "hint": [], "pack": [["Gravy in its own box", "Naan and rice stay dry until you eat.", "Please pack the gravy separately."], ["Naan in foil", "It keeps soft for longer.", "Please wrap the naan in foil."], ["Names on the boxes", "Helpful when one person is vegetarian.", "Please mark the vegetarian boxes."], ["Plates and spoons", "For eating at the office.", "Can you add plates and spoons?"]], "qs": ["Do we need to book a table?", "Do you have a private room or a long table?", "Are the vegetarian dishes cooked separately?", "Do you have a high chair for a small child?", "Can I pay by card or UPI?", "Where can I park?"], "pick": [["A separate pan", "Ask if paneer and chicken use the same oil.", "Do you use a separate pan and oil for vegetarian food?"], ["A separate spoon", "Small thing, big peace.", "Please give a separate serving spoon for the vegetarian dish."], ["Bring veg first", "So one person is not left waiting.", "Please bring the vegetarian dish first."]], "multi": 1},$=id=>document.getElementById(id),all=q=>[...document.querySelectorAll(q)],D=G.dishes;
+const pic=(id,w,r)=>`https://images.unsplash.com/photo-${id}?${r?`rect=${r}&`:''}w=${w}&q=70&auto=format`;
+/* second counter is non-veg eaters, or children on a pure vegetarian page */
+const S={on:new Set(G.on),veg:G.start[0],non:G.start[1],mode:'Eat there',day:'Today',meal:G.meal,spice:2,extra:new Set(),set:G.set??-1};
+const total=()=>S.veg+S.non,CHILD=.6;
+function need(veg,non){ /* splits every eater over the dishes of a kind that they can eat; each = one person's share of that kind */
+  const on=D.filter(d=>S.on.has(d.id));
+  return on.map(d=>{const k=on.filter(o=>o.k===d.k),share=G.kids?(veg+non*CHILD)/k.length:non/k.length+(d.veg?veg/k.filter(o=>o.veg).length:0);return[d,Math.ceil(share*d.each-1e-9)]}).filter(r=>r[1]>0)}
+const amount=([d,q])=>`${q} ${d.u[q===1?0:1]}`;
+const el=(t,p={},...c)=>{const n=Object.assign(document.createElement(t),p);n.append(...c);return n};
+const press=(n,v)=>n.setAttribute('aria-pressed',v);
+
+if($('stage'))for(const d of D){
+  const n=el('div',{className:`dish ${d.rim} out`},el('img',{src:pic(d.src[0],360,d.src[1]),alt:''}),el('b'));
+  n.style.cssText=`--x:${d.x}%;--y:${d.y}%;--d:${d.d}%`;d.node=n;$('stage').append(n);
+  d.pick=el('button',{type:'button',className:'pick',onclick:()=>toggle(d)},el('img',{src:pic(d.src[0],120,d.src[1]),alt:''}),el('span',{textContent:d.n}));
+  $('tray').append(d.pick);
+}
+function toggle(d,force){const add=force??!S.on.has(d.id);S.set=-1;if(add){S.on.add(d.id);if(!d.veg&&!S.non)S.non=1}else S.on.delete(d.id);draw()}
+
+const DAYS=['Today','Tomorrow','Another day'],MODES=['Eat there','Parcel','Party order'],MEALS=['Morning','Lunch','Evening','Dinner'];
+function radios(box,items,key){items.forEach(v=>$(box).append(el('label',{},el('input',{type:'radio',name:box,value:v,onchange:()=>{S[key]=v;draw()}}),el('span',{textContent:v}))))}
+radios('mode',MODES,'mode');radios('day',DAYS,'day');radios('meal',MEALS,'meal');
+const clamp=n=>Math.max(0,Math.min(100,Math.round(n)||0));
+function setCount(k,v){S[k]=clamp(v);if(!total())S[k]=1;draw()}
+all('[data-c]').forEach(b=>b.onclick=()=>{setCount(b.dataset.c,S[b.dataset.c]+b.dataset.s*(S.mode==='Party order'?5:1));
+  if(G.doors)['veg','non'].forEach((k,i)=>$('p'+i)?.classList.toggle('off',k!==b.dataset.c))});
+/* the opening stepper counts everyone: it grows the main group and takes from it first */
+all('[data-total]').forEach(b=>b.onclick=()=>{const m=G.kids?'veg':'non',o=G.kids?'non':'veg',up=+b.dataset.total>0;setCount(up||S[m]?m:o,S[up||S[m]?m:o]+ +b.dataset.total)});
+all('[data-dish]').forEach(b=>b.onclick=()=>toggle(D.find(d=>d.id===b.dataset.dish)));
+all('[data-set]').forEach((b,i)=>b.onclick=()=>{S.on=new Set(b.dataset.set.split(','));S.set=i;if(!S.non&&D.some(d=>S.on.has(d.id)&&!d.veg))S.non=1;draw()});
+all('[data-day]').forEach(b=>b.onclick=()=>{S.day=b.dataset.day;draw()});
+for(const k of['veg','non'])$(k).onchange=e=>setCount(k,e.target.value);
+$('date').min=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$('date').onchange=draw;$('name').oninput=draw;
+
+const SPICE=[['காரம் வேண்டாம்','“Kaaram vendaam.” No chilli heat, please. Ask for curd beside it.','no spice, please'],['காரம் கொஞ்சம் கம்மி','“Kaaram konjam kammi.” A little less spicy, please. Good for children and visitors.','less spicy'],['காரம் சரியா இருக்கட்டும்','“Kaaram sariyaa irukkattum.” Keep the heat just right.','medium spicy'],['நல்ல காரமா வேணும்','“Nalla kaaramaa venum.” Properly spicy. Keep water and rice close.','extra spicy']];
+if($('spice')){$('spice').value=S.spice;$('spice').oninput=e=>{S.spice=+e.target.value;draw()}}
+
+function ticks(box,items){items.forEach(([b,t,m])=>$(box).append(el('li',{},el('label',{},el('input',{type:'checkbox',onchange:e=>{S.extra[e.target.checked?'add':'delete'](m||b);draw()}}),el('span',{},el('b',{textContent:b}),t||'')))))}
+ticks('pack',G.pack);ticks('qs',G.qs.map(q=>[q]));
+G.pick.forEach(([l,t,m,add])=>{const b=el('button',{type:'button',textContent:l,onclick:()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';if(!G.multi)G.pick.forEach((p,i)=>{S.extra.delete(p[2]);press($('pk').children[i],false)});
+  press(b,on);S.extra[on?'add':'delete'](m);if(on){$('said').textContent=t;if(add)S.on.add(add)}draw()}});press(b,false);$('pk').append(b)});
+
+D.forEach(d=>{d.add=el('button',{type:'button',className:'add',onclick:()=>toggle(d)});d.add.setAttribute('aria-label','')});
+D.forEach(d=>$('names').append(el('li',{},el('img',{loading:'lazy',alt:'',width:400,height:400,src:pic(d.src[0],640,d.src[1])}),el('div',{},el('h3',{textContent:d.n}),el('p',{textContent:d.t}),d.add))));
+
+let crowd=25;
+[10,25,50,100].forEach(n=>$('tabs').append(el('button',{type:'button',textContent:n,onclick:()=>{crowd=n;draw()}})));
+const split=()=>{const v=Math.round(crowd*S.veg/total());return[v,crowd-v]};
+$('usecrowd').onclick=()=>{[S.veg,S.non]=split();S.mode='Party order';draw();$('plan').scrollIntoView()};
+
+function text(){
+  const n=total(),lab=G.kids?[S.veg===1?'adult':'adults',S.non===1?'child':'children']:['veg','non-veg'],who=[S.veg&&`${S.veg} ${lab[0]}`,S.non&&`${S.non} ${lab[1]}`].filter(Boolean).join(', '),dt=$('date').value;
+  const when=S.day==='Another day'?(dt?new Date(dt+'T12:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'}):'a day we can agree'):S.day.toLowerCase();
+  const items=need(S.veg,S.non).map(r=>`- ${r[0].n}: ${amount(r)}`);
+  return[`Vanakkam, ${G.name}.`,
+   `${ {'Eat there':'Table','Parcel':'Parcel','Party order':'Party order'}[S.mode]} for ${n} (${who}), ${when}, ${S.meal.toLowerCase()}.`,
+   items.length?`We would like:\n${items.join('\n')}`:'What is good that day?',
+   $('spice')&&`Spice: ${SPICE[S.spice][2]}.`,[...S.extra].join('\n'),
+   {'Eat there':'Do you have a table then, and which of these are ready?','Parcel':'Which of these can you pack, and when can I collect them?','Party order':'Can you cook this for us? What would it cost, and how early must we order?'}[S.mode],
+   $('name').value.trim()&&`Thank you, ${$('name').value.trim()}`].filter(Boolean).join('\n')}
+let planned=false;
+function draw(){
+  const q=new Map(need(S.veg,S.non).map(r=>[r[0].id,r[1]]));
+  for(const d of D){const on=q.has(d.id);if(d.node){d.node.classList.toggle('out',!on);if(on)d.node.lastChild.textContent='×'+q.get(d.id);press(d.pick,on)}d.add.textContent=on?`Take it off the ${G.noun}`:`Put it on the ${G.noun}`;d.add.setAttribute('aria-label',`${d.n}: ${d.add.textContent}`)}
+  $('veg').value=S.veg;$('non').value=S.non;$('date').hidden=S.day!=='Another day';
+  for(const k of['mode','day','meal'])all(`#${k} input`).forEach(i=>i.checked=i.value===S[k]);
+  all('[data-out]').forEach(o=>o.textContent=o.dataset.out==='total'?total():S[o.dataset.out]);
+  all('[data-dish]').forEach(b=>press(b,q.has(b.dataset.dish)));all('[data-set]').forEach((b,i)=>press(b,i===S.set));all('[data-day]').forEach(b=>press(b,b.dataset.day===S.day));
+  if($('t'))$('t').textContent=G.set!=null?G.hint[S.set]||'Your own pick. It is in the plan below.':G.hint[total()>8?1:0].replace('#',total());
+  const on=D.filter(d=>S.on.has(d.id)),m=$('mind');let fix;
+  m.hidden=true;m.textContent='';
+  if(!G.kids&&!S.non&&on.some(d=>!d.veg))m.textContent=`Everyone is vegetarian, so the meat and fish came off the ${G.noun}.`;
+  else if(S.veg&&!on.some(d=>d.veg&&d.k==='main'))fix=['main',G.kids?'Nothing filling yet. ':`Nothing filling yet for ${S.veg===1?'the vegetarian':S.veg+' vegetarians'}. `];
+  else if(!G.kids&&S.veg&&!on.some(d=>d.veg&&d.k==='gravy'))fix=['gravy',`No gravy yet for ${S.veg===1?'the vegetarian':S.veg+' vegetarians'}. `];
+  const d=fix&&D.find(x=>x.veg&&x.k===fix[0]);
+  if(d)m.append(fix[1],el('br'),el('button',{type:'button',textContent:'Add '+d.n.toLowerCase(),onclick:()=>toggle(d,true)}));
+  m.hidden=!m.textContent;
+  const t=text();$('msg').textContent=t;
+  const href=G.via==='wa'?`https://wa.me/${G.tel}?text=${encodeURIComponent(t)}`:`sms:+${G.tel}?body=${encodeURIComponent(t)}`;$('send').href=href;if(planned)$('main').href=href;
+  if($('spice')){$('chil').style.setProperty('--h',[12,38,68,100][S.spice]);$('ta').textContent=SPICE[S.spice][0];$('en').textContent=SPICE[S.spice][1];$('spice').setAttribute('aria-valuetext',SPICE[S.spice][2])}
+  if($('cn'))$('cn').textContent=crowd;if($('tabs'))[...$('tabs').children].forEach(b=>press(b,+b.textContent===crowd));
+  $('ct').replaceChildren(...need(...split()).map(r=>el('tr',{},el('td',{textContent:r[0].n}),el('td',{textContent:amount(r)}))));
+}
+draw();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!planned){planned=true;$('main').textContent='Open the message';draw()}},{threshold:.3}).observe(document.querySelector('.slip'));
+</script>
+</body>
+</html>
