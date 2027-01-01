@@ -78,7 +78,7 @@ export const CREW: { division: Division; role: string; name: string | null }[] =
   { division: "RESEARCH", role: "Member 1", name: "Bala Murugan" },
 ];
 
-export const EMAIL = "fogestudio.in@gmail.com";
+export const EMAIL = "fogestudio.support@gmail.com";
 export const PHONE = "+91 9597206620";
 export const CHANNELS = [
   { label: "INSTAGRAM", href: "https://www.instagram.com/foge_studio" },
